@@ -101,3 +101,15 @@ Koris helps around the repair effort and chooses to stay above with Cole’s thr
 [^s009-trade]: Original Session 9 recording, 00:41–01:09. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-supplies]: Original Session 9 recording, 01:20–01:41. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+Koris follows Swamp Poppy toward the chained owlbear. During the fight she and Poppy try to break the chain. Later she casts Glowing Trail to mark the party’s route through the Titan’s Gate.[^s010-start][^s010-fight][^s010-entry]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-start]: Session 10 recording, 00:01:51–00:12:00.
+
+[^s010-fight]: Session 10 recording, 01:09:53–01:10:16, 01:42:48–01:47:20, 01:56:30–01:58:15 and 02:13:24–02:19:29.
+
+[^s010-entry]: Session 10 recording, 04:05:21–04:17:49.

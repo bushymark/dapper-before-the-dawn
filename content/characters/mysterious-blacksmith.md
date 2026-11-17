@@ -64,3 +64,13 @@ The party enters Recknar’s mine and retrieves iron. As Maren leaves, he encoun
 [^s009-mine]: Original Session 9 recording, 01:41–02:07; 02:27–02:44. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-remnant]: Original Session 9 recording, 02:44–02:55; selected video 02:52:30. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+During the gate investigation, the group revisits Recknar’s account of three people going below roughly eight years earlier. Only one returned after several weeks. Recknar describes the killer of his family as tree-like or wooden, but whether the figure looked that way before entering the mine remains unclear. A connection to the Titan’s Gate remains a party theory.[^s010-bone][^s010-lore]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-bone]: Session 10 recording, 03:39:07–03:46:37.
+
+[^s010-lore]: Session 10 recording, 03:52:18–04:03:33.

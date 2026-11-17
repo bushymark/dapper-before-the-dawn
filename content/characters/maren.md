@@ -162,3 +162,15 @@ Maren assesses the wreck with his architectural knowledge while his cloak forms 
 [^aspect-shepherd-of-errant-winds]: Supplied Shepherd of Errant Winds illustration, November 9, 2026; appearance reference only. Background scenery and printed flavor text do not establish campaign events, quotations or mechanics.
 
 [^aspect-architect-of-ruin]: Supplied Architect of Ruin illustration, November 9, 2026; appearance reference only. Background scenery and printed flavor text do not establish campaign events, quotations or mechanics.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+Maren treats Emeric’s wounds. At the Titan’s Gate he identifies evidence of a failed breach using resurrecting bodies and draws on Cosmic Lore gained through Architect of Ruin to explain how unusual this gate is.[^s010-recovery][^s010-bone][^s010-lore]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-recovery]: Session 10 recording, 02:37:54–02:44:00.
+
+[^s010-bone]: Session 10 recording, 03:39:07–03:46:37.
+
+[^s010-lore]: Session 10 recording, 03:52:18–04:03:33.

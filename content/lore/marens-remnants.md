@@ -23,3 +23,11 @@ Maren has never lost control to a remnant, but acknowledges that this experience
 [^s009-theory]: Original Session 9 recording, 02:55–03:17. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-remnant]: Original Session 9 recording, 02:44–02:55; selected video 02:52:30. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+Maren draws on Cosmic Lore gained through the Architect of Ruin attunement to compare Rustwater’s Titan’s Gate with the behavior of gates known in Rios.[^s010-lore]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-lore]: Session 10 recording, 03:52:18–04:03:33.

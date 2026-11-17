@@ -105,3 +105,13 @@ Haskel catches falling debris at the mine’s first gate, helps protect the grou
 [^s009-theory]: Original Session 9 recording, 02:55–03:17. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-rules]: Original Session 9 recording, 00:11–00:22; 00:33–00:34; 01:38–01:41; 02:48–02:57; 04:00–04:02; 04:15–04:22. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+Haskel helps heal Emeric after the owlbear fight and recovers a lyre from the ruined camp.[^s010-recovery][^s010-crossing]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-recovery]: Session 10 recording, 02:37:54–02:44:00.
+
+[^s010-crossing]: Session 10 recording, 03:20:41–03:37:34 and 04:04:18–04:05:20.

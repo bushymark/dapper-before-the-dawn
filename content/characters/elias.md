@@ -115,3 +115,15 @@ Elias surveys the repair project and helps the others’ first week of work. The
 [^s009-mine]: Original Session 9 recording, 01:41–02:07; 02:27–02:44. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-gate]: Original Session 9 recording, 03:17–03:39. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+During the fight Elias is outside Emeric’s mental link. At the gate, he proposes that Recknar’s visitors may have passed through it, anchors a rope outside, and sets Liger ticking once per second to help track time inside.[^s010-start][^s010-lore][^s010-entry]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-start]: Session 10 recording, 00:01:51–00:12:00.
+
+[^s010-lore]: Session 10 recording, 03:52:18–04:03:33.
+
+[^s010-entry]: Session 10 recording, 04:05:21–04:17:49.

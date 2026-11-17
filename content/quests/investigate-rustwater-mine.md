@@ -27,3 +27,17 @@ Elias determines the sealed gate is not an ordinary lock. Maren and Haskel scout
 [^s009-boats]: Original Session 9 recording, 03:40–04:00. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-owlbear]: Original Session 9 recording, 04:00–04:18. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+The owlbear is dead and the far shore has been reached. The party enters the [Titan’s Gate](../lore/titans-gates.md) and finds three destroyed mantles. The origin of the mine’s growing structures, the earlier visitors’ role, and the cause of the gate’s unusual behavior remain open.[^s010-fight][^s010-crossing][^s010-lore][^s010-mantles]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-fight]: Session 10 recording, 01:09:53–01:10:16, 01:42:48–01:47:20, 01:56:30–01:58:15 and 02:13:24–02:19:29.
+
+[^s010-crossing]: Session 10 recording, 03:20:41–03:37:34 and 04:04:18–04:05:20.
+
+[^s010-lore]: Session 10 recording, 03:52:18–04:03:33.
+
+[^s010-mantles]: Session 10 recording, 04:17:49–04:20:56 and 04:23:00–04:24:01.

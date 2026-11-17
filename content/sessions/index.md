@@ -24,3 +24,5 @@ Wiki home
 - [Session 8 — the Last Ember and the living sun](session-008-combined.md) — October 25, all Citizens and Drifters.
 
 - [Session 9 — Rustwater Mine and the patient hatred](session-009-combined.md) — November 8, 2026.
+
+- [Session 10 — The owlbear and the Titan’s Gate](session-010-combined.md) — November 15, 2026.

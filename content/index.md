@@ -18,6 +18,7 @@ A Pathfinder 2e campaign set twenty years after the Pillars of Dochas Ùr brough
 - [Session 7 — the retirement play and escape at dawn](sessions/session-007-combined.md)
 - [Session 8 — the Last Ember and the living sun](sessions/session-008-combined.md)
 - [Session 9 — Rustwater Mine and the patient hatred](sessions/session-009-combined.md)
+- [Session 10 — The owlbear and the Titan’s Gate](sessions/session-010-combined.md)
 - [Characters](characters/index.md) · [Places](places/index.md) · [Factions](factions/index.md)
 - [Events](events/index.md) · [Quests](quests/index.md) · [Lore](lore/index.md)
 - [Campaign timeline](campaign/timeline.md)

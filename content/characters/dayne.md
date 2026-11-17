@@ -108,3 +108,13 @@ Dayne gently approaches the detached ship’s wheel, lashes it to his arm and ea
 
 
 [^s009-supplies]: Original Session 9 recording 01:24–01:26; 01:50–01:51. Lunchbox retained, letters missing, mining pick taken. Machine transcription; no independent listening.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+Dayne pulls the unconscious Emeric out of the path of falling stalactites. He recovers a fiddle at the ruined camp on the far shore.[^s010-fight][^s010-crossing]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-fight]: Session 10 recording, 01:09:53–01:10:16, 01:42:48–01:47:20, 01:56:30–01:58:15 and 02:13:24–02:19:29.
+
+[^s010-crossing]: Session 10 recording, 03:20:41–03:37:34 and 04:04:18–04:05:20.

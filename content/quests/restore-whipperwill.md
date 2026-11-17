@@ -39,3 +39,13 @@ The first repair round is complete at **6/30: Hull 3/10, Living Wood 3/10, Lift 
 [^s009-mine]: Original Session 9 recording, 01:41–02:07; 02:27–02:44. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-owlbear]: Original Session 9 recording, 04:00–04:18. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+The party spends its time below Rustwater Mine investigating the lake and gate. A new repair round is still pending at the end of this expedition, and the next work on Whipperwill remains ahead.[^s010-start][^s010-mantles]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-start]: Session 10 recording, 00:01:51–00:12:00.
+
+[^s010-mantles]: Session 10 recording, 04:17:49–04:20:56 and 04:23:00–04:24:01.

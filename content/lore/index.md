@@ -5,7 +5,7 @@ description: Lore — campaign history and connections.
 
 # Lore
 
-- [Mantles — significant term, definition pending](mantles.md)
+- [Mantles](mantles.md)
 
 Wiki home
 
@@ -27,3 +27,5 @@ Wiki home
 - [Living stone and metal](living-stone-and-metal.md) · [Maren’s remnants](marens-remnants.md) · [Toskers and repair tape](toskers-and-quick-seal-tape.md).
 
 - [Living wood](living-wood.md) — ships, pilots and the boats beneath the mine.
+
+- [Titan’s Gates](titans-gates.md) — Rios accounts and the open gate at Rustwater.

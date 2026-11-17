@@ -80,3 +80,13 @@ Dead spiders in the mine prompt an explanation of creatures accustomed to dying 
 [^s009-owlbear]: Original Session 9 recording, 04:00–04:18. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-scar]: Original Session 9 recording, 01:10–01:20. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+The party discusses the mine’s loss of resurrection coverage and whether to warn travelers. The Court had experimented with warning people as they crossed a plot boundary, then diverted resources to expanding coverage and a teleportation project that failed to deliver. Evidence at the gate indicates that someone tried to use the pressure of bodies re-forming at dawn to open the doors from below. The effort failed.[^s010-plots][^s010-bone]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-plots]: Session 10 recording, 02:22:18–02:23:23 and 02:51:49–02:59:22.
+
+[^s010-bone]: Session 10 recording, 03:39:07–03:46:37.

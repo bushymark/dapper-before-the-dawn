@@ -1,28 +1,28 @@
 {
   "edition": "public-curated",
   "source_pages": {
-    "campaign/overview.md": "2e4811e04ba6b3f2e62ddc1843c74e445a3fb7677a95ed47808f56236b9d8abf",
-    "campaign/timeline.md": "4351d05fad70983fff07186b49d1d846d67028a024be871c3f5c2267036989a4",
+    "campaign/overview.md": "fb7750e4cf24076429280a3e7f4080fa079bd733b552da834a9859db20e24ad0",
+    "campaign/timeline.md": "1f4d7663811677ec8bfba6ae609847691187bc486ff2f2d4db651479914a9091",
     "characters/apherion.md": "c05911eb2f61c42c809453ef4403b24f902530d735b595d26589d2c33ab5cf9e",
     "characters/bernard-von-kepler.md": "5820ce88bde1313ca2ff57813cc0860edb68952295b6aa94152abe742f1cb2c7",
-    "characters/cole-buckit.md": "006ea0bb2a347756296ed8f17fe129b07758f311d185e61f67938635994b33fd",
-    "characters/dayne.md": "84d7f433cab185a0a1c142fcf04747e62c463b32f6d92ef8b36383e4e5bf87a7",
+    "characters/cole-buckit.md": "e08c4ac16d0721f4573e265687be4787462773dbfdb0e9715c16d03b1028c61b",
+    "characters/dayne.md": "f0ff675d985174f492c83481a15620f605eb048f3d8dd2289e5c8752d69ffd9a",
     "characters/doctor-ustalav.md": "1aa65dc0d9c76810edd70259bb48d9b461cde49ec7725ae347e287278a46bbdc",
-    "characters/elias.md": "b10785974b1a4e126d398185938893553fbee85396a560d07bf5cffcc8712018",
-    "characters/emeric-bellamy.md": "109defe80dd802ba4bc5406fc51b3d6b27109420db266fc8bb841b1013e6dfaa",
+    "characters/elias.md": "cec1a5240a7d9461ca9bb6018a09e29a1584e29e6deda8fc694f962f1ac40c58",
+    "characters/emeric-bellamy.md": "06c39bb5ae4f0cac4d65f306f5f720e5e30eca5d37f2434703af7d362ec63281",
     "characters/eokian-expectant-father.md": "7608699153fa9996a9fcfd37b6465f9c495852ffbd4732ea1da551c27ed93b4e",
     "characters/follows-interesting-smells.md": "9fa709f952d2deba2cfcbb0fea37c07c90dd8593b5d08a261a401b46535e5309",
     "characters/general-at-the-barrier.md": "cda59efd02ae836642de6dfae2918b84bead98989d6c978efc32acd466fb9e87",
     "characters/general-maochao.md": "56eb4a6137e1655e5262853ab0d6a95f285787f98a8302f85866cc961515eb89",
     "characters/glass-needle-young-inventors.md": "8f9ef13236184aab535bf87cf8d5fdcd91b225b981fcd29a5dc92a96e2f0c415",
-    "characters/haskel.md": "95229d55b2264bb6cceed1d92567bce7698877dc38d432179b5fcf3add3e7b11",
+    "characters/haskel.md": "a766bce8a6144b794606496dd177cbe4900a3281e9be3639f9556676eccff27b",
     "characters/index.md": "f1894ec7b0bcb90a9fec4ad20335e18647b71f22d48094717a9c92c81b63448f",
-    "characters/koris.md": "4c8e545c53b9ab4ae0b66540179aca0d640ff6fad034c8edd24a8bd5ba1f662e",
-    "characters/maren.md": "f65df40130daaf5191b6c9324216ec5fcae4103a7cd2cd83f05a2dac87970992",
-    "characters/mysterious-blacksmith.md": "ebed95c2bd768181a8fe82662b8ca8c90bcf999c5d59a11726e6aaa0f59d2007",
+    "characters/koris.md": "dca028fc747b88d2a779b962d1f54c7aba885e74f14e7ee6c5c3294fce95a3bc",
+    "characters/maren.md": "c7f2134f1db87fed2d860e7c5a8793aaa5fcf540339a7332ed0199aca3a4d5e1",
+    "characters/mysterious-blacksmith.md": "f3fdbfc566aa5a689a98c7e69e3890f5e29759d43eb34efa9d5c6f3c12a1bf51",
     "characters/oma.md": "993b3448581f99e10ded68fdb25585398f94b7df5981fe9658cba5bea268d45b",
     "characters/paedan-dahhm.md": "b23c009e05f21e187077bdf86e4fb113c8a62c1dc26363ecac1981a538e3c3ae",
-    "characters/rustwater-owlbear.md": "6ad610cda216da55f6af62f8c8cd58b4d1497e3bf1138deaa50c2c548f1936ce",
+    "characters/rustwater-owlbear.md": "acd9865a896dfe86bb068da5e72df700099b8f26054b07ecce74f1d311b495c3",
     "characters/saga.md": "bf060c8342b49b851000a3e033931ef812a04727f599b7e1cc2dbb51f6ed744d",
     "characters/shamus-the-grimm.md": "3b8a76f42b3b404280d3fbea5ac639add9d0091a3581020fbb9be91b847b0c0a",
     "characters/silvestro-cassetti.md": "9b69bdf60768d43d2a0043614fb417787ebec2b785565c4df2162945f3eade20",
@@ -63,17 +63,18 @@
     "lore/court-roles-and-judgment.md": "f5c149a7379e2e91be8ce79923087f79babd5a39a1e242ddbad4a92a2c475e56",
     "lore/elias-mechanical-lynx.md": "2b6f87e703a4f5f9812174ddb712d39b6cfc4a7ed64d5161f7f327ba6ebe1a71",
     "lore/guardian-beasts.md": "a67bd297f66a91163cc3f3773d47f5bf5b3c0ee1c06c8fb704d1ede11789beda",
-    "lore/index.md": "dc1b9d8ba7a64b97ee1040962dd56f4c7c6c988e55441dd31b12641dddb1e667",
+    "lore/index.md": "351a3d585d25d025de840850116ec9d7ce2bc6a6779e653aec231b0d35f87d30",
     "lore/koris-cursed-collection.md": "09764e26acfdb0c59751f5e420cabd895443383bda57b194d0f06caa9d15e0c1",
     "lore/lifespan.md": "6875acbdbf114820f30e0e3470c1aec79794aa867ed2e4e838e734162a0169fd",
-    "lore/living-stone-and-metal.md": "a2efe5176255b5f024fa2377ba4c8b48269bfc7fdc1e06bbfbc00035b340d127",
+    "lore/living-stone-and-metal.md": "f1666fde5ff3623d57c33402adb0c304240105f57f94a8114fc8fc2c27b98c17",
     "lore/living-wood.md": "e9313741064c62f17e89841126cc80d40b348e3360ddbd2bd059cafacba95ff5",
-    "lore/mantles.md": "c409c0dbde68d386abcdfc9f247701711b4d96678d0034f709528f67aa2cece7",
-    "lore/marens-remnants.md": "0d7fe78615ce8020221787190f53a8039bff62e973af12a5e6bf5059604d88a2",
+    "lore/mantles.md": "d87754acd14bc4b40d9ef0397aa886a6fd65e98540239f16892d227b0d517dba",
+    "lore/marens-remnants.md": "68c261d7365497994186a4d653d2d8b52a6669819bc75a88183a16956cd6571f",
     "lore/mechanical-gorgons.md": "f8108cc577f814ffa107aa4dbea9315d3490fd2494eae0de1bdba8a3b8cd2c62",
-    "lore/resurrection-plots-and-victus.md": "8d52f7f4e490071db63a6c69dfa56f6417e50d7c918306bdae103f264f6f0726",
+    "lore/resurrection-plots-and-victus.md": "5d24cd5302e80e7baffb6ba0819ff33122a49b1335ba1fd69d3046fd49e57e9e",
     "lore/the-fall.md": "b28b300cefba3a57705a75ffb5e9c062f1979012b527e830b030db8dd3af6ca0",
     "lore/the-suns-living-cycle.md": "76ec16574755402ad4046303630b3b8836e9ee7ab72961b412ee5ff9eb205496",
+    "lore/titans-gates.md": "96523bd5a5bd6c8d7ec03c2735881e83007f00cbf6a7c1949965f1038dc0b786",
     "lore/toskers-and-quick-seal-tape.md": "64da516ba9d54d2bb1361be7374ae1b34f8d64ca080b10eafb404c4c8c4593e2",
     "lore/white-haired-childs-snow-globe.md": "c79c11a1df45e333e3af918ee8fc6a3746224bf901c47d0efca2354d462179e7",
     "places/alora-valley.md": "30b298875f26a9d3e82529b4d5b436505cfea8dce45c2cdc0008ca1a7d858fba",
@@ -85,16 +86,16 @@
     "places/index.md": "2c0caae1582891d89c4790a430b76cb80c25d8376e0fad5e2d1740bc90c078ec",
     "places/lastings.md": "62b93e67943e81afd6adb8409a9472d65521fb753bebdcce589e9baa6b5b0d1e",
     "places/resolute.md": "b46f96a42f50a5f197b32ef4a37068b7fef5aeebb60004cbdc3069bb22901822",
-    "places/rustwater-mine.md": "5790a0a5354109d55aeebb032b65c0393bd5d9b7c1232e1f9d3195ed39d03cac",
+    "places/rustwater-mine.md": "f74f2ab6310753e8070e0756de294e98bf1f1e4bc6704e0017673d1805772788",
     "places/the-last-ember.md": "e612c510375d78dbd71007094975ca0706b7158c93252a5439b8592d5a761260",
     "places/ti-swa.md": "b8a07a783d6688b77e476faaaab5ff6646663a69b1e85945d04e7bc65f59a600",
     "places/white-fang.md": "074d7115f70da33c7f0140a5e383eb5a33927242701a960e1fe243a6def5db8b",
     "places/wickerwill.md": "bf557222969a396b5e3d22ed70fc98d11c6ed8f820f0146240203b3bc111679c",
     "quests/airship-investigation.md": "6b3b758dc8ee638a6f9bf6d34c38b141bc37e8bcab1d79b39de75a88d57ff6cc",
     "quests/index.md": "df688b04aa86395e42637566958d4986a8974ba3cec5f45e6423a4abe40383a0",
-    "quests/investigate-rustwater-mine.md": "69a871688ccbf96865d6e0917534e54eb55654a8bf0e8dc4a79d4090dcd11ae0",
+    "quests/investigate-rustwater-mine.md": "a780c57376be374844b71c4587e312d317a87076feba01bd9fc72bb45e3464c0",
     "quests/recover-the-original-bodies.md": "dfc79d1abbf848b7098ecad1dee8bed1746eb6ae62bc5c50b445f672e9bca46b",
-    "quests/restore-whipperwill.md": "6f3ebf31142906661bdadb0dd33fd3ec59f5a581f7b03c95e5f8274c6e81b182",
+    "quests/restore-whipperwill.md": "314b0fb2a0e09baae57aac7d03e90c0834dbe23d567001987471277965bf498c",
     "quests/return-from-cosmic-state.md": "d6d8d5f5a37b103ee4bfc2fd8b469e20626e7ee3a6ff8035b56ed8b68f358c6a",
     "rules/index.md": "137953c11558b57a6e3ece7e5e59c566660bc48ee8d28d9729be922fea12635c",
     "rules/session-003-adjudications.md": "cec39ab5896b06aef63d25251c06c86184975aa88162e911b3f64e8bdb3f2f0e",
@@ -105,7 +106,7 @@
     "rules/session-008-downtime.md": "b1e5fe69df407a23d5055003aae8c24c18b195e9a1b47bfb59dfb6c1a0eb4a58",
     "rules/session-009-adjudications.md": "c441b5fd99963175344148534f5b68b256d591e61bb3c316e629470f4b307a5a",
     "sessions/2026-09-28-drifters-s001.md": "992219bc5ff93760e036343512e357231338c61d43e20b9c95e4527f8f7dfa66",
-    "sessions/index.md": "b9b4e76fcbb92b90692cbf6ec0e237ddf2278163d527c4ac5eb8b116b0822ab3",
+    "sessions/index.md": "2c91e994a5f954cccd78d8681ee35d04a5389e10d938df7a9de7a883ab83bc1e",
     "sessions/session-002-citizens.md": "e6c6d3eb8a0d4305aac1f5a233f9a102ab9c6e0d3afc70ebeb7349dc2ea58e17",
     "sessions/session-003-combined.md": "2dae7845371fc95654e1a611eb45e45c17604b310b75f33cb3a70357141dbfaa",
     "sessions/session-004-combined.md": "368d932b56f917bd78377e0b40a0ddbfeafbc7b198a86e5f9040078c07e5dbb7",
@@ -113,20 +114,21 @@
     "sessions/session-006-combined.md": "0928a25f68af1f98569e8f0e4140112783e6376e3fe2682675ae463434dc3bbd",
     "sessions/session-007-combined.md": "02752b87c7f89e6a094812d190e3c019a3f39735141b740c1c18274dd7492301",
     "sessions/session-008-combined.md": "55413b207b3a85c23ebee15cafe93bd3cad3299e8e9acb12e5c964f75ed3b928",
-    "sessions/session-009-combined.md": "51e4d05355f368d97faa33591f65ce0ed7387fbd3fa6bf4c563d1a6e6f81814e"
+    "sessions/session-009-combined.md": "51e4d05355f368d97faa33591f65ce0ed7387fbd3fa6bf4c563d1a6e6f81814e",
+    "sessions/session-010-combined.md": "08d531e50c69fa6eec415c9eca98242c089f39e886849c0354925f000605bf13"
   },
   "editorial_review": {
     "campaign/overview.md": {
-      "source_sha256": "2e4811e04ba6b3f2e62ddc1843c74e445a3fb7677a95ed47808f56236b9d8abf",
-      "editorial_sha256": "bcc528c85ebdee8c7c572987b9fb58f3bb7cfa9eb1e6cdcd10c5e9224fd16543",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.357057+00:00"
+      "source_sha256": "fb7750e4cf24076429280a3e7f4080fa079bd733b552da834a9859db20e24ad0",
+      "editorial_sha256": "c91f8a6e169d5bb325b9735df0b77f0a8bb1840871114c0912982f23f8fc6eb6",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.818613+00:00"
     },
     "campaign/timeline.md": {
-      "source_sha256": "4351d05fad70983fff07186b49d1d846d67028a024be871c3f5c2267036989a4",
-      "editorial_sha256": "52b9d850218626ae7c1a96635a873ade8422182d27101ed2af8e64c2595a42e3",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.357721+00:00"
+      "source_sha256": "1f4d7663811677ec8bfba6ae609847691187bc486ff2f2d4db651479914a9091",
+      "editorial_sha256": "1defba947d9e4108756f07d5b156598c2bf920d5249f346e8dc0efe6380d840e",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.819435+00:00"
     },
     "characters/apherion.md": {
       "source_sha256": "c05911eb2f61c42c809453ef4403b24f902530d735b595d26589d2c33ab5cf9e",
@@ -135,28 +137,28 @@
       "reviewed_at": "2026-11-09T02:24:51.358046+00:00"
     },
     "characters/cole-buckit.md": {
-      "source_sha256": "006ea0bb2a347756296ed8f17fe129b07758f311d185e61f67938635994b33fd",
-      "editorial_sha256": "3362dabb410fa4dc291ea1bdee7af704ebb2dfa7a5607c42a9b6d7ff1620df1e",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.358417+00:00"
+      "source_sha256": "e08c4ac16d0721f4573e265687be4787462773dbfdb0e9715c16d03b1028c61b",
+      "editorial_sha256": "7aeb1f33ebde6818ddff063b6d54bea1bd21ca3aca2fd02363156f9c4b695b7a",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.820197+00:00"
     },
     "characters/dayne.md": {
-      "source_sha256": "84d7f433cab185a0a1c142fcf04747e62c463b32f6d92ef8b36383e4e5bf87a7",
-      "editorial_sha256": "ef799308afe78676f0303e7034f67dfea620e6250169208d82c38b82fb86b5c2",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.358751+00:00"
+      "source_sha256": "f0ff675d985174f492c83481a15620f605eb048f3d8dd2289e5c8752d69ffd9a",
+      "editorial_sha256": "a53100716d43868e18e3030f6f0923a6b8a7c9aa26f26e9d4f5a4ad57186d1d7",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.820731+00:00"
     },
     "characters/elias.md": {
-      "source_sha256": "b10785974b1a4e126d398185938893553fbee85396a560d07bf5cffcc8712018",
-      "editorial_sha256": "9e39585ff92bc6b34954021722333bf2caedc698f613a1147d68f6791b079314",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.359109+00:00"
+      "source_sha256": "cec1a5240a7d9461ca9bb6018a09e29a1584e29e6deda8fc694f962f1ac40c58",
+      "editorial_sha256": "f7ecc868343809f670f73ede600cf173a79ed9d934783525746a6a2965561528",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.821478+00:00"
     },
     "characters/emeric-bellamy.md": {
-      "source_sha256": "109defe80dd802ba4bc5406fc51b3d6b27109420db266fc8bb841b1013e6dfaa",
-      "editorial_sha256": "bdda64d5e696a46a7c51539bd59e2257da72fac72cdfe1dbd47a2b430aadc503",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.359464+00:00"
+      "source_sha256": "06c39bb5ae4f0cac4d65f306f5f720e5e30eca5d37f2434703af7d362ec63281",
+      "editorial_sha256": "31cdd6ffc81803107864c79cb0a92d6825befea1941e85a74e9d6ee8512bcce6",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.822083+00:00"
     },
     "characters/eokian-expectant-father.md": {
       "source_sha256": "7608699153fa9996a9fcfd37b6465f9c495852ffbd4732ea1da551c27ed93b4e",
@@ -177,10 +179,10 @@
       "reviewed_at": "2026-10-04T04:38:28.297526+00:00"
     },
     "characters/haskel.md": {
-      "source_sha256": "95229d55b2264bb6cceed1d92567bce7698877dc38d432179b5fcf3add3e7b11",
-      "editorial_sha256": "3e2625e095827d49309befc5f832e74ad5a4e243300e89b2866520e581de2114",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.359995+00:00"
+      "source_sha256": "a766bce8a6144b794606496dd177cbe4900a3281e9be3639f9556676eccff27b",
+      "editorial_sha256": "c4e19ae079fdaaf9a80880aed0d5d0802b5d30d84eabad0ecc59117da3bcc141",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.822563+00:00"
     },
     "characters/index.md": {
       "source_sha256": "f1894ec7b0bcb90a9fec4ad20335e18647b71f22d48094717a9c92c81b63448f",
@@ -189,16 +191,16 @@
       "reviewed_at": "2026-11-09T02:24:51.360152+00:00"
     },
     "characters/koris.md": {
-      "source_sha256": "4c8e545c53b9ab4ae0b66540179aca0d640ff6fad034c8edd24a8bd5ba1f662e",
-      "editorial_sha256": "9ceb7031874882e65d3782225b7e9d03e441843b85b18a5492efafad19398d04",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.360489+00:00"
+      "source_sha256": "dca028fc747b88d2a779b962d1f54c7aba885e74f14e7ee6c5c3294fce95a3bc",
+      "editorial_sha256": "50df3bfe3c6adb469beaf8aa85dbd9a78922799ab7c7add8ff7117c405ec1ff4",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.822997+00:00"
     },
     "characters/maren.md": {
-      "source_sha256": "f65df40130daaf5191b6c9324216ec5fcae4103a7cd2cd83f05a2dac87970992",
-      "editorial_sha256": "c47259d6b618b67a6422dadd75eccff04f079092868b78d53fa414c940239462",
-      "reviewer": "agent/codex/maren-four-aspects-visual-prose-review",
-      "reviewed_at": "2026-11-09T12:04:27.461834+00:00"
+      "source_sha256": "c7f2134f1db87fed2d860e7c5a8793aaa5fcf540339a7332ed0199aca3a4d5e1",
+      "editorial_sha256": "c4d4a3026ca1f5f13f45898775a9a92dee361aaa29f7c6ece8fc33156aba832f",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.823503+00:00"
     },
     "characters/oma.md": {
       "source_sha256": "993b3448581f99e10ded68fdb25585398f94b7df5981fe9658cba5bea268d45b",
@@ -345,16 +347,16 @@
       "reviewed_at": "2026-10-01T16:13:16.132431+00:00"
     },
     "lore/index.md": {
-      "source_sha256": "dc1b9d8ba7a64b97ee1040962dd56f4c7c6c988e55441dd31b12641dddb1e667",
-      "editorial_sha256": "ca7397dff9bcc1da148aa7fc6924effa5f154f03e74b114f54199eebeee0c9c8",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.362578+00:00"
+      "source_sha256": "351a3d585d25d025de840850116ec9d7ce2bc6a6779e653aec231b0d35f87d30",
+      "editorial_sha256": "f2ad314c6ee28a677b85b00a4d2ad95d13442fb1d15d111232bebd2102ecca9b",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.824552+00:00"
     },
     "lore/mantles.md": {
-      "source_sha256": "c409c0dbde68d386abcdfc9f247701711b4d96678d0034f709528f67aa2cece7",
-      "editorial_sha256": "1ca329e0c0ef70d279a49f523b8e67e8f8bd7ae7878025560bb6a34f0fa2331c",
-      "reviewer": "codex/campaign-editorial-review",
-      "reviewed_at": "2026-10-01T16:13:16.132869+00:00"
+      "source_sha256": "d87754acd14bc4b40d9ef0397aa886a6fd65e98540239f16892d227b0d517dba",
+      "editorial_sha256": "2c780b4f5d59253913f8be012d97b6d404208ff54250a8b116b87e3bda9f49d9",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.825651+00:00"
     },
     "places/alora-valley.md": {
       "source_sha256": "30b298875f26a9d3e82529b4d5b436505cfea8dce45c2cdc0008ca1a7d858fba",
@@ -453,10 +455,10 @@
       "reviewed_at": "2026-10-01T16:34:19.795265+00:00"
     },
     "sessions/index.md": {
-      "source_sha256": "b9b4e76fcbb92b90692cbf6ec0e237ddf2278163d527c4ac5eb8b116b0822ab3",
-      "editorial_sha256": "f6b0512d1a83a6ac3f8fc289ee9a9d6b2439dc5e062c1b32fbfaca4b2b637ebb",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.365788+00:00"
+      "source_sha256": "2c91e994a5f954cccd78d8681ee35d04a5389e10d938df7a9de7a883ab83bc1e",
+      "editorial_sha256": "fa64447967fdd7c77b8982732c401d015f6cf2bc43207ed5426249527d571764",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.828484+00:00"
     },
     "sessions/session-003-combined.md": {
       "source_sha256": "2dae7845371fc95654e1a611eb45e45c17604b310b75f33cb3a70357141dbfaa",
@@ -471,10 +473,10 @@
       "reviewed_at": "2026-10-01T16:23:40.372010+00:00"
     },
     "characters/mysterious-blacksmith.md": {
-      "source_sha256": "ebed95c2bd768181a8fe82662b8ca8c90bcf999c5d59a11726e6aaa0f59d2007",
-      "editorial_sha256": "b6ddfbe0428becd113a79fbe5780cca73e5871cbbbb0cac5f21933c0fc7835ab",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.361126+00:00"
+      "source_sha256": "f3fdbfc566aa5a689a98c7e69e3890f5e29759d43eb34efa9d5c6f3c12a1bf51",
+      "editorial_sha256": "22513e4c876ab11883f914f149bf093c78c725351e408f7a8da374236795d5fc",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.823886+00:00"
     },
     "characters/smidgen.md": {
       "source_sha256": "27ad20d0f53641e472d430bbd8d54a6d6073277ff1fd1c582aebcd5404d78cda",
@@ -507,10 +509,10 @@
       "reviewed_at": "2026-10-04T04:38:28.300889+00:00"
     },
     "lore/resurrection-plots-and-victus.md": {
-      "source_sha256": "8d52f7f4e490071db63a6c69dfa56f6417e50d7c918306bdae103f264f6f0726",
-      "editorial_sha256": "f248728bf8d32e8ef453e709befe3c1d650f549f15685a3917e11c78f1e34fc0",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.363517+00:00"
+      "source_sha256": "5d24cd5302e80e7baffb6ba0819ff33122a49b1335ba1fd69d3046fd49e57e9e",
+      "editorial_sha256": "568b9c9ba577dbc62eab93e2380876bd196a5ad2211c31f276f8a3e34e22ebf8",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.826634+00:00"
     },
     "lore/the-fall.md": {
       "source_sha256": "b28b300cefba3a57705a75ffb5e9c062f1979012b527e830b030db8dd3af6ca0",
@@ -663,10 +665,10 @@
       "reviewed_at": "2026-11-09T02:24:51.364478+00:00"
     },
     "quests/restore-whipperwill.md": {
-      "source_sha256": "6f3ebf31142906661bdadb0dd33fd3ec59f5a581f7b03c95e5f8274c6e81b182",
-      "editorial_sha256": "1509a3b33a1a906eebfb82a29453cbeec04fb84601e40ad885211e42da9c80eb",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.365289+00:00"
+      "source_sha256": "314b0fb2a0e09baae57aac7d03e90c0834dbe23d567001987471277965bf498c",
+      "editorial_sha256": "3dcecb765c864f37587e80b70cde95fb93130648e1b018850b449be675b6d9cd",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.828287+00:00"
     },
     "rules/session-008-downtime.md": {
       "source_sha256": "b1e5fe69df407a23d5055003aae8c24c18b195e9a1b47bfb59dfb6c1a0eb4a58",
@@ -735,10 +737,10 @@
       "reviewed_at": "2026-11-09T11:40:30.246360+00:00"
     },
     "characters/rustwater-owlbear.md": {
-      "source_sha256": "6ad610cda216da55f6af62f8c8cd58b4d1497e3bf1138deaa50c2c548f1936ce",
-      "editorial_sha256": "7e014c904f4a1559bac3a4f8fa41fbcebe0dfe678c91a62e1397b23c42ed261b",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.361331+00:00"
+      "source_sha256": "acd9865a896dfe86bb068da5e72df700099b8f26054b07ecce74f1d311b495c3",
+      "editorial_sha256": "26c8e7626a37481e88b7b9d27a1d48f1b60eed1a3344977215f1d79c007f5b47",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.824263+00:00"
     },
     "characters/sleeps-under-leaves.md": {
       "source_sha256": "f716cbf39f3627058895720f270707ff4ca98513b4bd734f59b1cf5f710dcae3",
@@ -747,10 +749,10 @@
       "reviewed_at": "2026-11-09T11:40:30.246535+00:00"
     },
     "lore/living-stone-and-metal.md": {
-      "source_sha256": "a2efe5176255b5f024fa2377ba4c8b48269bfc7fdc1e06bbfbc00035b340d127",
-      "editorial_sha256": "b8bc410e31500dddf1ce24c287588b9a9b9aef88dac9d1553b15badfbfd302e9",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.362778+00:00"
+      "source_sha256": "f1666fde5ff3623d57c33402adb0c304240105f57f94a8114fc8fc2c27b98c17",
+      "editorial_sha256": "ef14029b7764d6485d2b0e035f86339f1e950d51c9e83ad73a0ac22e6afc2dc5",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.825195+00:00"
     },
     "lore/living-wood.md": {
       "source_sha256": "e9313741064c62f17e89841126cc80d40b348e3360ddbd2bd059cafacba95ff5",
@@ -759,10 +761,10 @@
       "reviewed_at": "2026-11-09T02:24:51.362979+00:00"
     },
     "lore/marens-remnants.md": {
-      "source_sha256": "0d7fe78615ce8020221787190f53a8039bff62e973af12a5e6bf5059604d88a2",
-      "editorial_sha256": "08e78634eefe40706b69e61b6bcac21449198e9c4f773d1a58d3b559304ec151",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.363189+00:00"
+      "source_sha256": "68c261d7365497994186a4d653d2d8b52a6669819bc75a88183a16956cd6571f",
+      "editorial_sha256": "df7a23196659bf73ad9cdb4cfdf6a5da7a40e567bd2b2b58d592cc45ace14e07",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.826072+00:00"
     },
     "lore/toskers-and-quick-seal-tape.md": {
       "source_sha256": "64da516ba9d54d2bb1361be7374ae1b34f8d64ca080b10eafb404c4c8c4593e2",
@@ -771,16 +773,16 @@
       "reviewed_at": "2026-11-09T02:24:51.363716+00:00"
     },
     "places/rustwater-mine.md": {
-      "source_sha256": "5790a0a5354109d55aeebb032b65c0393bd5d9b7c1232e1f9d3195ed39d03cac",
-      "editorial_sha256": "3e14973dcb544d70acc24bb7a3c28c38dbb37c52d8fbdb68cb3dff0a9892d83a",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.364271+00:00"
+      "source_sha256": "f74f2ab6310753e8070e0756de294e98bf1f1e4bc6704e0017673d1805772788",
+      "editorial_sha256": "9a21162e1bb742d687874ddde89b1687eaea0e866e3a60553b18c7398c0bce40",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.827512+00:00"
     },
     "quests/investigate-rustwater-mine.md": {
-      "source_sha256": "69a871688ccbf96865d6e0917534e54eb55654a8bf0e8dc4a79d4090dcd11ae0",
-      "editorial_sha256": "8c2302bdd31e7713f15eeb9aef9e6411038bbfd1ad5355f6feca94ec55b5dcb7",
-      "reviewer": "agent/codex/session-009-editorial-review",
-      "reviewed_at": "2026-11-09T02:24:51.365069+00:00"
+      "source_sha256": "a780c57376be374844b71c4587e312d317a87076feba01bd9fc72bb45e3464c0",
+      "editorial_sha256": "9c026c5b403af60dbd4da51e51ea872994571bc761d2d3dc1a631bdc703a4a45",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.827917+00:00"
     },
     "rules/session-009-adjudications.md": {
       "source_sha256": "c441b5fd99963175344148534f5b68b256d591e61bb3c316e629470f4b307a5a",
@@ -793,6 +795,18 @@
       "editorial_sha256": "5151deb3bb1fc65fc63152c386f4abb20d3a4b20ba2ba89432582b2c5ddb73c3",
       "reviewer": "agent/codex/session-009-image-review",
       "reviewed_at": "2026-11-09T11:40:30.245817+00:00"
+    },
+    "lore/titans-gates.md": {
+      "source_sha256": "96523bd5a5bd6c8d7ec03c2735881e83007f00cbf6a7c1949965f1038dc0b786",
+      "editorial_sha256": "a060ec3a312b8ed5ce2ce173cdaffe18ea7b36a3c01e54efa1a8f3d15c91b2b9",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.827092+00:00"
+    },
+    "sessions/session-010-combined.md": {
+      "source_sha256": "08d531e50c69fa6eec415c9eca98242c089f39e886849c0354925f000605bf13",
+      "editorial_sha256": "160692968da4fe405bf2781b225eb203be6a86b6b89dd6ddad064707b6146eea",
+      "reviewer": "agent/codex/session-010-campaign-editorial-review",
+      "reviewed_at": "2026-11-17T02:25:17.829149+00:00"
     }
   },
   "assets": {

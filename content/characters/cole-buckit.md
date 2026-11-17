@@ -116,3 +116,15 @@ Cole meets two firbolg traders and accepts three horned Toskers plus a partly us
 [^s009-gate]: Original Session 9 recording, 03:17–03:39. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-owlbear]: Original Session 9 recording, 04:00–04:18. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+Cole takes the owlbear’s aeon stone and uses it to run across the lake’s surface. He later kills the creature with Recknar’s Revenge and enters the Titan’s Gate with the group.[^s010-stone][^s010-fight][^s010-entry]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-stone]: Session 10 recording, 00:54:31–00:56:07 and 01:02:22–01:07:42.
+
+[^s010-fight]: Session 10 recording, 01:09:53–01:10:16, 01:42:48–01:47:20, 01:56:30–01:58:15 and 02:13:24–02:19:29.
+
+[^s010-entry]: Session 10 recording, 04:05:21–04:17:49.

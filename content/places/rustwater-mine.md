@@ -1,7 +1,7 @@
 ---
 type: Place
 title: Rustwater Mine — spelling provisional
-description: Recknar’s iron mine, growing gates and a lake containing a chained owlbear.
+description: Recknar’s iron mine, its underground lake and the Titan’s Gate.
 tags:
 - dapper-before-the-dawn
 - session-9
@@ -28,3 +28,19 @@ The bypass leads to a fifteen-foot drop beside a vast underground lake. Ancient-
 [^s009-boats]: Original Session 9 recording, 03:40–04:00. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-owlbear]: Original Session 9 recording, 04:00–04:18. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 10 — The owlbear and the Titan’s Gate
+
+The party defeats the owlbear and crosses the lake to a ruined encampment built among the roots of a dead tree. A battering ram and marks around the [Titan’s Gate](../lore/titans-gates.md) show earlier attempts to breach it. An attempt using resurrection beneath the door failed. The party enters the already open doors and finds three destroyed mantles.[^s010-fight][^s010-crossing][^s010-bone][^s010-entry][^s010-mantles]
+
+[Session 10](../sessions/session-010-combined.md)
+
+[^s010-fight]: Session 10 recording, 01:09:53–01:10:16, 01:42:48–01:47:20, 01:56:30–01:58:15 and 02:13:24–02:19:29.
+
+[^s010-crossing]: Session 10 recording, 03:20:41–03:37:34 and 04:04:18–04:05:20.
+
+[^s010-bone]: Session 10 recording, 03:39:07–03:46:37.
+
+[^s010-entry]: Session 10 recording, 04:05:21–04:17:49.
+
+[^s010-mantles]: Session 10 recording, 04:17:49–04:20:56 and 04:23:00–04:24:01.
