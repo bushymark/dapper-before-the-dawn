@@ -20,3 +20,15 @@ Haskel identifies the **Primly Spanked** as Signet’s ship. The metal airship h
 [Session 11](../sessions/session-011-combined.md).
 
 [^s011-patrol]: Supplied Session 11 transcript, lines 201–249, 265–271 and 769.
+
+# Session 12 — The Iron Tapestry heist
+
+During the heist, Signet leaves the circling Primly Spanked in the **Marginalia**, a smaller armed craft. She singles out Elias and confirms that she saw Cole in the woods. Cole boards her craft and brings it down. She starts to warn him about a companion before impact. Her fate after the crash remains unknown.[^s012-attack][^s012-screen][^s012-aftermath]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-attack]: Supplied YouTube subtitles, lines 445–477, 609–629, 659–699 and 713–749.
+
+[^s012-aftermath]: Supplied YouTube subtitles, lines 787–813.
+
+[^s012-screen]: Session 12 video, 02:00:00 for Shepherd of Errant Winds and The Conducter on the interface, 02:53:20 for Commodore Signet, and 03:40:00 for the Marginalia combat target.

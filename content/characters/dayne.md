@@ -128,3 +128,19 @@ Dayne invests and plays the fiddle recovered from the mine to help the living wo
 [^s011-plan]: Supplied Session 11 transcript, lines 279–401 and 763–771.
 
 [^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
+
+# Session 12 — The Iron Tapestry heist
+
+Dayne speaks with Therica about using his wife’s Glass Needle ties to open a dialogue. At the station he gets the pages to hold off on the alarm and recognizes Project Silverstrand in the manifest. Archivists keep him from reaching the chest aboard the shuttle. He tips the engine car after consulting Elias, then pulls Elias up to the rail. The incident leaves him visibly shaken.[^s012-forge][^s012-manifest][^s012-pages][^s012-engine][^s012-aftermath]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-forge]: Supplied YouTube subtitles, lines 11–143.
+
+[^s012-manifest]: Supplied YouTube subtitles, lines 251–299 and 453–465.
+
+[^s012-pages]: Supplied YouTube subtitles, lines 251–271 and 297–343.
+
+[^s012-engine]: Supplied YouTube subtitles, lines 649–677 and 729–795.
+
+[^s012-aftermath]: Supplied YouTube subtitles, lines 787–813.

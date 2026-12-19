@@ -125,3 +125,17 @@ Koris pays her respects to the owlbear, then scouts the Iron Tapestry with Swamp
 [^s011-scout]: Supplied Session 11 transcript, lines 679–707 and 763.
 
 [^s011-fey]: Supplied Session 11 transcript, lines 389–395 and 705–711.
+
+# Session 12 — The Iron Tapestry heist
+
+Koris leads the group to Alora Stop 8 and explains what she knows of Forged conductors. She and Swamp Poppy board the stopped shuttle, and Koris looks for possible exits as the two groups move through the cars.[^s012-station][^s012-glass][^s012-rail][^s012-manifest]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-station]: Supplied YouTube subtitles, lines 181–253.
+
+[^s012-glass]: Supplied YouTube subtitles, lines 193–225.
+
+[^s012-manifest]: Supplied YouTube subtitles, lines 251–299 and 453–465.
+
+[^s012-rail]: Supplied YouTube subtitles, lines 353–445.

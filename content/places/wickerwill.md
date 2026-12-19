@@ -92,3 +92,13 @@ Repairs reach 19/30 with Hull 6/10, Living Wood 7/10 and Lift 6/10. Haskel’s g
 [^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
 
 [^s011-board]: Session 11 video, 04:47:50, “Back to the Sky” repair board and dawn counter.
+
+# Session 12 — The Iron Tapestry heist
+
+During the heist, Whipperwill’s repair board shows **22/30**, with **Hull 6/10, Living Wood 8/10 and Lift 8/10**. The missing power source keeps the vessel grounded. The party’s hoped-for replacement components remain in doubt after the shuttle wreck.[^s012-board][^s012-aftermath]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-aftermath]: Supplied YouTube subtitles, lines 787–813.
+
+[^s012-board]: Session 12 video, 02:00:00 and 02:53:20. The repair board shows Hull 6/10, Living Wood 8/10 and Lift 8/10. The dawn counter shows 225 hours.

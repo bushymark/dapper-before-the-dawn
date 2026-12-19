@@ -139,3 +139,17 @@ Elias and Liger recover an owl-shaped Duo Link from the owlbear, and Elias gets 
 [^s011-patrol]: Supplied Session 11 transcript, lines 201–249, 265–271 and 769.
 
 [^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
+
+# Session 12 — The Iron Tapestry heist
+
+Elias attempts to force the shuttle to stop. He takes a blast from Haskel meant for Liger and uses Liger’s discharge to disable the rail. Once aboard, Elias has Liger shift the weight of a car and later cuts the lights while trying to reach the Project Silverstrand cargo. He and Dayne opt to bring the engine car down for possible recovery. The contents remain uncertain.[^s012-rail][^s012-attack][^s012-engine][^s012-aftermath]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-rail]: Supplied YouTube subtitles, lines 353–445.
+
+[^s012-attack]: Supplied YouTube subtitles, lines 445–477, 609–629, 659–699 and 713–749.
+
+[^s012-engine]: Supplied YouTube subtitles, lines 649–677 and 729–795.
+
+[^s012-aftermath]: Supplied YouTube subtitles, lines 787–813.

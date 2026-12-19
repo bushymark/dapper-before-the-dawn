@@ -28,3 +28,5 @@ Wiki home
 - [Session 10 — The owlbear and the Titan’s Gate](session-010-combined.md) — November 15, 2026.
 
 - [Session 11 — The Iron Tapestry](session-011-combined.md) — November 29, 2026.
+
+- [Session 12 — The Iron Tapestry heist](session-012-combined.md) — December 6, 2026.

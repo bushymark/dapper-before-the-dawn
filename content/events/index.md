@@ -29,3 +29,5 @@ Wiki home
 - [Alora escape and restoration](alora-escape-and-restoration.md).
 
 - [A Bug’s Life — the dryad and lightning bug](brightfall-dryad-vignette.md).
+
+- [The Iron Tapestry heist](iron-tapestry-heist.md).

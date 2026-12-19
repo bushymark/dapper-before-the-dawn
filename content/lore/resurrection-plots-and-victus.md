@@ -90,3 +90,15 @@ The party discusses the mine’s loss of resurrection coverage and whether to wa
 [^s010-plots]: Session 10 recording, 02:22:18–02:23:23 and 02:51:49–02:59:22.
 
 [^s010-bone]: Session 10 recording, 03:39:07–03:46:37.
+
+# Session 12 — The Iron Tapestry heist
+
+The GM confirms that this Iron Tapestry route has resurrection coverage. Elias relies on it when weighing the risks of stopping the train. Haskel questions that assumption, citing the possibility of failure and harm to passengers. The GM describes the deaths in the wrecked engine car as temporary. The party has yet to observe a return.[^s012-glass][^s012-rail][^s012-engine]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-glass]: Supplied YouTube subtitles, lines 193–225.
+
+[^s012-rail]: Supplied YouTube subtitles, lines 353–445.
+
+[^s012-engine]: Supplied YouTube subtitles, lines 649–677 and 729–795.

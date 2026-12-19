@@ -182,3 +182,17 @@ Maren’s airship repair check for this downtime is deferred to the next session
 [Session 11](../sessions/session-011-combined.md).
 
 [^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
+
+# Session 12 — The Iron Tapestry heist
+
+Maren completes the deferred living wood check, which fails. He studies the longer nights and questions whether a Feywild shift could explain them. During the heist he uses Shepherd of Errant Winds and Commands the Conductor to look away.[^s012-repair][^s012-sky][^s012-conductor][^s012-screen]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-repair]: Supplied YouTube subtitles, lines 145–169.
+
+[^s012-sky]: Supplied YouTube subtitles, lines 163–181.
+
+[^s012-conductor]: Supplied YouTube subtitles, lines 185–187, 223–225, 535–559, 569–611 and 683–693.
+
+[^s012-screen]: Session 12 video, 02:00:00 for Shepherd of Errant Winds and The Conducter on the interface, 02:53:20 for Commodore Signet, and 03:40:00 for the Marginalia combat target.

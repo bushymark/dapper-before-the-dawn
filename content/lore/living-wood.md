@@ -34,3 +34,13 @@ Dayne plays his invested fiddle at Whipperwill to work with the living wood. By 
 [^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
 
 [^s011-board]: Session 11 video, 04:47:50, “Back to the Sky” repair board and dawn counter.
+
+# Session 12 — The Iron Tapestry heist
+
+Emeric tells Dayne that Whipperwill began accepting his healing magic after the living wood recognized Dayne. The board displays Living Wood 8/10 during the heist. The source of Dayne’s connection remains open.[^s012-repair][^s012-board]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-repair]: Supplied YouTube subtitles, lines 145–169.
+
+[^s012-board]: Session 12 video, 02:00:00 and 02:53:20. The repair board shows Hull 6/10, Living Wood 8/10 and Lift 8/10. The dawn counter shows 225 hours.

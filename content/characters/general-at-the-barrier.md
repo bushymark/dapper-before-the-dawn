@@ -47,3 +47,11 @@ During the recovery discussion, the Rios party recalls Irdra’s visit to the ba
 [Session 6](../sessions/session-006-combined.md).
 
 [^s006]: Original recording, 01:53:00–01:57:00. Local machine transcript compared with supplied transcript; no independent audio listening or speaker diarization.
+
+# Session 12 — The Iron Tapestry heist
+
+Therica recalls Irdra’s arrival at the barrier, accompanied by an army and ships off the coast, and remembers her demand for people from Dochas Ùr. Maren connects the name to his dream. Dayne says the expedition was unfamiliar to him, and the Court’s account of the mission was tightly held. Therica’s recollection is a second perspective on the encounter. Maren’s relationship to the child in the dream remains open.[^s012-irdra]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-irdra]: Supplied YouTube subtitles, lines 27–77.

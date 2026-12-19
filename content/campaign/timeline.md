@@ -188,3 +188,19 @@ The party leaves the Titan’s Gate and brings the iron back to the forge. Signe
 [^s011-scout]: Supplied Session 11 transcript, lines 679–707 and 763.
 
 [^s011-board]: Session 11 video, 04:47:50, “Back to the Sky” repair board and dawn counter.
+
+# Session 12 — The Iron Tapestry heist
+
+On December 6, the party boards the final shuttle out of Alora Valley to seek engine parts. Signet’s craft and the engine car fall during the fight. The group reaches the wreck with Cole alive and salvage still uncertain. The repair board reads 22/30, and 225 hours have passed since dawn.[^s012-manifest][^s012-rail][^s012-attack][^s012-aftermath][^s012-board]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-manifest]: Supplied YouTube subtitles, lines 251–299 and 453–465.
+
+[^s012-rail]: Supplied YouTube subtitles, lines 353–445.
+
+[^s012-attack]: Supplied YouTube subtitles, lines 445–477, 609–629, 659–699 and 713–749.
+
+[^s012-aftermath]: Supplied YouTube subtitles, lines 787–813.
+
+[^s012-board]: Session 12 video, 02:00:00 and 02:53:20. The repair board shows Hull 6/10, Living Wood 8/10 and Lift 8/10. The dawn counter shows 225 hours.

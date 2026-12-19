@@ -111,3 +111,15 @@ Therica keeps watch at the mine ropes and later helps with the wooden hull. She 
 [^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
 
 [^s011-fey]: Supplied Session 11 transcript, lines 389–395 and 705–711.
+
+# Session 12 — The Iron Tapestry heist
+
+Before the raid, Therica tells Maren and Dayne she fears the group is repeating a cycle of violence with the Court. She remembers Irdra’s demands at the barrier and hopes the people of Eok will see Dochas Ùr’s champions as potential allies. She stays behind near Whipperwill during the heist.[^s012-forge][^s012-irdra][^s012-station]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-forge]: Supplied YouTube subtitles, lines 11–143.
+
+[^s012-irdra]: Supplied YouTube subtitles, lines 27–77.
+
+[^s012-station]: Supplied YouTube subtitles, lines 181–253.

@@ -142,3 +142,17 @@ Cole mourns the mantles and explains what he knows about their wait in the dark.
 [^s011-spar]: Supplied Session 11 transcript, lines 619–677.
 
 [^s011-salvage]: Supplied Session 11 transcript, lines 725–759 and 773–783.
+
+# Session 12 — The Iron Tapestry heist
+
+Cole helps bind the station’s pages, then uses his aeon stone during the approach to the stopped shuttle. He jumps onto the Marginalia and brings it down with Signet aboard. The fall leaves him at 1 HP before the others reach him.[^s012-pages][^s012-rail][^s012-attack][^s012-aftermath]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-pages]: Supplied YouTube subtitles, lines 251–271 and 297–343.
+
+[^s012-rail]: Supplied YouTube subtitles, lines 353–445.
+
+[^s012-attack]: Supplied YouTube subtitles, lines 445–477, 609–629, 659–699 and 713–749.
+
+[^s012-aftermath]: Supplied YouTube subtitles, lines 787–813.

@@ -65,3 +65,17 @@ The party brings the mine’s iron to the forge and advances the repair board to
 [^s011-scout]: Supplied Session 11 transcript, lines 679–707 and 763.
 
 [^s011-board]: Session 11 video, 04:47:50, “Back to the Sky” repair board and dawn counter.
+
+# Session 12 — The Iron Tapestry heist
+
+Whipperwill’s repair board shows **22/30** during the heist. The party stops and boards a shuttle to secure precision engine components. The engine car and the Marginalia both crash. Salvage is still pending, including whether the Silverstrand cargo survived.[^s012-board][^s012-glass][^s012-rail][^s012-aftermath]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-glass]: Supplied YouTube subtitles, lines 193–225.
+
+[^s012-rail]: Supplied YouTube subtitles, lines 353–445.
+
+[^s012-aftermath]: Supplied YouTube subtitles, lines 787–813.
+
+[^s012-board]: Session 12 video, 02:00:00 and 02:53:20. The repair board shows Hull 6/10, Living Wood 8/10 and Lift 8/10. The dawn counter shows 225 hours.

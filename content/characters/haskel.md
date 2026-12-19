@@ -129,3 +129,17 @@ Haskel identifies Signet’s airship and helps Elias reach the underside of Whip
 [^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
 
 [^s011-spar]: Supplied Session 11 transcript, lines 619–677.
+
+# Session 12 — The Iron Tapestry heist
+
+Haskel recognizes the rail’s sable glass and knows its sonic vulnerability. He challenges Elias over the risk to passengers, pulls away his tool and attacks Liger to try to prevent the discharge. Aboard the shuttle, he starts uncoupling the cannon car to keep it from being used against the Court. He later uses gravity to lower the group to the wreck.[^s012-glass][^s012-rail][^s012-attack][^s012-aftermath]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-glass]: Supplied YouTube subtitles, lines 193–225.
+
+[^s012-rail]: Supplied YouTube subtitles, lines 353–445.
+
+[^s012-attack]: Supplied YouTube subtitles, lines 445–477, 609–629, 659–699 and 713–749.
+
+[^s012-aftermath]: Supplied YouTube subtitles, lines 787–813.

@@ -138,3 +138,15 @@ Repairs and the missing engine are immediate obstacles to resuming the sky inves
 [^s011-night]: Supplied Session 11 transcript, lines 297–299, 583–589, 647 and 761.
 
 [^s011-board]: Session 11 video, 04:47:50, “Back to the Sky” repair board and dawn counter.
+
+# Session 12 — The Iron Tapestry heist
+
+The dawn counter reaches 225 hours. Maren suspects a connection to the event that drew the Court’s attention during the party’s time in the Astral Sea. The effort to recover an engine for Whipperwill ends at the train wreck with salvage still pending.[^s012-sky][^s012-board][^s012-aftermath]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-sky]: Supplied YouTube subtitles, lines 163–181.
+
+[^s012-aftermath]: Supplied YouTube subtitles, lines 787–813.
+
+[^s012-board]: Session 12 video, 02:00:00 and 02:53:20. The repair board shows Hull 6/10, Living Wood 8/10 and Lift 8/10. The dawn counter shows 225 hours.

@@ -31,3 +31,5 @@ Wiki home
 - [Titan’s Gates](titans-gates.md) — Rios accounts and the open gate at Rustwater.
 
 - [Iron Tapestry](iron-tapestry.md) — the intercity rail service and Alora Stop 8.
+
+- [Project Silverstrand](project-silverstrand.md) — the Corvallis project and its guarded cargo.

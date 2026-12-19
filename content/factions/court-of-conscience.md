@@ -124,3 +124,15 @@ The party identifies Commodore Signet’s Primly Spanked on two reconnaissance p
 [Session 11](../sessions/session-011-combined.md).
 
 [^s011-patrol]: Supplied Session 11 transcript, lines 201–249, 265–271 and 769.
+
+# Session 12 — The Iron Tapestry heist
+
+Court pages at Stop 8 have orders to apprehend people matching the party’s description. The station manifest lists Project Silverstrand cargo bound for eventual destruction in Brightfall. Signet attacks the party from the Marginalia while her flagship circles above.[^s012-pages][^s012-manifest][^s012-attack]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-manifest]: Supplied YouTube subtitles, lines 251–299 and 453–465.
+
+[^s012-pages]: Supplied YouTube subtitles, lines 251–271 and 297–343.
+
+[^s012-attack]: Supplied YouTube subtitles, lines 445–477, 609–629, 659–699 and 713–749.

@@ -147,3 +147,17 @@ The party escapes the mine with ore, works on Whipperwill under Court surveillan
 [^s011-scout]: Supplied Session 11 transcript, lines 679–707 and 763.
 
 [^s011-night]: Supplied Session 11 transcript, lines 297–299, 583–589, 647 and 761.
+
+# Session 12 — The Iron Tapestry heist
+
+Seeking parts for Whipperwill, the party boards an Iron Tapestry shuttle carrying remnants of Project Silverstrand. The heist ends with Signet’s craft and the engine car wrecked below the rail. Recovery of the cargo and usable components remains open.[^s012-manifest][^s012-rail][^s012-attack][^s012-aftermath]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-manifest]: Supplied YouTube subtitles, lines 251–299 and 453–465.
+
+[^s012-rail]: Supplied YouTube subtitles, lines 353–445.
+
+[^s012-attack]: Supplied YouTube subtitles, lines 445–477, 609–629, 659–699 and 713–749.
+
+[^s012-aftermath]: Supplied YouTube subtitles, lines 787–813.

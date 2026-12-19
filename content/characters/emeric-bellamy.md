@@ -146,3 +146,17 @@ Emeric shares that Apherion considers a place like the gate interior a possible 
 [^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
 
 [^s011-salvage]: Supplied Session 11 transcript, lines 725–759 and 773–783.
+
+# Session 12 — The Iron Tapestry heist
+
+Emeric tells Dayne that the living wood began accepting his healing once it recognized Dayne. At the station he tries to interrupt the dispute between Haskel and Elias. Once aboard, he supports the group with healing and suppresses the Conductor’s hostile actions with Calm.[^s012-repair][^s012-rail][^s012-manifest][^s012-conductor]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-repair]: Supplied YouTube subtitles, lines 145–169.
+
+[^s012-manifest]: Supplied YouTube subtitles, lines 251–299 and 453–465.
+
+[^s012-rail]: Supplied YouTube subtitles, lines 353–445.
+
+[^s012-conductor]: Supplied YouTube subtitles, lines 185–187, 223–225, 535–559, 569–611 and 683–693.

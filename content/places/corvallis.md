@@ -30,3 +30,11 @@ Commodore Signet supervised Elias’s project and reported on it for the Court. 
 [Session 11](../sessions/session-011-combined.md).
 
 [^s011-patrol]: Supplied Session 11 transcript, lines 201–249, 265–271 and 769.
+
+# Session 12 — The Iron Tapestry heist
+
+Dayne connects Project Silverstrand and Elias’s imprisonment to the destruction of Corvallis. The disaster overwhelmed the city’s resurrection plot. The station manifest identifies pieces of the project for onward shipment to Brightfall and destruction.[^s012-manifest]
+
+[Session 12](../sessions/session-012-combined.md).
+
+[^s012-manifest]: Supplied YouTube subtitles, lines 251–299 and 453–465.
