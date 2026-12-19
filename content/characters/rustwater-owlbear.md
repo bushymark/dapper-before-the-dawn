@@ -31,3 +31,11 @@ The light orbiting the owlbear was an aeon stone that let it walk on water. The 
 [^s010-fight]: Session 10 recording, 01:09:53–01:10:16, 01:42:48–01:47:20, 01:56:30–01:58:15 and 02:13:24–02:19:29.
 
 [^s010-recovery]: Session 10 recording, 02:37:54–02:44:00.
+
+# Session 11 — The Iron Tapestry
+
+Koris and Emeric pay respects to the owlbear during the return crossing. Elias and Liger recover an owl-shaped Duo Link from its stomach.[^s011-return]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-return]: Supplied Session 11 transcript, lines 153–199.

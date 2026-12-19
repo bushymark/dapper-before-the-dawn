@@ -127,3 +127,15 @@ During the fight Elias is outside Emeric’s mental link. At the gate, he propos
 [^s010-lore]: Session 10 recording, 03:52:18–04:03:33.
 
 [^s010-entry]: Session 10 recording, 04:05:21–04:17:49.
+
+# Session 11 — The Iron Tapestry
+
+Elias and Liger recover an owl-shaped Duo Link from the owlbear, and Elias gets the translation device working. He forms metal and installs ship piping with Haskel’s assistance. He starts a consumable target light, with final components still to be settled. Signet, whose ship passes over the forest, oversaw and reported on his work in Corvallis.[^s011-return][^s011-patrol][^s011-work]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-return]: Supplied Session 11 transcript, lines 153–199.
+
+[^s011-patrol]: Supplied Session 11 transcript, lines 201–249, 265–271 and 769.
+
+[^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.

@@ -26,3 +26,13 @@ The party still needs a replacement or restored source of lift. Elias surveys th
 [^s009-scar]: Original Session 9 recording, 01:10–01:20. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-mine]: Original Session 9 recording, 01:41–02:07; 02:27–02:44. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 11 — The Iron Tapestry
+
+Elias identifies the chain reactor as the part the Court removed after the crash. The party considers rebuilding the engine or adapting components from the Iron Tapestry to power the ship.[^s011-engine][^s011-plan]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-engine]: Supplied Session 11 transcript, lines 293–299 and 403–405.
+
+[^s011-plan]: Supplied Session 11 transcript, lines 279–401 and 763–771.

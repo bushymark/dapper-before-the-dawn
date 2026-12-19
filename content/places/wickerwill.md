@@ -80,3 +80,15 @@ The first repair round reaches 6/30 progress: Hull 3/10, Living Wood 3/10, Lift 
 [^s009-trade]: Original Session 9 recording, 00:41–01:09. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-mine]: Original Session 9 recording, 01:41–02:07; 02:27–02:44. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 11 — The Iron Tapestry
+
+Repairs reach 19/30 with Hull 6/10, Living Wood 7/10 and Lift 6/10. Haskel’s gravity manipulation allows Elias to reach the underside. An engine or equivalent power source remains the obstacle to flight.[^s011-board][^s011-work][^s011-engine]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-engine]: Supplied Session 11 transcript, lines 293–299 and 403–405.
+
+[^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
+
+[^s011-board]: Session 11 video, 04:47:50, “Back to the Sky” repair board and dawn counter.

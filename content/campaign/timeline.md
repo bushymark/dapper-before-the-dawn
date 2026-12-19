@@ -174,3 +174,17 @@ On November 15, the party kills the chained owlbear, crosses the Rustwater lake 
 [^s010-crossing]: Session 10 recording, 03:20:41–03:37:34 and 04:04:18–04:05:20.
 
 [^s010-mantles]: Session 10 recording, 04:17:49–04:20:56 and 04:23:00–04:24:01.
+
+# Session 11 — The Iron Tapestry
+
+The party leaves the Titan’s Gate and brings the iron back to the forge. Signet’s airship scouts the forest while Whipperwill’s repairs reach 19/30. Koris finds an Iron Tapestry stop. At the end of downtime, 216 hours have elapsed since dawn.[^s011-return][^s011-patrol][^s011-board][^s011-scout]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-return]: Supplied Session 11 transcript, lines 153–199.
+
+[^s011-patrol]: Supplied Session 11 transcript, lines 201–249, 265–271 and 769.
+
+[^s011-scout]: Supplied Session 11 transcript, lines 679–707 and 763.
+
+[^s011-board]: Session 11 video, 04:47:50, “Back to the Sky” repair board and dawn counter.

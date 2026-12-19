@@ -49,3 +49,19 @@ The party spends its time below Rustwater Mine investigating the lake and gate. 
 [^s010-start]: Session 10 recording, 00:01:51–00:12:00.
 
 [^s010-mantles]: Session 10 recording, 04:17:49–04:20:56 and 04:23:00–04:24:01.
+
+# Session 11 — The Iron Tapestry
+
+The party brings the mine’s iron to the forge and advances the repair board to **19/30** with **Hull 6/10, Living Wood 7/10 and Lift 6/10**. A replacement engine or power source is still needed. Koris finds an Iron Tapestry station as the group considers taking engine parts from a train. Maren’s repair roll remains pending.[^s011-return][^s011-engine][^s011-board][^s011-scout][^s011-work]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-return]: Supplied Session 11 transcript, lines 153–199.
+
+[^s011-engine]: Supplied Session 11 transcript, lines 293–299 and 403–405.
+
+[^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
+
+[^s011-scout]: Supplied Session 11 transcript, lines 679–707 and 763.
+
+[^s011-board]: Session 11 video, 04:47:50, “Back to the Sky” repair board and dawn counter.

@@ -24,3 +24,13 @@ The mine’s growing metal and stone raise an analogy, but a shared origin is no
 [^s009-repairs]: Original Session 9 recording 00:34–00:41; 01:05–01:09. Machine transcription; selected repair-board frame at01:06:40.
 
 [^s009-boats]: Original Session 9 recording 03:47–03:56. Machine transcription; no independent listening or diarization.
+
+# Session 11 — The Iron Tapestry
+
+Dayne plays his invested fiddle at Whipperwill to work with the living wood. By the end of downtime the board shows Living Wood 7/10.[^s011-work][^s011-board]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
+
+[^s011-board]: Session 11 video, 04:47:50, “Back to the Sky” repair board and dawn counter.

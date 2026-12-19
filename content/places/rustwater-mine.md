@@ -44,3 +44,13 @@ The party defeats the owlbear and crosses the lake to a ruined encampment built 
 [^s010-entry]: Session 10 recording, 04:05:21–04:17:49.
 
 [^s010-mantles]: Session 10 recording, 04:17:49–04:20:56 and 04:23:00–04:24:01.
+
+# Session 11 — The Iron Tapestry
+
+The party leaves the gate together and carries the iron ore to the forge. Cole later returns for the mantle ashes and salvage, discovering a long white feather with prismatic coloring. Its source is unknown.[^s011-return][^s011-salvage]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-return]: Supplied Session 11 transcript, lines 153–199.
+
+[^s011-salvage]: Supplied Session 11 transcript, lines 725–759 and 773–783.

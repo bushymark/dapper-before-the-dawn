@@ -33,3 +33,13 @@ The party finds three destroyed mantles inside [Rustwater’s Titan’s Gate](ti
 [Session 10](../sessions/session-010-combined.md)
 
 [^s010-mantles]: Session 10 recording, 04:17:49–04:20:56 and 04:23:00–04:24:01.
+
+# Session 11 — The Iron Tapestry
+
+Cole describes mantles first being aware in a darkness without a stable sense of self or time. In his account, when a mortal comes, one mantle can leave with them and the others return to waiting. He says seeing three destroyed is new to him. Cole takes their ashes into his own flames and armor. A scorched map scrap still shows the three pedestals.[^s011-gate][^s011-salvage]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-gate]: Supplied Session 11 transcript, lines 63–153 and 155.
+
+[^s011-salvage]: Supplied Session 11 transcript, lines 725–759 and 773–783.

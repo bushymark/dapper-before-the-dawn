@@ -118,3 +118,13 @@ Dayne pulls the unconscious Emeric out of the path of falling stalactites. He re
 [^s010-fight]: Session 10 recording, 01:09:53–01:10:16, 01:42:48–01:47:20, 01:56:30–01:58:15 and 02:13:24–02:19:29.
 
 [^s010-crossing]: Session 10 recording, 03:20:41–03:37:34 and 04:04:18–04:05:20.
+
+# Session 11 — The Iron Tapestry
+
+Dayne invests and plays the fiddle recovered from the mine to help the living wood. His spindle runs again, though its condition is fragile. He wants to let his family know he is alive and discusses passing a message through Lastings. The trip timing is undecided.[^s011-work][^s011-plan]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-plan]: Supplied Session 11 transcript, lines 279–401 and 763–771.
+
+[^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.

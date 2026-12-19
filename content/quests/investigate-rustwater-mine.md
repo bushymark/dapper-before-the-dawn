@@ -41,3 +41,15 @@ The owlbear is dead and the far shore has been reached. The party enters the [Ti
 [^s010-lore]: Session 10 recording, 03:52:18–04:03:33.
 
 [^s010-mantles]: Session 10 recording, 04:17:49–04:20:56 and 04:23:00–04:24:01.
+
+# Session 11 — The Iron Tapestry
+
+The group returns to the surface with its ore. Cole later retrieves the mantle ashes and salvages roughly 20 gp worth of material, finding an unexplained white feather. The identity of the mantle destroyer and the reason the gate stays open remain unresolved.[^s011-return][^s011-gate][^s011-salvage]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-gate]: Supplied Session 11 transcript, lines 63–153 and 155.
+
+[^s011-return]: Supplied Session 11 transcript, lines 153–199.
+
+[^s011-salvage]: Supplied Session 11 transcript, lines 725–759 and 773–783.

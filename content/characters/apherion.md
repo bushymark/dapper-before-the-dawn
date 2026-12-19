@@ -83,3 +83,11 @@ The GM corrects the reattachment scene: Emeric knelt and put his arm into the ga
 [Session 9](../sessions/session-009-combined.md).
 
 [^s009-retcon]: Original Session 9 recording, 00:06:40–00:08:10. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 11 — The Iron Tapestry
+
+Emeric shares that Apherion considers a place like the Titan’s Gate interior a possible origin. Apherion cautions that the similarity does not prove a shared origin.[^s011-apherion]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-apherion]: Supplied Session 11 transcript, lines 91–135 and 457–555.

@@ -113,3 +113,15 @@ Koris follows Swamp Poppy toward the chained owlbear. During the fight she and P
 [^s010-fight]: Session 10 recording, 01:09:53–01:10:16, 01:42:48–01:47:20, 01:56:30–01:58:15 and 02:13:24–02:19:29.
 
 [^s010-entry]: Session 10 recording, 04:05:21–04:17:49.
+
+# Session 11 — The Iron Tapestry
+
+Koris pays her respects to the owlbear, then scouts the Iron Tapestry with Swamp Poppy. She locates a station on the Lastings Valley branch, shares the route, and cooks a mushroom medley. She asks Therica about her curse and starts learning about fey magic.[^s011-return][^s011-scout][^s011-fey]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-return]: Supplied Session 11 transcript, lines 153–199.
+
+[^s011-scout]: Supplied Session 11 transcript, lines 679–707 and 763.
+
+[^s011-fey]: Supplied Session 11 transcript, lines 389–395 and 705–711.

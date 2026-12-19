@@ -22,3 +22,5 @@ Wiki home
 - [Session 8 downtime and pursuit rulings](session-008-downtime.md).
 
 - [Session 9 — repairs and expedition rulings](session-009-adjudications.md).
+
+- [Session 11 downtime rulings](session-011-downtime.md).

@@ -131,3 +131,19 @@ The party survives the owlbear encounter below Rustwater Mine, then crosses the 
 [^s010-entry]: Session 10 recording, 04:05:21–04:17:49.
 
 [^s010-mantles]: Session 10 recording, 04:17:49–04:20:56 and 04:23:00–04:24:01.
+
+# Session 11 — The Iron Tapestry
+
+The party escapes the mine with ore, works on Whipperwill under Court surveillance, and scouts a possible source of engine parts on the [Iron Tapestry](../lore/iron-tapestry.md). Night continues through the repair week.[^s011-return][^s011-patrol][^s011-engine][^s011-scout][^s011-night]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-return]: Supplied Session 11 transcript, lines 153–199.
+
+[^s011-patrol]: Supplied Session 11 transcript, lines 201–249, 265–271 and 769.
+
+[^s011-engine]: Supplied Session 11 transcript, lines 293–299 and 403–405.
+
+[^s011-scout]: Supplied Session 11 transcript, lines 679–707 and 763.
+
+[^s011-night]: Supplied Session 11 transcript, lines 297–299, 583–589, 647 and 761.

@@ -27,3 +27,15 @@ The dark metal doors stand ajar without the expected resistance. Light fades at 
 [^s010-entry]: Session 10 recording, 04:05:21–04:17:49.
 
 [^s010-mantles]: Session 10 recording, 04:17:49–04:20:56 and 04:23:00–04:24:01.
+
+# Session 11 — The Iron Tapestry
+
+The party leaves the Rustwater gate together. It remains ajar, and Cole returns alone for the ashes during downtime. Emeric shares that Apherion considers a similar interior a plausible place to conceal an object like itself. Its origin and the reason the doors stay open remain unknown.[^s011-gate][^s011-apherion][^s011-salvage]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-gate]: Supplied Session 11 transcript, lines 63–153 and 155.
+
+[^s011-apherion]: Supplied Session 11 transcript, lines 91–135 and 457–555.
+
+[^s011-salvage]: Supplied Session 11 transcript, lines 725–759 and 773–783.

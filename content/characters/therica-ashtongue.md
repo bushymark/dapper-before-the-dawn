@@ -99,3 +99,15 @@ Therica gathers food and makes a drafting surface for Elias from unused pages of
 [^s009-supplies]: Original Session 9 recording, 01:20–01:41. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
 [^s009-theory]: Original Session 9 recording, 02:55–03:17. Local machine transcription and selected video review; no independent listening or speaker diarization.
+
+# Session 11 — The Iron Tapestry
+
+Therica keeps watch at the mine ropes and later helps with the wooden hull. She tells Koris that a fey sorceress placed the curse on her because she was the Pillars’ point of contact. Therica says its effect extends to all metal and that touching it would kill her. She rules herself out of boarding the train on that basis.[^s011-return][^s011-work][^s011-fey]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-return]: Supplied Session 11 transcript, lines 153–199.
+
+[^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
+
+[^s011-fey]: Supplied Session 11 transcript, lines 389–395 and 705–711.

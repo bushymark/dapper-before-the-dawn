@@ -116,3 +116,11 @@ The Court’s continuing pursuit remains a concern despite the woodland respite.
 [^s008-p2]: Original Part 2 recording; Part2 00:23–00:46; 02:18–02:58; 03:15–03:17; supplied P62–81,228–290,299–302.
 
 [^s008-yt]: Supplied YouTube transcript; Part2 00:23–00:46; 02:18–02:58; 03:15–03:17; supplied P62–81,228–290,299–302.
+
+# Session 11 — The Iron Tapestry
+
+The party identifies Commodore Signet’s Primly Spanked on two reconnaissance passes over the forest. Cole believes the Court may be narrowing its search and may still assume the Citizens are captives. The group expects any capture operation to involve gorgons.[^s011-patrol]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-patrol]: Supplied Session 11 transcript, lines 201–249, 265–271 and 769.

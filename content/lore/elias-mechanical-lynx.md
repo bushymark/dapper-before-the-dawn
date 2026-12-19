@@ -27,3 +27,11 @@ Elias has Liger help move gathered iron toward the rope at Rustwater Mine. No co
 [Session 9](../sessions/session-009-combined.md).
 
 [^s009-mine]: Original Session 9 recording 02:40–02:44. Local machine transcription; no independent listening or diarization.
+
+# Session 11 — The Iron Tapestry
+
+Liger helps Elias recover a Duo Link from the owlbear and climbs out of Rustwater Mine after receiving healing from Emeric.[^s011-return]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-return]: Supplied Session 11 transcript, lines 153–199.

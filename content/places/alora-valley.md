@@ -44,3 +44,13 @@ The retirement celebration becomes a fight after the play/fireworks diversion dr
 [Session 7](../sessions/session-007-combined.md).
 
 [^s007]: Original recording, 00:15:20–00:34:00; 02:11:30–02:49:30; 03:03:30–03:08:30.
+
+# Session 11 — The Iron Tapestry
+
+Alora Valley supplies freight carried by the Iron Tapestry. Koris locates Alora’s Stop 8 on the Lastings Valley branch near the party’s repair camp.[^s011-plan][^s011-scout]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-plan]: Supplied Session 11 transcript, lines 279–401 and 763–771.
+
+[^s011-scout]: Supplied Session 11 transcript, lines 679–707 and 763.

@@ -22,3 +22,11 @@ Elias’s trial concerned work recovered from Corvallis, now sealed aboard Whipp
 [^s002-ship]: Original Session 2 recording, 00:24–00:29; 02:31–02:32. Local machine transcription; no independent listening or diarization.
 
 [^s002-interview]: Original Session 2 recording, 01:53–02:02. Local machine transcription; no independent listening or diarization.
+
+# Session 11 — The Iron Tapestry
+
+Commodore Signet supervised Elias’s project and reported on it for the Court. She was on the outskirts when Corvallis was destroyed and survived.[^s011-patrol]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-patrol]: Supplied Session 11 transcript, lines 201–249, 265–271 and 769.

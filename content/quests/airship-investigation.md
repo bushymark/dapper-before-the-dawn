@@ -126,3 +126,15 @@ Haskel’s living-sun explanation does not convince the group that the impacts a
 [^s008-p2]: Original Part 2 recording; Part2 02:28–03:17; supplied P251–302.
 
 [^s008-yt]: Supplied YouTube transcript; Part2 02:28–03:17; supplied P251–302.
+
+# Session 11 — The Iron Tapestry
+
+Repairs and the missing engine are immediate obstacles to resuming the sky investigation. Daylight has failed to return for 216 hours at the end of the session. The cause of the prolonged night remains open.[^s011-engine][^s011-board][^s011-night]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-engine]: Supplied Session 11 transcript, lines 293–299 and 403–405.
+
+[^s011-night]: Supplied Session 11 transcript, lines 297–299, 583–589, 647 and 761.
+
+[^s011-board]: Session 11 video, 04:47:50, “Back to the Sky” repair board and dawn counter.

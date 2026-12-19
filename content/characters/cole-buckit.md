@@ -128,3 +128,17 @@ Cole takes the owlbear’s aeon stone and uses it to run across the lake’s sur
 [^s010-fight]: Session 10 recording, 01:09:53–01:10:16, 01:42:48–01:47:20, 01:56:30–01:58:15 and 02:13:24–02:19:29.
 
 [^s010-entry]: Session 10 recording, 04:05:21–04:17:49.
+
+# Session 11 — The Iron Tapestry
+
+Cole mourns the mantles and explains what he knows about their wait in the dark. He helps patch the hull, trains Haskel, and returns to the mine for salvage. He gathers the mantle ashes into his flames and armor and takes a prismatic white feather whose origin is unclear.[^s011-gate][^s011-work][^s011-spar][^s011-salvage]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-gate]: Supplied Session 11 transcript, lines 63–153 and 155.
+
+[^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
+
+[^s011-spar]: Supplied Session 11 transcript, lines 619–677.
+
+[^s011-salvage]: Supplied Session 11 transcript, lines 725–759 and 773–783.

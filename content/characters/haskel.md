@@ -115,3 +115,17 @@ Haskel helps heal Emeric after the owlbear fight and recovers a lyre from the ru
 [^s010-recovery]: Session 10 recording, 02:37:54–02:44:00.
 
 [^s010-crossing]: Session 10 recording, 03:20:41–03:37:34 and 04:04:18–04:05:20.
+
+# Session 11 — The Iron Tapestry
+
+Haskel identifies Signet’s airship and helps Elias reach the underside of Whipperwill by altering local gravity. He asks Cole to train him so he can defend his own choices. The sparring removes his noncombatant penalty. He still wants to retrieve Bernard’s message.[^s011-patrol][^s011-work][^s011-spar][^s011-plan]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-patrol]: Supplied Session 11 transcript, lines 201–249, 265–271 and 769.
+
+[^s011-plan]: Supplied Session 11 transcript, lines 279–401 and 763–771.
+
+[^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
+
+[^s011-spar]: Supplied Session 11 transcript, lines 619–677.

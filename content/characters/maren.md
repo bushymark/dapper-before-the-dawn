@@ -174,3 +174,11 @@ Maren treats Emeric’s wounds. At the Titan’s Gate he identifies evidence of 
 [^s010-bone]: Session 10 recording, 03:39:07–03:46:37.
 
 [^s010-lore]: Session 10 recording, 03:52:18–04:03:33.
+
+# Session 11 — The Iron Tapestry
+
+Maren’s airship repair check for this downtime is deferred to the next session.[^s011-work]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.

@@ -132,3 +132,17 @@ The owlbear wounds Emeric badly enough to knock him unconscious. After receiving
 [^s010-recovery]: Session 10 recording, 02:37:54–02:44:00.
 
 [^s010-crossing]: Session 10 recording, 03:20:41–03:37:34 and 04:04:18–04:05:20.
+
+# Session 11 — The Iron Tapestry
+
+Emeric shares that Apherion considers a place like the gate interior a possible origin for the gauntlet. He helps heal Liger and works on Whipperwill during downtime. When he checks on Cole about the mantle ashes, Cole compares the loss to losing family.[^s011-apherion][^s011-return][^s011-work][^s011-salvage]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-return]: Supplied Session 11 transcript, lines 153–199.
+
+[^s011-apherion]: Supplied Session 11 transcript, lines 91–135 and 457–555.
+
+[^s011-work]: Supplied Session 11 transcript, lines 439–465, 565–619, 679–685, 711–721 and 765.
+
+[^s011-salvage]: Supplied Session 11 transcript, lines 725–759 and 773–783.

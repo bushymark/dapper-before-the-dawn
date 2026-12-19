@@ -29,3 +29,13 @@ Even if the dispersed sun was evading impact, the reason for the meteor and the 
 [^s008-p2]: Original Part 2 recording; Part 2 02:28:00–02:43:00; 02:54:00–03:00:30; supplied paragraphs 251–269, 283–291.
 
 [^s008-yt]: Supplied YouTube transcript; Part 2 02:28:00–02:43:00; 02:54:00–03:00:30; supplied paragraphs 251–269, 283–291.
+
+# Session 11 — The Iron Tapestry
+
+After a short day, night continues through the group’s downtime near Whipperwill. The clock reaches 216 hours since dawn. The party has yet to establish the cause.[^s011-night][^s011-board]
+
+[Session 11](../sessions/session-011-combined.md).
+
+[^s011-night]: Supplied Session 11 transcript, lines 297–299, 583–589, 647 and 761.
+
+[^s011-board]: Session 11 video, 04:47:50, “Back to the Sky” repair board and dawn counter.

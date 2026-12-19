@@ -32,6 +32,7 @@ description: Characters — campaign history and connections.
 - [Paedan Dahhm](paedan-dahhm.md)
 - [Therus](therus.md)
 - [General Maochao](general-maochao.md)
+- [Commodore Signet](commodore-signet.md) — Court officer associated with the Primly Spanked.
 - [Irdra — general at the gate](general-at-the-barrier.md)
 - [Whipperwill’s captain — name unknown](wickerwill-captain.md)
 
