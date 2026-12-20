@@ -28,7 +28,7 @@ The forest’s starving wolves show another cost: creatures can die of hunger an
 
 # Origin of the spell
 
-A Forged from Rios named **[Yan Savos](../characters/yan-savos.md)** reportedly gave the Court this magic in exchange for a fleet of nine dreadnought-scale skyships. The Court tested it for two or three years before the first plot, checking possible changes to people and harm to their souls. He departed into the astral sea and has not returned in the account given.[^s005]
+A Forged from Rios named **[Yann Savos](../characters/yan-savos.md)** reportedly gave the Court this magic in exchange for a fleet of nine dreadnought-scale skyships. The Court tested it for two or three years before the first plot, checking possible changes to people and harm to their souls. He departed into the astral sea and has not returned in the account given.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 

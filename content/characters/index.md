@@ -38,8 +38,8 @@ description: Characters — campaign history and connections.
 
 - [Reknar — the mysterious blacksmith](mysterious-blacksmith.md)
 - [Smidgen — the patchwork](smidgen.md)
-- [Tallow — spelling provisional](tallow.md)
-- [Yan Savos — spelling provisional](yan-savos.md)
+- [Tallow](tallow.md)
+- [Yann Savos](yan-savos.md)
 
 - [Dr. Ustilavf](doctor-ustalav.md) — rejected faculty candidate.
 - [The three young inventors](glass-needle-young-inventors.md) — Professor Finn, Tunkey, and Rhetts.

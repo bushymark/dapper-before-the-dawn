@@ -26,7 +26,7 @@ Emeric improves **Hearthlight Tea**, aided by Koris’s gathering. It grants six
 
 Elias explores how their victus objects could be tracked. The knowledge he recalls includes temporary objects at birth, a first draft and personal replacement around age ten, and a later draft around sixteen or seventeen. A victus greatly strengthens resurrection within a plot, can have its link severed by an archivist’s inkblade, and leaves a distinctive magical trail. Changing that signature while retaining the other powers is not a solution he already knows.[^s008-victus]
 
-Severing the magic could leave a sentimental object intact but remove its benefits, risk prolonged despair and worsen an eventual sentence for evasion. Haskel argues against a hasty choice. No victus link is severed. He hopes for Bernar’s help and knows that a sending stone might be collected through [Heaven Sent](../factions/heaven-sent.md) in a major city, with identity checks and the risk of arrest. No message is retrieved.[^s008-victus]
+Severing the magic could leave a sentimental object intact but remove its benefits, risk prolonged despair and worsen an eventual sentence for evasion. Haskel argues against a hasty choice. No victus link is severed. He hopes for Bernar’s help and knows that a sending stone might be collected through [Heaven-Sent](../factions/heaven-sent.md) in a major city, with identity checks and the risk of arrest. No message is retrieved.[^s008-victus]
 
 # Emeric and the lights
 

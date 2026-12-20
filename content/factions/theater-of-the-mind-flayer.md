@@ -1,6 +1,6 @@
 ---
 type: Faction
-title: Theater of the Mind Flayer — spelling provisional
+title: Theater of the Mind Flayer
 description: Traveling professional theater whose supplies are used for the Alora
   recovery plan.
 tags:
@@ -10,7 +10,7 @@ tags:
 
 # The troupe’s supplies
 
-The traveling troupe has performed in Alora before; its sign is rendered **Theater of the Mind Flayer / Mind Flare**. Its earlier production is called **There Will Be Blood Magic**. Both titles are spoken-source readings, not confirmed written spellings.[^s006]
+**Theater of the Mind Flayer** is a traveling troupe that has performed in Alora before. An earlier production is remembered as **There Will Be Blood Magic**.[^s006]
 
 The tent contains professional costumes, wigs, prosthetics, makeup and effects: burning-sword strips, heatless colored hellhounds and smoke devices called egg. These supplies support the party’s planned performance and diversion after the retirement celebration occupies the stage.[^s006]
 
@@ -23,7 +23,7 @@ Therica knocks a page unconscious and hides him in the tent. Maren carries mater
 
 # Session 7 — escape and return
 
-The troupe’s borrowed supplies and rigging are used for Emeric and Maren’s retirement play, pyrotechnic diversion, and Therica’s lasso attempt. The successful performance enthralls the general, but visibly premature fireworks expose the diversion. No formal alliance with the troupe is established, and its title’s spelling remains provisional.[^s007]
+The troupe’s borrowed supplies and rigging are used for Emeric and Maren’s retirement play, pyrotechnic diversion, and Therica’s lasso attempt. The successful performance enthralls the general, but visibly premature fireworks expose the diversion. A formal alliance with the troupe remains unestablished.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 

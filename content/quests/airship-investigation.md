@@ -99,7 +99,7 @@ The Drifters repeatedly explain that the sun’s shattering and the nearby falli
 
 # Session 6 — preparations before dawn
 
-The immediate priority remains body recovery. A guarded [Resolute](../places/resolute.md) has arrived in Alora, with other airships nearby. Another seizure is discussed as an escape possibility, but whether it would summon a guardian beast remains unproved. No renewed airship acquisition or sky investigation occurs.[^s006]
+The immediate priority remains body recovery. [The Resolute](../places/resolute.md) has arrived in Alora under guard, with other airships nearby. Another seizure is discussed as an escape possibility, but whether it would summon a guardian beast remains unproved. No renewed airship acquisition or sky investigation occurs.[^s006]
 
 [Session 6](../sessions/session-006-combined.md).
 
@@ -108,7 +108,7 @@ The immediate priority remains body recovery. A guarded [Resolute](../places/res
 
 # Session 7 — escape and return
 
-The party has escaped Alora and recovered its original bodies, but still has no airship or resolved explanation for the sun event. Haskel briefly considers taking Resolute, then seeks Bernar’s help instead. No ship is seized. The group ends in flight, considering refuge at the blacksmith’s mine and contact with Citizen families.[^s007]
+The party has escaped Alora and recovered its original bodies, but still has no airship or resolved explanation for the sun event. Haskel briefly considers taking The Resolute, then seeks Bernar’s help instead. No ship is seized. The group ends in flight, considering refuge at the blacksmith’s mine and contact with Citizen families.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 

@@ -1,6 +1,6 @@
 ---
 type: Place
-title: Rustwater Mine — spelling provisional
+title: Rustwater Mine
 description: Reknar’s iron mine, its underground lake and the Titan’s Gate.
 tags:
 - dapper-before-the-dawn

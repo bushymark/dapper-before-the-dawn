@@ -14,7 +14,7 @@ Before meeting the Drifters, [Dayne](../characters/dayne.md), [Haskel](../charac
 
 Koris arrives by train, hoping to enter the school after the term has begun. She carries carefully saved tuition, family keepsakes, her cursed collection and [Swamp Poppy](../characters/swamp-poppy.md). After buying a short visitor allowance through [Lifespan](../lore/lifespan.md), she gives ten minutes to a boy who says his parents have gone ahead. Dayne later transfers a week of access so she can remain for an interview.[^s002-arrival]
 
-Haskel accompanies Elias aboard [Whippoorwill](../places/wickerwill.md), under the supervision of its recently blinded captain, [Bernar](../characters/bernard-von-kepler.md). Elias has been released from the Fall but remains forbidden to invent or tinker. The captain refuses his request to modify the ship’s remarkable chain reactor and entrusts his custody to Haskel. Recovered materials from Corvalis remain sealed in the hold, destined for destruction.[^s002-ship]
+Haskel accompanies Elias aboard [Whippoorwill](../places/wickerwill.md), under the supervision of its recently blinded captain, [Bernar](../characters/bernard-von-kepler.md). Elias has been released from The Fall but remains forbidden to invent or tinker. The captain refuses his request to modify the ship’s remarkable chain reactor and entrusts his custody to Haskel. Recovered materials from Corvalis remain sealed in the hold, destined for destruction.[^s002-ship]
 
 # A professor and three young inventors
 

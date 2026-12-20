@@ -18,7 +18,7 @@ party: the-citizens
 
 # Session 2 — before the Drifters
 
-Elias travels under Haskel’s supervision after release from the Fall. The ban on inventing and tinkering prevents him from modifying Whippoorwill’s chain reactor. He advises the young inventors on their unstable material, then redirects it during the platform crisis despite glass cutting his hands. The GM says this also averts a much larger thermal catastrophe. Dayne offers him a teaching position subject to Court arrangements; Elias advocates for the children’s places. He later explains magic and science to Koris. His Corvalis materials remain sealed aboard the ship for eventual destruction; they are not destroyed in this session.[^s002-ship][^s002-rescue][^s002-offer][^s002-departure]
+Elias travels under Haskel’s supervision after release from The Fall. The ban on inventing and tinkering prevents him from modifying Whippoorwill’s chain reactor. He advises the young inventors on their unstable material, then redirects it during the platform crisis despite glass cutting his hands. The GM says this also averts a much larger thermal catastrophe. Dayne offers him a teaching position subject to Court arrangements; Elias advocates for the children’s places. He later explains magic and science to Koris. His Corvalis materials remain sealed aboard the ship for eventual destruction; they are not destroyed in this session.[^s002-ship][^s002-rescue][^s002-offer][^s002-departure]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
@@ -57,7 +57,7 @@ Elias perfects the focus throughout the chase and holds the trigger for all four
 
 # Session 5 — the limits of creation
 
-Elias’s badly damaged robotic feline returns from the bushes. He identifies himself as a former prisoner of [the Fall](../lore/the-fall.md), with a continuing ban on inventing new creations. He may repair, maintain and use existing things. The late clarification permits reproducing existing designs, including an already-invented explosive. No explosive is made or used. A legal assessment suggests astral magic may be treated differently from ordinary construction; no new sentence is imposed. His fuller name is too garbled to establish its spelling.[^s005]
+Elias’s badly damaged robotic feline returns from the bushes. He identifies himself as a former prisoner of [The Fall](../lore/the-fall.md), with a continuing ban on inventing new creations. He may repair, maintain and use existing things. The late clarification permits reproducing existing designs, including an already-invented explosive. No explosive is made or used. A legal assessment suggests astral magic may be treated differently from ordinary construction; no new sentence is imposed. His fuller name is too garbled to establish its spelling.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 

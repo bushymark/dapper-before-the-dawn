@@ -18,11 +18,11 @@ Wiki home
 - [Alora Valley — provisional](alora-valley.md)
 - [Glass Needle — provisional](glass-needle.md)
 
-- [First Woods — spelling provisional](first-woods.md)
+- [The First Woods](first-woods.md)
 
-- [Resolute](resolute.md) — guarded airship, spelling provisional.
+- [The Resolute](resolute.md) — guarded airship.
 
-- [Brightfall — spelling provisional](brightfall.md).
+- [Brightfall](brightfall.md).
 - [The Last Light](the-last-ember.md).
 
 - [Corvalis](corvallis.md) — destroyed university city.

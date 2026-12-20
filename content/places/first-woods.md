@@ -1,6 +1,6 @@
 ---
 type: Place
-title: First Woods — spelling provisional
+title: The First Woods
 description: Enchanted forest crossed between the airship wreck and Alora Valley.
 tags:
 - dapper-before-the-dawn
@@ -9,7 +9,7 @@ tags:
 
 # Northbound crossing
 
-The forest is named as **First Woods** in the opening route description, with spelling provisional. The group travels north from the wreck through a formerly haunted, enchanted forest of enormous cobwebbed trees and dying mushroom rings. It leads toward [Alora Valley](alora-valley.md).[^s005]
+The group travels north from the wreck through **The First Woods**, a formerly haunted, enchanted forest of enormous cobwebbed trees and dying mushroom rings. It leads toward [Alora Valley](alora-valley.md).[^s005]
 
 After five or six hours, the party pauses near a well and finds a half-dozen gaunt wolves unable to feed themselves. They have repeatedly starved and returned through resurrection magic. Traffic from soldiers has helped scare away game; a search could find food but would cost hours the party cannot spare. The group gives the wolves space and commits to return.[^s005]
 

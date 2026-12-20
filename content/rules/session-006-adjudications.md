@@ -12,7 +12,7 @@ tags:
 
 The table distinguishes expiry from violent destruction of the temporary forms. Collapse outcomes remain incompletely specified: there is no blanket assurance that sacrifice in combat is safe. Recovery requires **dawn within a plot, the body and soul in proximity, and the Citizens’ victus objects**. A dead person carried beyond the plot is not restored simply by leaving with the body. The covered territory extends from Alora toward the smith’s forge and stops there.[^s006]
 
-The GM discusses capture and the Fall as possible consequences of a failed fight, rather than narrating that anyone has already suffered them. Safe original bodies and control of the recovery scene matter. A successful distraction may buy time, but guards are not guaranteed to abandon their posts.[^s006]
+The GM discusses capture and The Fall as possible consequences of a failed fight, rather than narrating that anyone has already suffered them. Safe original bodies and control of the recovery scene matter. A successful distraction may buy time, but guards are not guaranteed to abandon their posts.[^s006]
 
 # Transport and access
 

@@ -44,7 +44,7 @@ Bernar receives Haskel’s Astral Sea account, offers limited aid and promises t
 
 # Session 8 — refuge and a shared course
 
-First-draft travel around age10 teaches the Court’s role and gives a more personal victus; the second draft around 16–17 offers permanent service. Heaven Sent uses identity and clearance to distribute sending stones. Haskel hopes to retrieve Bernar’s help through it, but entering a city remains risky. Haskel’s predictions of possible exile or clemency are in-character assessments, not a Court ruling. The closing GM downtime action trains and strengthens the opposition without showing a new arrest or encounter.[^s008-yt]
+First-draft travel around age10 teaches the Court’s role and gives a more personal victus; the second draft around 16–17 offers permanent service. Heaven-Sent uses identity and clearance to distribute sending stones. Haskel hopes to retrieve Bernar’s help through it, but entering a city remains risky. Haskel’s predictions of possible exile or clemency are in-character assessments, not a Court ruling. The closing GM downtime action trains and strengthens the opposition without showing a new arrest or encounter.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 

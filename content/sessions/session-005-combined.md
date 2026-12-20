@@ -20,7 +20,7 @@ Dayne comforts Koris. Emeric gathers the group, discloses the **roughly thirty-h
 
 The Citizens explain dawn resurrection, victus links and the possibility of restoring souls to recovered bodies. The Court can sever links during criminal investigation. The Drifters have no victus objects of their own and may require proper plot proximity; recovery is still theoretical.[^s005-resurrection]
 
-Elias identifies himself as a former prisoner of **the Fall**, with a continuing ban on inventing new creations. The Fall petrifies people until society is expected to have changed enough for their return; loved ones may join them. A legal assessment distinguishes the Citizens’ bystander status from the Drifters’ airship seizure, notes Haskel’s possible exposure, and suggests Elias’s astral construction might be judged differently from ordinary forbidden invention. These are expectations, not convictions or sentences imposed now.[^s005-law]
+Elias identifies himself as a former prisoner of **The Fall**, with a continuing ban on inventing new creations. The Fall petrifies people until society is expected to have changed enough for their return; loved ones may join them. A legal assessment distinguishes the Citizens’ bystander status from the Drifters’ airship seizure, notes Haskel’s possible exposure, and suggests Elias’s astral construction might be judged differently from ordinary forbidden invention. These are expectations, not convictions or sentences imposed now.[^s005-law]
 
 The Drifters propose helping everyone recover bodies and belongings, then accepting blame for coercing the Citizens if questioned. The parties debate trust, the Court’s authority and the search for answers about the shattered sun. The offer does not establish that the Court accepts this account. They begin moving north.[^s005-trust]
 
@@ -28,7 +28,7 @@ The Drifters propose helping everyone recover bodies and belongings, then accept
 
 Haskel maintains low gravity while the group chooses its exploration activities. Coal tests carrying the wreck but the enormous vessel catches trees and would sacrifice speed and subtlety. They proceed on foot.[^s005-travel]
 
-After five or six hours in the enchanted First Woods, Therica requests rest near a well. Half a dozen gaunt wolves lie nearby, too weak to attack effectively. They have been starving, dying and returning without food; passing soldiers have helped drive game away. Finding prey would take hours. The party gives them a wide berth and promises to come back to help.[^s005-wolves]
+After five or six hours in The First Woods, Therica asks to rest near a well. Half a dozen gaunt wolves lie nearby, too weak to attack effectively. They have been starving, dying and returning without food; passing soldiers have helped drive game away. Finding prey would take hours. The party gives them a wide berth and promises to come back to help.[^s005-wolves]
 
 # The silent forge
 
@@ -50,7 +50,7 @@ Koris entrusts the wrapped blade to Haskel. The Citizens insist it must be surre
 
 On the road, the group learns that a plot is a territory covered by resurrection magic, spreading outward from a city. Victus objects make return easier and can preserve recoverability longer, but do not automatically revive someone beyond the covered area. The Court keeps identifying records for citizens and their objects.[^s005-plots]
 
-The magic is attributed to a Forged from Rios, provisionally named **Yan Savos**, who exchanged it for nine dreadnought-scale skyships. After testing the spell for two or three years, the Court opened its first plot. He departed into the astral sea and has not returned in the account given. The discussion separates this history from the players’ broader previous-campaign knowledge.[^s005-savos]
+The magic is attributed to **Yann Savos**, a Forged from Rios who exchanged it for nine dreadnought-scale skyships. After testing the spell for two or three years, the Court opened its first plot. He departed into the astral sea and has not returned in the account given. The discussion separates this history from the players’ broader previous-campaign knowledge.[^s005-savos]
 
 The cart allows the participants who need rest to ride while others pull. The parties continue debating science, authority, preparedness and their different histories. Therica gives Dochas Ùr’s population as **845**. Neither side’s argument becomes a settled verdict on the Court.[^s005-road]
 

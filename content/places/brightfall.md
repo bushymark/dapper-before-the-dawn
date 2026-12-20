@@ -1,6 +1,6 @@
 ---
 type: Place
-title: Brightfall — spelling provisional
+title: Brightfall
 description: Harborside city above the prison in the opening insect vignette.
 tags:
 - dapper-before-the-dawn

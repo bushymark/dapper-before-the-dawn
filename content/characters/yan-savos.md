@@ -1,6 +1,6 @@
 ---
 type: Entity
-title: Yan Savos — spelling provisional
+title: Yann Savos
 description: Forged from Rios associated with Eok’s resurrection spell and a fleet
   sent into the astral sea.
 tags:
@@ -11,7 +11,7 @@ character_role: NPC
 
 # Gift and exchange
 
-The name is rendered **Jan Savos / Yansavos** in the recording; **Yan Savos** is a provisional display form. He is described as a Forged from Rios who brought powerful resurrection magic to Eok’s leaders. He declined public acclaim and asked in exchange for vessels capable of traveling to the upper reef and beyond, with no expectation of returning.[^s005]
+**Yann Savos** is a Forged from Rios credited with bringing powerful resurrection magic to Eok’s leaders. He declined public acclaim and asked in exchange for vessels capable of traveling to the upper reef and beyond, with no expectation of returning.[^s005]
 
 The Court agreed after deliberation, developed the requested skyship fleet, and tested the resurrection magic before opening the first plot. The explicit clarification is that this decision was deliberative, rather than made through divination. He departed into the astral sea with **nine dreadnought-scale vessels** and was not heard from again in the account supplied.[^s005]
 

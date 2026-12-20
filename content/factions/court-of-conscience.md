@@ -80,7 +80,7 @@ The wreck investigation’s GM explanation is that the combined group is collect
 
 # Session 5 — law, plots and the smith
 
-The Citizens discuss [the Fall](../lore/the-fall.md), conditional legal exposure and Elias’s ban on new inventions. These assessments do not amount to current verdicts. The [blacksmith](../characters/mysterious-blacksmith.md) accuses the Court of arriving weeks after his family’s murder despite promised protection, then admits repeatedly killing its messengers to exhaust a rural resurrection plot. His account challenges the party’s confidence without independently proving every allegation. In Alora, Court members celebrate the general’s retirement while guarding bodies and possessions and examining victus objects. The party plans a theatrical recovery.[^s005]
+The Citizens discuss [The Fall](../lore/the-fall.md), conditional legal exposure and Elias’s ban on new inventions. These assessments do not amount to current verdicts. The [blacksmith](../characters/mysterious-blacksmith.md) accuses the Court of arriving weeks after his family’s murder despite promised protection, then admits repeatedly killing its messengers to exhaust a rural resurrection plot. His account challenges the party’s confidence without independently proving every allegation. In Alora, Court members celebrate the general’s retirement while guarding bodies and possessions and examining victus objects. The party plans a theatrical recovery.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 

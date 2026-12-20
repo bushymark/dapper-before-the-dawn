@@ -1,7 +1,7 @@
 ---
 type: Place
 title: The Last Light
-description: Reknar’s forge, inherited refuge and workshop in the First Woods.
+description: Reknar’s forge, inherited refuge and workshop in The First Woods.
 tags:
 - dapper-before-the-dawn
 - session-8

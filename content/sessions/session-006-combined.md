@@ -46,7 +46,7 @@ The general studies a large map as coordinates are read out and possessions are 
 
 The plan changes from transporting loaded coffins to opening them and loading the bodies onto the cart. Haskel can trace the symbol; Elias intends to copy it after observing him. Communication between the teams will use existing mental links and relays. Neither copying the symbol nor opening a coffin has happened.[^s006-end]
 
-The group is poised to act when play stops. The following table discussion stresses that fighting near the recovery team is still likely. Resurrection requires dawn within covered territory and body–soul proximity; the Citizens’ **victus objects must also be recovered**. Fleeing beyond the plot with dead companions will not automatically restore them. A guarded airship called [Resolute](../places/resolute.md) has arrived, and nearby ships offer pursuit as well as a possible escape route. No ship is seized, body recovered, main battle fought or person resurrected during Session 6.[^s006-end]
+The group is poised to act when play stops. The following table discussion stresses that fighting near the recovery team is still likely. Resurrection requires dawn within covered territory and body–soul proximity; the Citizens’ **victus objects must also be recovered**. Fleeing beyond the plot with dead companions will not automatically restore them. A guarded airship called [The Resolute](../places/resolute.md) has arrived, and nearby ships offer pursuit as well as a possible escape route. No ship is seized, body recovered, main battle fought or person resurrected during Session 6.[^s006-end]
 
 [^s006-plan]: Original recording, 00:05:04–00:18:27; 00:58:30–01:06:00; local machine transcript compared with supplied transcript.
 

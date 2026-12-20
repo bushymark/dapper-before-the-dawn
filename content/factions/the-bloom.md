@@ -2,7 +2,7 @@
 type: Faction
 title: The Bloom
 description: Organization associated with the blacksmith’s loss and long sentences
-  in the Fall.
+  in The Fall.
 tags:
 - dapper-before-the-dawn
 - session-5
@@ -10,7 +10,7 @@ tags:
 
 # Organization and punishment
 
-The Bloom is described during legal recall as a criminal organization resembling a yakuza-style society. Its former leader and senior members are said to be imprisoned in [the Fall](../lore/the-fall.md), with sentences of centuries or longer. These descriptions are knowledge supplied in the session, not an independently examined Court record.[^s005]
+The Bloom is described during legal recall as a criminal organization resembling a yakuza-style society. Its former leader and senior members are said to be imprisoned in [The Fall](../lore/the-fall.md), with sentences of centuries or longer. These descriptions are knowledge supplied in the session, not an independently examined Court record.[^s005]
 
 # The mines and the smith’s family
 

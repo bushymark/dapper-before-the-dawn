@@ -13,7 +13,7 @@ Corvalis was a city of universities and research facilities. Its destruction lef
 
 # Elias’s past
 
-Elias’s trial concerned work recovered from Corvalis, now sealed aboard Whippoorwill and intended for destruction. He has returned from the Fall with restrictions on invention. Ustilavf blames his hubris and criticizes his ability; those judgments are the professor’s accusations. The catastrophe’s exact mechanism and the distribution of responsibility remain unresolved.[^s002-ship][^s002-interview]
+Elias’s trial concerned work recovered from Corvalis, now sealed aboard Whippoorwill and intended for destruction. He has returned from The Fall with restrictions on invention. Ustilavf blames his hubris and criticizes his ability; those judgments are the professor’s accusations. The catastrophe’s exact mechanism and the distribution of responsibility remain unresolved.[^s002-ship][^s002-interview]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 

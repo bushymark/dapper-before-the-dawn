@@ -1,6 +1,6 @@
 ---
 type: Lore Concept
-title: The Fall — spelling provisional
+title: The Fall
 description: Court punishment through petrification while society changes around the
   convicted person.
 tags:
@@ -16,9 +16,9 @@ Elias has been released after years of petrification but remains restricted from
 
 # Sentence and return
 
-The Court’s punishment, rendered **the Fall** (also “falls”), petrifies a convicted person for a term chosen according to the offense. The explanation is that when person and society are incompatible, society may change while the person waits. Friends and loved ones may choose to accompany the prisoner after a public announcement. When the term ends, the debt is considered paid. The experience is described as instantaneous to the petrified person even though years pass outside.[^s005]
+**The Fall**, a punishment imposed by the Court, petrifies a convicted person for a term chosen according to the offense. The explanation is that when person and society are incompatible, society may change while the person waits. Friends and loved ones may choose to accompany the prisoner after a public announcement. When the term ends, the debt is considered paid. The experience is described as instantaneous to the petrified person even though years pass outside.[^s005]
 
-The discussion treats the Fall as the universal severe punishment rather than describing a separate worse tier. Terms may range from years to centuries or millennia. Exact policies and authoritative spelling are not documented here.[^s005]
+The discussion treats The Fall as the universal severe punishment rather than describing a separate worse tier. Terms may range from years to centuries or millennia. The full sentencing policy remains unknown.[^s005]
 
 # Party implications
 
@@ -33,7 +33,7 @@ Koris initially favors surrender, in part because family members are already the
 
 # Session 8 — refuge and a shared course
 
-The GM recalls that friends or loved ones may voluntarily share someone’s sentence. Elias says his parents did not accompany his five years in the Fall. The group discusses returning to justice, but no new sentence, surrender, commutation or release is adjudicated.[^s008-yt]
+The GM recalls that friends or loved ones may voluntarily share someone’s sentence. Elias says his parents did not accompany his five years in The Fall. The group discusses returning to justice, but no new sentence, surrender, commutation or release is adjudicated.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 

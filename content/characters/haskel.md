@@ -74,7 +74,7 @@ Haskel teaches Elias the coffin-opening gesture with a requested promise against
 
 # Session 8 — refuge and a shared course
 
-Haskel sees an opportunity for relative safety in the woods and hopes Bernar’s influence can help them return to lawful life. A message could be left through Heaven Sent, but collecting it would risk entering a city. He objects to hasty victus severance, admits uncertainty about how much of the group Bernar could protect, and shares restricted cosmological knowledge as a gesture of good faith. He believes the sun is made of living salamanders and dispersed to dodge the meteor; the other Citizens do not all know this. He accepts continued information-seeking alongside the group’s preliminary repair/investigation course; no surrender or city visit occurs.[^s008-yt]
+Haskel sees an opportunity for relative safety in the woods and hopes Bernar’s influence can help them return to lawful life. A message could be left through Heaven-Sent, but collecting it would risk entering a city. He objects to hasty victus severance, admits uncertainty about how much of the group Bernar could protect, and shares restricted cosmological knowledge as a gesture of good faith. He believes the sun is made of living salamanders and dispersed to dodge the meteor; the other Citizens do not all know this. He accepts continued information-seeking alongside the group’s preliminary repair/investigation course; no surrender or city visit occurs.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 

@@ -16,8 +16,8 @@ Wiki home
 
 - [The Bloom](the-bloom.md)
 
-- [Theater of the Mind Flayer](theater-of-the-mind-flayer.md) — title spelling provisional.
+- [Theater of the Mind Flayer](theater-of-the-mind-flayer.md).
 
-- [The Leading Men — title provisional](the-leading-men.md).
+- [The Leading Men](the-leading-men.md).
 
-- [Heaven Sent — spelling provisional](heaven-sent.md).
+- [Heaven-Sent](heaven-sent.md).

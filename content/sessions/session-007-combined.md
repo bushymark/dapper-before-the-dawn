@@ -42,7 +42,7 @@ A [mechanical gorgon](../lore/mechanical-gorgons.md) approaches. Its chest opens
 
 # Bernar offers a way out
 
-[Bernar](../characters/bernard-von-kepler.md), a blind astronomer recognized by Haskel, arrives from the direction of **Resolute**. Haskel approaches and communicates his experience of the Astral Sea. Bernar listens, recognizes the discovery, and promises the aid he can provide and to speak to the Court. He cannot guarantee safety, and insists discovery and destruction cannot continue together. His appeal to stop fighting does not immediately halt the general.[^s007-bernard]
+[Bernar](../characters/bernard-von-kepler.md), a blind astronomer recognized by Haskel, arrives from the direction of **The Resolute**. Haskel approaches and communicates his experience of the Astral Sea. Bernar listens, recognizes the discovery, and promises the aid he can provide and to speak to the Court. He cannot guarantee safety, and insists discovery and destruction cannot continue together. His appeal to stop fighting does not immediately halt the general.[^s007-bernard]
 
 The group collects the Citizens’ victus objects and selected possessions. Emeric has already taken his orb, his own and Koris’s victus objects and a box of Koris’s belongings. Haskel retrieves his compass; Elias collects Dayne’s wedding ring and Maren’s key. Koris gathers Dayne’s pocket watch and additional items, including the shield requested by Coal. Her mother’s handkerchief is accounted for in her box. Maren later retrieves his staff. The hurried exchange does not establish that every item on the table is saved; Koris leaves her tuition money.[^s007-items]
 

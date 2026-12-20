@@ -18,7 +18,7 @@ The subsequent boarding account is preserved at [Whippoorwill’s captain](wicke
 
 # Intervention at Alora
 
-**Bernar** is the spoken name of a blind astronomer whom Haskel recognizes, arriving from Resolute’s direction. He carries a staff sometimes used as a cane. He hears Haskel describe and communicate his Astral Sea experience, then promises what aid he can and to speak to the Court. He cannot guarantee safety; he asks Haskel to help keep the others safe by remaining with them. He objects to discovery and destruction going hand in hand, calls for the general to stop and eventually orders the party to escape.
+**Bernar** is the spoken name of a blind astronomer whom Haskel recognizes, arriving from the direction of The Resolute. He carries a staff sometimes used as a cane. He hears Haskel describe and communicate his Astral Sea experience, then promises what aid he can and to speak to the Court. He cannot guarantee safety; he asks Haskel to help keep the others safe by remaining with them. He objects to discovery and destruction going hand in hand, calls for the general to stop and eventually orders the party to escape.
 
 The scene fits the honored Bernar mentioned in Session 6; his role as [Whippoorwill’s captain](wickerwill-captain.md) is established by the earlier Session 2 voyage.[^s002-identity]
 
@@ -31,7 +31,7 @@ He has not pardoned the group or guaranteed protection. Future contact and the C
 
 # Session 8 — refuge and a shared course
 
-The GM recap calls Bernar Haskel’s closest friend, while Haskel repeatedly calls him master. Haskel knows to seek a future sending stone through Heaven Sent. The narration recalls Bernar vetoing Haskel’s telescopic vision upgrade and losing his own sight a few months earlier. Haskel had interpreted the refusal as bitterness after that loss, but the motive is not confirmed. Bernar’s influence is a reason for hope, not a pardon, guaranteed safety or a message actually received. The earlier Session 2 voyage establishes that he is Whippoorwill’s captain.[^s002-identity][^s008-yt]
+The GM recap calls Bernar Haskel’s closest friend, while Haskel repeatedly calls him master. Haskel knows to seek a future sending stone through Heaven-Sent. The narration recalls Bernar vetoing Haskel’s telescopic vision upgrade and losing his own sight a few months earlier. Haskel had interpreted the refusal as bitterness after that loss, but the motive is not confirmed. Bernar’s influence is a reason for hope, not a pardon, guaranteed safety or a message actually received. The earlier Session 2 voyage establishes that he is Whippoorwill’s captain.[^s002-identity][^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
