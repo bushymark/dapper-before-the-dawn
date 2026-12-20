@@ -1,7 +1,7 @@
 ---
 type: Artifacts
 title: Koris’s cursed collection
-description: Named objects checked and cared for during downtime at the Last Ember.
+description: Named objects checked and cared for during downtime at The Last Light.
 tags:
 - dapper-before-the-dawn
 - session-8

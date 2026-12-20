@@ -16,7 +16,7 @@ A Pathfinder 2e campaign set twenty years after the Pillars of Dochas Ùr brough
 - [Session 5 — the silent forge and the planned heist](sessions/session-005-combined.md)
 - [Session 6 — trust, disguises and preparations before dawn](sessions/session-006-combined.md)
 - [Session 7 — the retirement play and escape at dawn](sessions/session-007-combined.md)
-- [Session 8 — the Last Ember and the living sun](sessions/session-008-combined.md)
+- [Session 8 — The Last Light and the living sun](sessions/session-008-combined.md)
 - [Session 9 — Rustwater Mine and the patient hatred](sessions/session-009-combined.md)
 - [Session 10 — The owlbear and the Titan’s Gate](sessions/session-010-combined.md)
 - [Session 11 — The Iron Tapestry](sessions/session-011-combined.md)

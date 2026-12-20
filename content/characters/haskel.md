@@ -18,7 +18,7 @@ party: the-citizens
 
 # Session 2 — before the Drifters
 
-Haskel accompanies the newly released Elias under Bernard von Kepler’s supervision, with responsibility for his custody. He asks the captain about allowing work on the engine, but the request is denied. During the platform accident he pulls Finn to safety. He witnesses the faculty discussions for Court purposes and notes that any appointment for Elias needs proper documentation.[^s002-ship][^s002-rescue][^s002-offer]
+Haskel accompanies the newly released Elias under Bernar’s supervision, with responsibility for his custody. He asks the captain about allowing work on the engine, but the request is denied. During the platform accident he pulls Finn to safety. He witnesses the faculty discussions for Court purposes and notes that any appointment for Elias needs proper documentation.[^s002-ship][^s002-rescue][^s002-offer]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
@@ -65,7 +65,7 @@ Haskel insists Elias remain under his supervision and refuses Dayne’s offer to
 
 # Session 7 — escape and return
 
-Haskel teaches Elias the coffin-opening gesture with a requested promise against spreading violence or evil. He resists the general’s demand to surrender, attacks with gravity/force, and warns Cole about the general’s counters. He retrieves his compass victus and shares his Astral Sea experience with Bernard von Kepler, who promises limited aid and Court testimony without guaranteed safety. Haskel escapes a gorgon sweep through a low-gravity swimming motion. At dawn his original featureless metallic Forged body returns, with solid starlight-blue eyes; he dons a discarded theater wig and hides behind his high collar. He remains with the others, not pardoned or released from all duties.[^s007]
+Haskel teaches Elias the coffin-opening gesture with a requested promise against spreading violence or evil. He resists the general’s demand to surrender, attacks with gravity/force, and warns Coal about the general’s counters. He retrieves his compass victus and shares his Astral Sea experience with Bernar, who promises limited aid and Court testimony without guaranteed safety. Haskel escapes a gorgon sweep through a low-gravity swimming motion. At dawn his original featureless metallic Forged body returns, with solid starlight-blue eyes; he dons a discarded theater wig and hides behind his high collar. He remains with the others, not pardoned or released from all duties.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 
@@ -74,7 +74,7 @@ Haskel teaches Elias the coffin-opening gesture with a requested promise against
 
 # Session 8 — refuge and a shared course
 
-Haskel sees an opportunity for relative safety in the woods and hopes Bernard’s influence can help them return to lawful life. A message could be left through Heaven Sent, but collecting it would risk entering a city. He objects to hasty victus severance, admits uncertainty about how much of the group Bernard could protect, and shares restricted cosmological knowledge as a gesture of good faith. He believes the sun is made of living salamanders and dispersed to dodge the meteor; the other Citizens do not all know this. He accepts continued information-seeking alongside the group’s preliminary repair/investigation course; no surrender or city visit occurs.[^s008-yt]
+Haskel sees an opportunity for relative safety in the woods and hopes Bernar’s influence can help them return to lawful life. A message could be left through Heaven Sent, but collecting it would risk entering a city. He objects to hasty victus severance, admits uncertainty about how much of the group Bernar could protect, and shares restricted cosmological knowledge as a gesture of good faith. He believes the sun is made of living salamanders and dispersed to dodge the meteor; the other Citizens do not all know this. He accepts continued information-seeking alongside the group’s preliminary repair/investigation course; no surrender or city visit occurs.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
@@ -92,7 +92,7 @@ Haskel sees an opportunity for relative safety in the woods and hopes Bernard’
 
 # Session 9 — repairs and Rustwater Mine
 
-Haskel catches falling debris at the mine’s first gate, helps protect the group and later scouts the bypass with Maren. He uses Illusory Infiltrator for a shadowy approach, holds the escape rope and lightens Maren’s descent through gravity. His plan to collect Bernard’s message remains unperformed. No ordinary week of work restores all the group’s spell resources.[^s009-mine][^s009-gate][^s009-boats][^s009-theory][^s009-rules]
+Haskel catches falling debris at the mine’s first gate, helps protect the group and later scouts the bypass with Maren. He uses Illusory Infiltrator for a shadowy approach, holds the escape rope and lightens Maren’s descent through gravity. His plan to collect Bernar’s message remains unperformed. No ordinary week of work restores all the group’s spell resources.[^s009-mine][^s009-gate][^s009-boats][^s009-theory][^s009-rules]
 
 [Session 9](../sessions/session-009-combined.md).
 
@@ -118,7 +118,7 @@ Haskel helps heal Emeric after the owlbear fight and recovers a lyre from the ru
 
 # Session 11 — The Iron Tapestry
 
-Haskel identifies Signet’s airship and helps Elias reach the underside of Whipperwill by altering local gravity. He asks Cole to train him so he can defend his own choices. The sparring removes his noncombatant penalty. He still wants to retrieve Bernard’s message.[^s011-patrol][^s011-work][^s011-spar][^s011-plan]
+Haskel identifies Signet’s airship and helps Elias reach the underside of Whippoorwill by altering local gravity. He asks Coal to train him so he can defend his own choices. The sparring removes his noncombatant penalty. He still wants to retrieve Bernar’s message.[^s011-patrol][^s011-work][^s011-spar][^s011-plan]
 
 [Session 11](../sessions/session-011-combined.md).
 

@@ -18,7 +18,7 @@ party: the-citizens
 
 # Session 2 — before the Drifters
 
-Dayne represents Headmistress Vesper in a Glass Needle faculty interview. He helps Koris remain in Lastings by transferring a week of Lifespan, de-escalates Shamus’s confrontation and helps rescue the professor from the platform. He rejects Ustalav’s teaching approach and offers Elias a position, subject to Court arrangements, while opening a scholarship route for the three young inventors and Koris. The group departs for the school aboard Whipperwill.[^s002-road][^s002-arrival][^s002-grimm][^s002-rescue][^s002-offer]
+Dayne represents Headmistress Vesper in a Glass Needle faculty interview. He helps Koris remain in Lastings by transferring a week of Lifespan, de-escalates Seamus’s confrontation and helps rescue the professor from the platform. He rejects Ustilavf’s teaching approach and offers Elias a position, subject to Court arrangements, while opening a scholarship route for the three young inventors and Koris. The group departs for the school aboard Whippoorwill.[^s002-road][^s002-arrival][^s002-grimm][^s002-rescue][^s002-offer]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
@@ -34,7 +34,7 @@ The combined group experiences narrated death and continued awareness as objects
 
 # Session 4 development
 
-Dayne’s thrown spear fails to embed, but he later synchronizes the vessel with the whale and helps Cole climb. His physical form is reflective metal based on a wedding ring, with sapphire veins/tendons and blank white eyes. He mediates the blame dispute and identifies Alora Valley as a likely, one-day northbound body-recovery lead. The lead has not been visited.[^s004]
+Dayne’s thrown spear fails to embed, but he later synchronizes the vessel with the whale and helps Coal climb. His physical form is reflective metal based on a wedding ring, with sapphire veins/tendons and blank white eyes. He mediates the blame dispute and identifies Alora Valley as a likely, one-day northbound body-recovery lead. The lead has not been visited.[^s004]
 
 [Combined Session 4](../sessions/session-004-combined.md).
 
@@ -56,7 +56,7 @@ Dayne comforts Koris, discusses the Court and his family obligations, and partic
 
 # Session 6 — preparations before dawn
 
-Dayne offers to take responsibility for Elias and Haskel, but Haskel will not transfer custody. Dayne wants to return to his children; his academy position can influence important listeners without placing him above Court rules. He joins Cole, Haskel and Elias on recovery, with loading the bodies among his proposed tasks. His scholarly importance does not establish a formal Court rank or a completed employment arrangement.[^s006]
+Dayne offers to take responsibility for Elias and Haskel, but Haskel will not transfer custody. Dayne wants to return to his children; his academy position can influence important listeners without placing him above Court rules. He joins Coal, Haskel and Elias on recovery, with loading the bodies among his proposed tasks. His scholarly importance does not establish a formal Court rank or a completed employment arrangement.[^s006]
 
 [Session 6](../sessions/session-006-combined.md).
 
@@ -65,7 +65,7 @@ Dayne offers to take responsibility for Elias and Haskel, but Haskel will not tr
 
 # Session 7 — escape and return
 
-Dayne exchanges respect for scholarship and dialogue with Maren, then stands beside Cole to defend Haskel and Elias. An improvised flaming torch takes on purpose in his grip. The general suplexes him through a greenhouse; Dayne responds with a powerful critical strike that breaks the torch. He is subsequently wounded unconscious and carried as leverage, stabilizes, and receives five vitality from Emeric. The last claw swipe leaves him barely conscious. Elias’s lynx helps him reach the cart. He returns to an older human body of poised bearing, with black hair and silver streaks; his wedding-ring victus and pocket watch are recovered. Contacting his family remains urgent and unresolved.[^s007]
+Dayne exchanges respect for scholarship and dialogue with Maren, then stands beside Coal to defend Haskel and Elias. An improvised flaming torch takes on purpose in his grip. The general suplexes him through a greenhouse; Dayne responds with a powerful critical strike that breaks the torch. He is subsequently wounded unconscious and carried as leverage, stabilizes, and receives five vitality from Emeric. The last claw swipe leaves him barely conscious. Elias’s lynx helps him reach the cart. He returns to an older human body of poised bearing, with black hair and silver streaks; his wedding-ring victus and pocket watch are recovered. Contacting his family remains urgent and unresolved.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 
@@ -74,7 +74,7 @@ Dayne exchanges respect for scholarship and dialogue with Maren, then stands bes
 
 # Session 8 — refuge and a shared course
 
-Dayne notices unidentified red scales behind the Last Ember and discovers the smith’s bone ash in the forge, without immediately showing the remains to everyone. He successfully prepares the shared meal after a reroll. His wife’s letter is missing and his recovered wedding ring is damaged. He insists on protecting and contacting his wife and two children while supporting the Drifters’ mission. His family lives in Lastings. No family message is sent, rescue arranged or contact confirmed.[^s008-yt]
+Dayne notices unidentified red scales behind The Last Light and discovers the smith’s bone ash in the forge, without immediately showing the remains to everyone. He successfully prepares the shared meal after a reroll. His wife’s letter is missing and his recovered wedding ring is damaged. He insists on protecting and contacting his wife and two children while supporting the Drifters’ mission. His family lives in Lastings. No family message is sent, rescue arranged or contact confirmed.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 

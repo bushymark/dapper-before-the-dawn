@@ -1,6 +1,6 @@
 ---
 type: Place
-title: Corvallis — spelling provisional
+title: Corvalis
 description: Destroyed center of universities connected to Elias’s past.
 tags:
 - dapper-before-the-dawn
@@ -9,11 +9,11 @@ tags:
 
 # A lost center of learning
 
-Corvallis was a city of universities and research facilities. Its destruction left Glass Needle among the remaining schools. From Whipperwill, the Citizens see its former site as a great chasm with blood flowing across the land. Archivists are still dealing with incursions there. The spoken label for the scar is unclear; the city’s name spelling is provisional.[^s002-departure]
+Corvalis was a city of universities and research facilities. Its destruction left Glass Needle among the remaining schools. From Whippoorwill, the Citizens see its former site as a great chasm with blood flowing across the land. Archivists are still dealing with incursions there. The name of the scar remains unknown.[^s002-departure]
 
 # Elias’s past
 
-Elias’s trial concerned work recovered from Corvallis, now sealed aboard Whipperwill and intended for destruction. He has returned from the Fall with restrictions on invention. Ustalav blames his hubris and criticizes his ability; those judgments are the professor’s accusations. The catastrophe’s exact mechanism and the distribution of responsibility remain unresolved.[^s002-ship][^s002-interview]
+Elias’s trial concerned work recovered from Corvalis, now sealed aboard Whippoorwill and intended for destruction. He has returned from the Fall with restrictions on invention. Ustilavf blames his hubris and criticizes his ability; those judgments are the professor’s accusations. The catastrophe’s exact mechanism and the distribution of responsibility remain unresolved.[^s002-ship][^s002-interview]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
@@ -25,7 +25,7 @@ Elias’s trial concerned work recovered from Corvallis, now sealed aboard Whipp
 
 # Session 11 — The Iron Tapestry
 
-Commodore Signet supervised Elias’s project and reported on it for the Court. She was on the outskirts when Corvallis was destroyed and survived.[^s011-patrol]
+Commodore Signet supervised Elias’s project and reported on it for the Court. She was on the outskirts when Corvalis was destroyed and survived.[^s011-patrol]
 
 [Session 11](../sessions/session-011-combined.md).
 
@@ -33,7 +33,7 @@ Commodore Signet supervised Elias’s project and reported on it for the Court. 
 
 # Session 12 — The Iron Tapestry heist
 
-Dayne connects Project Silverstrand and Elias’s imprisonment to the destruction of Corvallis. The disaster overwhelmed the city’s resurrection plot. The station manifest identifies pieces of the project for onward shipment to Brightfall and destruction.[^s012-manifest]
+Dayne connects Project Silverstrand and Elias’s imprisonment to the destruction of Corvalis. The disaster overwhelmed the city’s resurrection plot. The station manifest identifies pieces of the project for onward shipment to Brightfall and destruction.[^s012-manifest]
 
 [Session 12](../sessions/session-012-combined.md).
 

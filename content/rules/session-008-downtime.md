@@ -12,7 +12,7 @@ tags:
 
 Koris’s Forager feat raises the unsuccessful gathering result to a success, providing food for five. Adding the five raw sausages and using Prepare the Feast can feed everyone. Dayne’s rerolled feast succeeds, removes Starving and grants the stated **+1 AC** food benefit until the next downtime; a failed preparation would have limited its benefit to one fight.[^s008-yt]
 
-Emeric improves Hearthlight Tea with Koris’s help and a legacy reroll. The announced modification difficulty is 28; the later praise refers to the result around 30 rather than a clear replacement DC. The GM corrects two initial statements: the container permits **two preparations**, and Aid plus Guidance can stack. The resulting tea gives everyone **6 temporary HP until lost**, plus rest benefits despite Starving. Even Cole benefits through the aroma. Take a Breath’s temporary HP can stack with these under the campaign’s downtime ruling.[^s008-yt]
+Emeric improves Hearthlight Tea with Koris’s help and a legacy reroll. The announced modification difficulty is 28; the later praise refers to the result around 30 rather than a clear replacement DC. The GM corrects two initial statements: the container permits **two preparations**, and Aid plus Guidance can stack. The resulting tea gives everyone **6 temporary HP until lost**, plus rest benefits despite Starving. Even Coal benefits through the aroma. Take a Breath’s temporary HP can stack with these under the campaign’s downtime ruling.[^s008-yt]
 
 Routine spell preparation and changing apparitions do not themselves spend a downtime activity. The group is granted extra ship-related downtime handling, but the actual repair checks are deferred.[^s008-yt]
 

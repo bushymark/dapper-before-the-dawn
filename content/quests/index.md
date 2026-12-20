@@ -13,6 +13,6 @@ Wiki home
 
 - [Recover the original bodies](recover-the-original-bodies.md)
 
-- [Restore Whipperwill](restore-whipperwill.md).
+- [Restore Whippoorwill](restore-whipperwill.md).
 
 - [Investigate Rustwater Mine](investigate-rustwater-mine.md) — ore retrieved; deeper mysteries unresolved.

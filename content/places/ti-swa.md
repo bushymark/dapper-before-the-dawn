@@ -1,7 +1,7 @@
 ---
 type: Place
-title: Ti’Swa
-description: Ti’Swa — campaign history and connections.
+title: Ti'swa
+description: Ti'swa — campaign history and connections.
 tags:
 - dapper-before-the-dawn
 - session-4
@@ -9,7 +9,7 @@ tags:
 
 # Description
 
-Koris comes from **Ti’Swa**, where time has no meaning and does not pass. Throughout her upbringing, the same falling leaf hung suspended beside a wooden path.[^s004]
+Koris comes from **Ti'swa**, where time has no meaning and does not pass. Throughout her upbringing, the same falling leaf hung suspended beside a wooden path.[^s004]
 
 This supports the place and her familiarity with stillness, not a complete cosmology, ancestry or a general permission to stop all time. She uses that familiarity to slow meteors in the return encounter.[^s004]
 
@@ -20,7 +20,7 @@ This supports the place and her familiarity with stillness, not a complete cosmo
 
 # Session 8 — refuge and a shared course
 
-The GM identifies Ti’Swa’s guardian beast as a cloud ray that freely wanders the marshes. The creature is not kept caged above the settlement and does not need ordinary nourishment. This is new lore discussed at the wreck, not a visit or encounter in Ti’Swa.[^s008-yt]
+The GM identifies Ti'swa’s guardian beast as a cloud ray that freely wanders the marshes. The creature is not kept caged above the settlement and does not need ordinary nourishment. This is new lore discussed at the wreck, not a visit or encounter in Ti'swa.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 

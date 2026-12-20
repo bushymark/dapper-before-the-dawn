@@ -1,7 +1,7 @@
 ---
 type: Player Character
-title: Cole Buckit
-description: Cole Buckit — campaign history and connections.
+title: Coal
+description: Coal — campaign history and connections.
 tags:
 - dapper-before-the-dawn
 - the-drifters
@@ -9,43 +9,43 @@ character_role: PC
 party: the-drifters
 ---
 
-![Portrait of Cole Buckit](../assets/portraits/cole-buckit.png)
+![Portrait of Coal](../assets/portraits/cole-buckit.png)
 
 # Identity
 
-Cole Buckit is a player character in [The Drifters](../factions/the-drifters.md).[^notes] Cole stands 9½ feet tall, appearing as flame, plasma, and lightning with visible armor beneath; physical handling of small objects is difficult.[^transcript] This description does not establish an ancestry, class, or complete rules build.
+Coal is a player character in [The Drifters](../factions/the-drifters.md).[^notes] Coal stands 9½ feet tall, appearing as flame, plasma, and lightning with visible armor beneath; physical handling of small objects is difficult.[^transcript] This description does not establish an ancestry, class, or complete rules build.
 
 # September 28 recorded scene
 
-Cole notices [Sledge](sledge.md) manhandling an [expectant father from Eok](eokian-expectant-father.md), follows them into an alley, and approaches to de-escalate. A Diplomacy roll is reported as a natural 20, total 30. Cole challenges assumptions about the man's culture and gives the man a small desired trinket, handling it carefully. Cole’s presence prevents escalation, but Sledge still refuses to release the man at that moment.[^transcript]
+Coal notices [Sledge](sledge.md) manhandling an [expectant father from Eok](eokian-expectant-father.md), follows them into an alley, and approaches to de-escalate. A Diplomacy roll is reported as a natural 20, total 30. Coal challenges assumptions about the man's culture and gives the man a small desired trinket, handling it carefully. Coal’s presence prevents escalation, but Sledge still refuses to release the man at that moment.[^transcript]
 
-Cole spoke to Sledge about strange practices in Dochas Ùr and Rios, resolving the encounter peaceably, though Sledge remained unhappy. See [session recap](../sessions/2026-09-28-drifters-s001.md).[^sledge-dictation]
+Coal spoke to Sledge about strange practices in Dochas Ùr and Rios, resolving the encounter peaceably, though Sledge remained unhappy. See [session recap](../sessions/2026-09-28-drifters-s001.md).[^sledge-dictation]
 
 # Kite festival
 
-Emeric was helping an unnamed child build a kite in the street to welcome the child's father home from a long voyage, as part of a kite-festival tradition in Rios. He encountered Cole and Maren and brought them over to help, uniting the party. All three assisted with construction. In the subsequent skill-based kite competition, they used combat maneuvers and kite piloting to help the child win with the last kite standing.[^kite-dictation]
+Emeric was helping an unnamed child build a kite in the street to welcome the child's father home from a long voyage, as part of a kite-festival tradition in Rios. He encountered Coal and Maren and brought them over to help, uniting the party. All three assisted with construction. In the subsequent skill-based kite competition, they used combat maneuvers and kite piloting to help the child win with the last kite standing.[^kite-dictation]
 
 # Session 1 ending
 
-Cole began challenging encountered military personnel to duels. The party judged those soldiers weak and poorly armed, then fought into a docked airship’s hold to attempt seizure. Combat was unresolved when the session ended.[^ending-dictation]
+Coal began challenging encountered military personnel to duels. The party judged those soldiers weak and poorly armed, then fought into a docked airship’s hold to attempt seizure. Combat was unresolved when the session ended.[^ending-dictation]
 
 [Encounter](../events/airship-seizure-attempt.md).
 
 # Session 3 development
 
-Cole strikes the airship captain, who is later healed by Haskel; fights Swamp Poppy and Maochao; and eventually drops his weapons while turning toward rescue. The general’s disarm attempt is explicitly corrected as incomplete. Cole’s ordinary equipment recovery after the cosmic transition is unknown.[^s003]
+Coal strikes the airship captain, who is later healed by Haskel; fights Swamp Poppy and Miao Shao; and eventually drops his weapons while turning toward rescue. The general’s disarm attempt is explicitly corrected as incomplete. Coal’s ordinary equipment recovery after the cosmic transition is unknown.[^s003]
 
 [Combined session](../sessions/session-003-combined.md).
 
 # Session 4 development
 
-Cole provides fire and momentum, deliberately ignites himself, retrieves the failed spear and switches to a non-penetrating grapple. He anchors the spear in his own form and climbs the whale while Therica secures the ship connection. His remanifested form is armor with ember-edged cape and roiling fire/lightning, without visible human flesh or head. At the wreck he wants to speak with the gauntlet’s presence, recognizes it using the term **[mantle](../lore/mantles.md)**,[^s004-mantle-correction] and helps read footprints with Citizens’ cultural input. Inventory restoration remains unresolved.[^s004]
+Coal provides fire and momentum, deliberately ignites himself, retrieves the failed spear and switches to a non-penetrating grapple. He anchors the spear in his own form and climbs the whale while Therica secures the ship connection. His remanifested form is armor with ember-edged cape and roiling fire/lightning, without visible human flesh or head. At the wreck he wants to speak with the gauntlet’s presence, recognizes it using the term **[mantle](../lore/mantles.md)**,[^s004-mantle-correction] and helps read footprints with Citizens’ cultural input. Inventory restoration remains unresolved.[^s004]
 
 [Combined Session 4](../sessions/session-004-combined.md).
 
 # Mantle recognition
 
-Cole tells Emeric **“that’s a mantle.”** Emeric defers further discussion. Cole’s recognition does not yet explain Apherion’s nature or whether he means the presence, the gauntlet, or their relationship.[^s004-mantle-correction][^s004]
+Coal tells Emeric **“that’s a mantle.”** Emeric defers further discussion. Coal’s recognition does not yet explain Apeiron’s nature or whether he means the presence, the gauntlet, or their relationship.[^s004-mantle-correction][^s004]
 
 [^notes]: User-confirmed Wild → Cole Buckit mapping.
 
@@ -66,7 +66,7 @@ Cole tells Emeric **“that’s a mantle.”** Emeric defers further discussion.
 
 # Session 5 — the forge and the proposed play
 
-Cole retrieves a bent crowbar and lifting belt; his pike and shield are absent. He tests lifting the wreck with Haskel’s low gravity, then abandons carriage as impractical. At [Recknar’s forge](mysterious-blacksmith.md), he lights the hearth, hears many angry voices that seem aligned with the smith’s rage, and offers revenge if Tallow is encountered. His appeal fails to sustain the smith’s hope. With Maren, he proposes a theatrical recovery of the party’s bodies; it remains a plan.[^s005]
+Coal retrieves a bent crowbar and lifting belt; his pike and shield are absent. He tests lifting the wreck with Haskel’s low gravity, then abandons carriage as impractical. At [Reknar’s forge](mysterious-blacksmith.md), he lights the hearth, hears many angry voices that seem aligned with the smith’s rage, and offers revenge if Tallow is encountered. His appeal fails to sustain the smith’s hope. With Maren, he proposes a theatrical recovery of the party’s bodies; it remains a plan.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 
@@ -75,7 +75,7 @@ Cole retrieves a bent crowbar and lifting belt; his pike and shield are absent. 
 
 # Session 6 — preparations before dawn
 
-Cole argues for reducing the number of simultaneous threats rather than taking on the general and the whole garrison together. He joins Haskel, Dayne and Elias on body recovery, assists Elias’s diversion preparations and considers how his lifting belt can move the coffins. The final approach is to open them and use the cart for the bodies. The no-further-murder promise remains part of the agreement; no rescue fight occurs.[^s006]
+Coal argues for reducing the number of simultaneous threats rather than taking on the general and the whole garrison together. He joins Haskel, Dayne and Elias on body recovery, assists Elias’s diversion preparations and considers how his lifting belt can move the coffins. The final approach is to open them and use the cart for the bodies. The no-further-murder promise remains part of the agreement; no rescue fight occurs.[^s006]
 
 [Session 6](../sessions/session-006-combined.md).
 
@@ -84,7 +84,7 @@ Cole argues for reducing the number of simultaneous threats rather than taking o
 
 # Session 7 — escape and return
 
-Koris permits Cole to wield the cursed blade while retaining her claim to it. He and Dayne defend the others against the general. His first critical strike kills the general only for binder magic to restore him; later attacks badly wound him after that support ends. A golden humanoid outline accompanies Sure Strike after the sword’s effect triggers with an ally dying; its identity and full effect remain unresolved. Cole pulls the getaway cart and calls for the general to retire; the successful intimidation does not prove retirement occurred. At dawn he returns to his armored body of flame, lightning and wind, with no visible flesh.[^s007]
+Koris permits Coal to wield the cursed blade while retaining her claim to it. He and Dayne defend the others against the general. His first critical strike kills the general only for binder magic to restore him; later attacks badly wound him after that support ends. A golden humanoid outline accompanies Sure Strike after the sword’s effect triggers with an ally dying; its identity and full effect remain unresolved. Coal pulls the getaway cart and calls for the general to retire; the successful intimidation does not prove retirement occurred. At dawn he returns to his armored body of flame, lightning and wind, with no visible flesh.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 
@@ -93,7 +93,7 @@ Koris permits Cole to wield the cursed blade while retaining her claim to it. He
 
 # Session 8 — refuge and a shared course
 
-Cole offers sustained labor to rebuild Whipperwill, drawing on his work helping construct Dochas Ùr. He disputes treating every Citizen as an enemy, supports helping Dayne’s family, and offers refuge and rescue if their companions are imprisoned. He shares Therica’s determination to investigate the sky. No new construction work is completed before repair actions are deferred.[^s008-yt]
+Coal offers sustained labor to rebuild Whippoorwill, drawing on his work helping construct Dochas Ùr. He disputes treating every Citizen as an enemy, supports helping Dayne’s family, and offers refuge and rescue if their companions are imprisoned. He shares Therica’s determination to investigate the sky. No new construction work is completed before repair actions are deferred.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
@@ -105,7 +105,7 @@ Cole offers sustained labor to rebuild Whipperwill, drawing on his work helping 
 
 # Session 9 — repairs and Rustwater Mine
 
-Cole meets two firbolg traders and accepts three horned Toskers plus a partly used roll of Quick Seal Tape, promising to care for the animals. His work helps advance the hull repairs. After the ore is secured, he favors investigating the mine partly because of his promise to Recknar. He cannot force the deeper gate, so the party widens a bypass for him by breaking rock. The next confrontation, with a chained owlbear, remains unstarted.[^s009-trade][^s009-theory][^s009-gate][^s009-owlbear]
+Coal meets two firbolg traders and accepts three horned Toskers plus a partly used roll of Quick Seal Tape, promising to care for the animals. His work helps advance the hull repairs. After the ore is secured, he favors investigating the mine partly because of his promise to Reknar. He cannot force the deeper gate, so the party widens a bypass for him by breaking rock. The next confrontation, with a chained owlbear, remains unstarted.[^s009-trade][^s009-theory][^s009-gate][^s009-owlbear]
 
 [Session 9](../sessions/session-009-combined.md).
 
@@ -119,7 +119,7 @@ Cole meets two firbolg traders and accepts three horned Toskers plus a partly us
 
 # Session 10 — The owlbear and the Titan’s Gate
 
-Cole takes the owlbear’s aeon stone and uses it to run across the lake’s surface. He later kills the creature with Recknar’s Revenge and enters the Titan’s Gate with the group.[^s010-stone][^s010-fight][^s010-entry]
+Coal takes the owlbear’s aeon stone and uses it to run across the lake’s surface. He later kills the creature with Reknar’s Revenge and enters the Titan’s Gate with the group.[^s010-stone][^s010-fight][^s010-entry]
 
 [Session 10](../sessions/session-010-combined.md)
 
@@ -131,7 +131,7 @@ Cole takes the owlbear’s aeon stone and uses it to run across the lake’s sur
 
 # Session 11 — The Iron Tapestry
 
-Cole mourns the mantles and explains what he knows about their wait in the dark. He helps patch the hull, trains Haskel, and returns to the mine for salvage. He gathers the mantle ashes into his flames and armor and takes a prismatic white feather whose origin is unclear.[^s011-gate][^s011-work][^s011-spar][^s011-salvage]
+Coal mourns the mantles and explains what he knows about their wait in the dark. He helps patch the hull, trains Haskel, and returns to the mine for salvage. He gathers the mantle ashes into his flames and armor and takes a prismatic white feather whose origin is unclear.[^s011-gate][^s011-work][^s011-spar][^s011-salvage]
 
 [Session 11](../sessions/session-011-combined.md).
 
@@ -145,7 +145,7 @@ Cole mourns the mantles and explains what he knows about their wait in the dark.
 
 # Session 12 — The Iron Tapestry heist
 
-Cole helps bind the station’s pages, then uses his aeon stone during the approach to the stopped shuttle. He jumps onto the Marginalia and brings it down with Signet aboard. The fall leaves him at 1 HP before the others reach him.[^s012-pages][^s012-rail][^s012-attack][^s012-aftermath]
+Coal helps bind the station’s pages, then uses his aeon stone during the approach to the stopped shuttle. He jumps onto the Marginalia and brings it down with Signet aboard. The fall leaves him at 1 HP before the others reach him.[^s012-pages][^s012-rail][^s012-attack][^s012-aftermath]
 
 [Session 12](../sessions/session-012-combined.md).
 

@@ -21,7 +21,7 @@ See roster and [session](../sessions/2026-09-28-drifters-s001.md).
 
 # Introduction and party assembly
 
-Emeric was helping an unnamed child build a kite in the street to welcome the child's father home from a long voyage, as part of a kite-festival tradition in Rios. He encountered Cole and Maren and brought them over to help, uniting the party. All three assisted with construction. In the subsequent skill-based kite competition, they used combat maneuvers and kite piloting to help the child win with the last kite standing.[^kite-dictation]
+Emeric was helping an unnamed child build a kite in the street to welcome the child's father home from a long voyage, as part of a kite-festival tradition in Rios. He encountered Coal and Maren and brought them over to help, uniting the party. All three assisted with construction. In the subsequent skill-based kite competition, they used combat maneuvers and kite piloting to help the child win with the last kite standing.[^kite-dictation]
 
 See [The Drifters](../factions/the-drifters.md) and [festival](../events/remembrance-festival.md).
 
@@ -37,23 +37,23 @@ See [crossing record](../events/former-howl-crossing.md).
 
 # Session 3 development
 
-Emeric casts Calm during the airship confrontation; the general resists while other participants are affected. He heals Cole, later weakens Maochao and lends Cole a sword. By the end of Session 3, his inventory and a return to a living body remain unresolved.[^s003]
+Emeric casts Calm during the airship confrontation; the general resists while other participants are affected. He heals Coal, later weakens Miao Shao and lends Coal a sword. By the end of Session 3, his inventory and a return to a living body remain unresolved.[^s003]
 
 [Combined session](../sessions/session-003-combined.md).
 
-# Apherion
+# Apeiron
 
-[Apherion](apherion.md), the voice encountered during the rescue, appears connected to Emeric. The nature of that connection is unresolved.[^s003-name-correction]
+[Apeiron](apherion.md), the voice encountered during the rescue, appears connected to Emeric. The nature of that connection is unresolved.[^s003-name-correction]
 
 # Session 4 development
 
-Emeric supports and heals the living ship, transfers vitality to Cole, attempts Calm on Oma, and later heals the group/ship/whale. His return form is translucent and flesh-like, with internal white/yellow light, red core and rusted horns, one damaged. The gauntlet privately tells him the forms can last about 30 hours; he explicitly does not disclose the deadline. He publicly accepts responsibility for seeking its help but cannot promise never to use it again; the voice disputes his framing of having used it. This makes the prior apparent Apherion connection concrete as the continuing voice associated with his gauntlet, without establishing its true nature.[^s004]
+Emeric supports and heals the living ship, transfers vitality to Coal, attempts Calm on Oma, and later heals the group/ship/whale. His return form is translucent and flesh-like, with internal white/yellow light, red core and rusted horns, one damaged. The gauntlet privately tells him the forms can last about 30 hours; he explicitly does not disclose the deadline. He publicly accepts responsibility for seeking its help but cannot promise never to use it again; the voice disputes his framing of having used it. This makes the prior apparent Apeiron connection concrete as the continuing voice associated with his gauntlet, without establishing its true nature.[^s004]
 
 [Combined Session 4](../sessions/session-004-combined.md).
 
-# Cole’s mantle recognition
+# Coal’s mantle recognition
 
-At the wreck, Cole recognizes something associated with Emeric’s gauntlet or its presence as a **[mantle](../lore/mantles.md)**. Emeric postpones further discussion; the term’s meaning and the nature of this connection remain unknown.[^s004-mantle-correction][^s004]
+At the wreck, Coal recognizes something associated with Emeric’s gauntlet or its presence as a **[mantle](../lore/mantles.md)**. Emeric postpones further discussion; the term’s meaning and the nature of this connection remain unknown.[^s004-mantle-correction][^s004]
 
 [^notes]: User session-context note, Ash → Emeric Bellamy mapping.
 
@@ -83,7 +83,7 @@ Emeric publicly reveals the roughly thirty-hour support limit, the unspecified p
 
 # Session 6 — preparations before dawn
 
-Emeric’s temporary thumb begins coming loose. With the party’s consent, he asks Apherion what is required for restoration and promises to relay its words without editing. He rejects testing death on a companion and reassures Koris when the presence proposes her as an experiment. He assembles a vampire-wizard disguise for Maren and joins the performance team. The presence’s uncertainty leaves collapse consequences unresolved.[^s006]
+Emeric’s temporary thumb begins coming loose. With the party’s consent, he asks Apeiron what is required for restoration and promises to relay its words without editing. He rejects testing death on a companion and reassures Koris when the presence proposes her as an experiment. He assembles a vampire-wizard disguise for Maren and joins the performance team. The presence’s uncertainty leaves collapse consequences unresolved.[^s006]
 
 [Session 6](../sessions/session-006-combined.md).
 
@@ -92,7 +92,7 @@ Emeric’s temporary thumb begins coming loose. With the party’s consent, he a
 
 # Session 7 — escape and return
 
-Emeric stars as a vampire lord in the retirement play. Calm does not suppress the general after the spell-DC correction. He retrieves his orb, two victus objects and Koris’s belongings, and transfers five vitality each to Dayne and Therica during the retreat. His temporary arm and gauntlet detach and dissolve as the cart breaks at dawn; he then returns to a red-skinned, horned original body wearing purple and holding his orb. One horn is scarred. This scene does not separately establish Apherion’s continuing whereabouts.[^s007]
+Emeric stars as a vampire lord in the retirement play. Calm does not suppress the general after the spell-DC correction. He retrieves his orb, two victus objects and Koris’s belongings, and transfers five vitality each to Dayne and Therica during the retreat. His temporary arm and gauntlet detach and dissolve as the cart breaks at dawn; he then returns to a red-skinned, horned original body wearing purple and holding his orb. One horn is scarred. This scene does not separately establish Apeiron’s continuing whereabouts.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 
@@ -101,7 +101,7 @@ Emeric stars as a vampire lord in the retirement play. Calm does not suppress th
 
 # Session 8 — refuge and a shared course
 
-Emeric improves Hearthlight Tea so the group gains lasting temporary vitality and rest despite starvation. Alone at the forge on a private project, he ignores Apherion and sleeps. Explicitly awake afterward, he encounters multicolored celestial lights and an unnamed familiar feminine presence. The gauntlet’s clasps release; after the comforting presence departs he chooses to re-equip it. Apherion says it needs him, and he reciprocates. He later reaches the wreck clearing. The project’s result is promised for private Discord discussion and is not available here.[^s008-yt]
+Emeric improves Hearthlight Tea so the group gains lasting temporary vitality and rest despite starvation. Alone at the forge on a private project, he ignores Apeiron and sleeps. Explicitly awake afterward, he encounters multicolored celestial lights and an unnamed familiar feminine presence. The gauntlet’s clasps release; after the comforting presence departs he chooses to re-equip it. Apeiron says it needs him, and he reciprocates. He later reaches the wreck clearing. The project’s result is promised for private Discord discussion and is not available here.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
@@ -113,7 +113,7 @@ Emeric improves Hearthlight Tea so the group gains lasting temporary vitality an
 
 # Session 9 — repairs and Rustwater Mine
 
-The opening correction specifies that Emeric never lifted Apherion from the ground: he knelt and placed his arm into the gauntlet to reattach it. During the mine expedition his connection helps relay information between the scouts and the rest of the group. The private project from the forge still has no disclosed result here.[^s009-retcon][^s009-boats]
+The opening correction specifies that Emeric never lifted Apeiron from the ground: he knelt and placed his arm into the gauntlet to reattach it. During the mine expedition his connection helps relay information between the scouts and the rest of the group. The private project from the forge still has no disclosed result here.[^s009-retcon][^s009-boats]
 
 [Session 9](../sessions/session-009-combined.md).
 
@@ -135,7 +135,7 @@ The owlbear wounds Emeric badly enough to knock him unconscious. After receiving
 
 # Session 11 — The Iron Tapestry
 
-Emeric shares that Apherion considers a place like the gate interior a possible origin for the gauntlet. He helps heal Liger and works on Whipperwill during downtime. When he checks on Cole about the mantle ashes, Cole compares the loss to losing family.[^s011-apherion][^s011-return][^s011-work][^s011-salvage]
+Emeric shares that Apeiron considers a place like the gate interior a possible origin for the gauntlet. He helps heal Liger and works on Whippoorwill during downtime. When he checks on Coal about the mantle ashes, Coal compares the loss to losing family.[^s011-apherion][^s011-return][^s011-work][^s011-salvage]
 
 [Session 11](../sessions/session-011-combined.md).
 

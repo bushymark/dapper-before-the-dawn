@@ -1,33 +1,33 @@
 ---
 type: NPC
-title: General Maochao
-description: The White Fang’s captain; his name’s spelling remains unsettled.
+title: General Miao Shao
+description: Rakshasa general and captain of the White Fang.
 tags:
 - dapper-before-the-dawn
 - the-drifters
 character_role: NPC
 ---
 
-![Portrait of the White Fang’s captain](../assets/portraits/white-fang-captain.png)
+![Portrait of General Miao Shao](../assets/portraits/white-fang-captain.png)
 
 
 # Introduction
 
-The party was introduced to **General Maochao**, a rakshasa who captained an airship. This introduction does not yet establish that his airship was offered, acquired or boarded.[^arrival-dictation]
+The party was introduced to **General Miao Shao**, a rakshasa who captained an airship. This introduction does not yet establish that his airship was offered, acquired or boarded.[^arrival-dictation]
 
-**Maochao** is the White Fang’s captain. His name’s exact spelling remains unsettled; this is a provisional rendering.[^portrait-confirmation]
+**General Miao Shao** commands the White Fang.[^portrait-confirmation]
 
 [City](../places/lastings.md), [mission](../quests/airship-investigation.md), [session](../sessions/2026-09-28-drifters-s001.md).
 
 # Escort after the audience
 
-Maochao escorted the party back to their ship after Therus rejected them, and conveyed severe restrictions on independent movement, conversation and exploration. Military accompaniment was required; precise scope and duration remain unclear.[^audience-dictation]
+Miao Shao escorted the party back to their ship after Therus rejected them, and conveyed severe restrictions on independent movement, conversation and exploration. Military accompaniment was required; precise scope and duration remain unclear.[^audience-dictation]
 
 See [audience](../events/therus-audience.md).
 
 # Session 3 development
 
-Maochao arrives aboard the White Fang, resists Emeric’s Calm, and attacks Cole with a rapier. His attempt to disarm Cole fails. His final fate remains unknown.[^s003]
+Miao Shao arrives aboard the White Fang, resists Emeric’s Calm, and attacks Coal with a rapier. His attempt to disarm Coal fails. His final fate remains unknown.[^s003]
 
 [Combined session](../sessions/session-003-combined.md).
 
@@ -37,12 +37,12 @@ Maochao arrives aboard the White Fang, resists Emeric’s Calm, and attacks Cole
 
 [^s003]: Supplied Session 3 transcript, 1375–1545, 2425–2495, 3219–3555. No verified audio timestamps or independent speaker alignment.
 
-[^portrait-confirmation]: User portrait-identity confirmation, line 1 (Irdra is the general at the gate) and line 3 (meow-shau depicts the White Fang’s captain; his name’s spelling remains unconfirmed).
+[^portrait-confirmation]: User portrait-identity confirmation, line 1 (Irdra is the general at the gate) and line 3 (meow-shau depicts the White Fang’s captain; the name spelling was unconfirmed at the time).
 
 
 # Session 5 — retirement celebration
 
-[Smidgen](smidgen.md) identifies the general as the White Fang’s captain holding a retirement party in [Alora Valley](../places/alora-valley.md), while refusing to rest until the pursued people are caught. At session end a rakshasa in party clothes with a rapier is visible at that gathering. Bindings, recovered possessions and eight coffin-like containers stand near the stage. His canonical spelling remains unconfirmed; “Mao Shao / Meowsh / Miasha” are further transcription forms, not approved aliases.[^s005]
+[Smidgen](smidgen.md) identifies the general as the White Fang’s captain holding a retirement party in [Alora Valley](../places/alora-valley.md), while refusing to rest until the pursued people are caught. At session end a rakshasa in party clothes with a rapier is visible at that gathering. Bindings, recovered possessions and eight coffin-like containers stand near the stage.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 
@@ -60,7 +60,7 @@ The general remains a significant threat at the retirement stage. Later he studi
 
 # Session 7 — escape and return
 
-The general is captivated by the retirement play but notices the recovery team. He demands Haskel’s surrender and fights with a rapier, exposed counterstrike, riposte, disarm and focused pursuit. Binder support immediately restores him after Cole kills him; after Elias’s lynx kills the binder, that support ends. He suplexes Dayne through a greenhouse, wounds him unconscious and carries him as leverage. Therica’s diverted gorgon shot partly petrifies and blinds him. He still injures Dayne with his claws, but is left alive as Bernard enables the party’s escape. Cole’s final demand that he retire succeeds as intimidation and draws a tear; actual retirement is not shown. The name’s spelling remains unconfirmed.[^s007]
+The general is captivated by the retirement play but notices the recovery team. He demands Haskel’s surrender and fights with a rapier, exposed counterstrike, riposte, disarm and focused pursuit. Binder support immediately restores him after Coal kills him; after Elias’s lynx kills the binder, that support ends. He suplexes Dayne through a greenhouse, wounds him unconscious and carries him as leverage. Therica’s diverted gorgon shot partly petrifies and blinds him. He still injures Dayne with his claws, but is left alive as Bernar enables the party’s escape. Coal’s final demand that he retire succeeds as intimidation and draws a tear; actual retirement is not shown.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 

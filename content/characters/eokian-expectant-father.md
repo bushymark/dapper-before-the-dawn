@@ -1,7 +1,7 @@
 ---
 type: NPC
-title: Nataniel / Nathaniel
-description: Nataniel / Nathaniel — spelling unresolved — campaign history and connections.
+title: Nataniel
+description: Eokian elf, husband of Saga and son-in-law of Sledge.
 tags:
 - dapper-before-the-dawn
 - the-drifters
@@ -12,17 +12,17 @@ character_role: NPC
 
 # Identity
 
-Nataniel, also recorded as Nathaniel, is an elf from Eok. He is married to Sledge’s daughter, Saga, and they are expecting a child. His name’s exact spelling remains unsettled.[^transcript]
+Nataniel is an elf from Eok. He and his wife Saga, Sledge’s daughter, are expecting a child.[^transcript]
 
 # Attributed statements
 
 After Sledge alleges he will kill the child, the man says it is only for a moment, they bring the child back, it provides future protection, and his wife also wants it. The details are garbled and the ritual is not identified. These are his attributed claims; no actual death, resurrection, consent confirmation, or ritual efficacy is established.[^transcript]
 
-Cole intervenes and gives him a desired trinket. By discussing strange practices in Dochas Ùr and Rios with Sledge, Cole brings the encounter to a peaceful end, though Sledge remains unhappy.[^transcript][^sledge-dictation]
+Coal intervenes and gives him a desired trinket. By discussing strange practices in Dochas Ùr and Rios with Sledge, Coal brings the encounter to a peaceful end, though Sledge remains unhappy.[^transcript][^sledge-dictation]
 
 # Related
 
-[Sledge](sledge.md), [Cole Buckit](cole-buckit.md), [session recap](../sessions/2026-09-28-drifters-s001.md).
+[Sledge](sledge.md), [Coal](cole-buckit.md), [session recap](../sessions/2026-09-28-drifters-s001.md).
 
 # The intended ceremony
 

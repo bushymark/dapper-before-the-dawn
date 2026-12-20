@@ -10,11 +10,11 @@ tags:
 
 # Alora Stop 8
 
-The party visits the station for components to repair Whipperwill. Court Pages Ben and Traffy agree to request a slowdown. Elias instead disables part of the line during a dispute with Haskel. The shuttle stops before the break, and the party boards.[^s012-pages][^s012-rail]
+The party visits the station for components to repair Whippoorwill. Court Pages Ben and Traffy agree to request a slowdown. Elias instead disables part of the line during a dispute with Haskel. The shuttle stops before the break, and the party boards.[^s012-pages][^s012-rail]
 
 # Wreckage below the line
 
-Commodore Signet attacks from the Marginalia, which Cole brings down. At the front of the shuttle, Dayne tips the engine car after he and Elias fail to reach the guarded [Project Silverstrand](../lore/project-silverstrand.md) cargo. The GM describes the resulting deaths as temporary under plot coverage. The party gathers below the rail, and recovery of the cargo and usable parts remains open.[^s012-attack][^s012-engine][^s012-aftermath]
+Commodore Signet attacks from the Marginalia, which Coal brings down. At the front of the shuttle, Dayne tips the engine car after he and Elias fail to reach the guarded [Project Silverstrand](../lore/project-silverstrand.md) cargo. The GM describes the resulting deaths as temporary under plot coverage. The party gathers below the rail, and recovery of the cargo and usable parts remains open.[^s012-attack][^s012-engine][^s012-aftermath]
 
 [Session 12](../sessions/session-012-combined.md).
 

@@ -15,7 +15,7 @@ Elias can reproduce the opening gesture now, but is likely to lose the knowledge
 
 # Enemy support
 
-Maren’s successful gust can be narrated as destroying a binder’s scroll nonlethally. The remaining binder maintains a persistent resurrection effect: the general deliberately exposes himself as a minion for a ferocious counterstrike, dies to Cole’s crit and is immediately restored. Knocking the binder from the tower kills him and removes that support.
+Maren’s successful gust can be narrated as destroying a binder’s scroll nonlethally. The remaining binder maintains a persistent resurrection effect: the general deliberately exposes himself as a minion for a ferocious counterstrike, dies to Coal’s crit and is immediately restored. Knocking the binder from the tower kills him and removes that support.
 
 The shield guard’s anti-magic field is adjudicated as stupefied 3 for a failed save, with a DC 8 flat check to cast or pass spells through it. Removing the guard ends the effect. These are the encounter’s custom effects, not generic guard or resurrection statistics.
 

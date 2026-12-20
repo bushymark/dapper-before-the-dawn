@@ -10,13 +10,13 @@ tags:
 
 # The practical goal met
 
-The party enters the mine to secure metal for Whipperwill. It finds the exposed iron vein and brings the initial cache out together, after barricading a side passage. The immediate ore-gathering goal succeeds, while refining and construction remain ahead.[^s009-mine]
+The party enters the mine to secure metal for Whippoorwill. It finds the exposed iron vein and brings the initial cache out together, after barricading a side passage. The immediate ore-gathering goal succeeds, while refining and construction remain ahead.[^s009-mine]
 
 # Choosing to go farther
 
-Maren wants to understand the strange growth and his newly encountered remnant. Cole recalls his promise to avenge Recknar’s family. Others emphasize the ship and the need to avoid unnecessary danger. Haskel still hopes to retrieve Bernard’s message, but does not make that journey here. The group chooses further exploration rather than committing to combat in advance.[^s009-theory]
+Maren wants to understand the strange growth and his newly encountered remnant. Coal recalls his promise to avenge Reknar’s family. Others emphasize the ship and the need to avoid unnecessary danger. Haskel still hopes to retrieve Bernar’s message, but does not make that journey here. The group chooses further exploration rather than committing to combat in advance.[^s009-theory]
 
-Elias determines the sealed gate is not an ordinary lock. Maren and Haskel scout the bypass, the group widens it for Cole, and the underground lake reveals a chained owlbear. The Bloom’s original objective, the mine’s dead, the growths and the far shore remain unexplained. The session ends with the party able to retreat and no fight yet begun.[^s009-gate][^s009-boats][^s009-owlbear]
+Elias determines the sealed gate is not an ordinary lock. Maren and Haskel scout the bypass, the group widens it for Coal, and the underground lake reveals a chained owlbear. The Bloom’s original objective, the mine’s dead, the growths and the far shore remain unexplained. The session ends with the party able to retreat and no fight yet begun.[^s009-gate][^s009-boats][^s009-owlbear]
 
 [^s009-mine]: Original Session 9 recording, 01:41–02:07; 02:27–02:44. Local machine transcription and selected video review; no independent listening or speaker diarization.
 
@@ -44,7 +44,7 @@ The owlbear is dead and the far shore has been reached. The party enters the [Ti
 
 # Session 11 — The Iron Tapestry
 
-The group returns to the surface with its ore. Cole later retrieves the mantle ashes and salvages roughly 20 gp worth of material, finding an unexplained white feather. The identity of the mantle destroyer and the reason the gate stays open remain unresolved.[^s011-return][^s011-gate][^s011-salvage]
+The group returns to the surface with its ore. Coal later retrieves the mantle ashes and salvages roughly 20 gp worth of material, finding an unexplained white feather. The identity of the mantle destroyer and the reason the gate stays open remain unresolved.[^s011-return][^s011-gate][^s011-salvage]
 
 [Session 11](../sessions/session-011-combined.md).
 

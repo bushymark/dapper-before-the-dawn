@@ -11,7 +11,7 @@ tags:
 
 - The return challenge requires concurrent motion and elements; fire, water, lightning and earth count, wind only aids motion. The entire-group threshold is described without publishing a point schedule.[^s004]
 - In this astral state, living-ship support and healing can affect the vessel; broader healing also affects the whale. These scene adjudications do not establish universal object-healing rules.[^s004]
-- Cole’s readied grapple is ultimately resolved as Athletics against Fortitude with a grapple-property spear. Sure Strike is explicitly ruled not to help that skill check, after the GM revises the initial attack-roll suggestion.[^s004]
+- Coal’s readied grapple is ultimately resolved as Athletics against Fortitude with a grapple-property spear. Sure Strike is explicitly ruled not to help that skill check, after the GM revises the initial attack-roll suggestion.[^s004]
 - Astral dust grants rolling twice/taking better for magical attack rolls in the described field; the GM explicitly marks this as an unusual rule and extends the effect to the kineticist. Do not apply this outside the encounter.[^s004]
 - **Elias agrees to permanently change his overdrive explosion effect from fire to lightning** to obtain the missing point. This does not change all his attacks and is not confirmation that Foundry was edited.[^s004]
 

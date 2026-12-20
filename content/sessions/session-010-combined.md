@@ -14,9 +14,9 @@ Played Sunday, November 15, 2026. The Drifters and Citizens continue their explo
 
 Swamp Poppy rushes toward the chained [owlbear](../characters/rustwater-owlbear.md), and Koris follows to call him back. The owlbear moves to meet them. Emeric’s mental link connects the group at the start of the encounter, with Elias outside it.[^s010-start]
 
-The party learns that the light orbiting the owlbear is an aeon stone that lets it walk on water. Its shoulders bear injuries from repeated deaths and returns, and its neck chain trails to a heavy anchor. Cole takes the stone, and the anchor pulls the owlbear underwater. Cole uses the stone to run across the surface. Attempts to break the chain fail, and the group is divided over whether to free or kill the creature.[^s010-stone][^s010-fight]
+The party learns that the light orbiting the owlbear is an aeon stone that lets it walk on water. Its shoulders bear injuries from repeated deaths and returns, and its neck chain trails to a heavy anchor. Coal takes the stone, and the anchor pulls the owlbear underwater. Coal uses the stone to run across the surface. Attempts to break the chain fail, and the group is divided over whether to free or kill the creature.[^s010-stone][^s010-fight]
 
-The owlbear grapples and badly wounds Emeric, leaving him unconscious. Cole kills it with Recknar’s Revenge, and Dayne drags Emeric clear of falling stalactites. Still attached to the anchor, the body sinks. Maren treats Emeric’s wounds, and Haskel gives him further healing. When Emeric wakes, he asks whether they saved the owlbear and goes to the water to mourn it.[^s010-fight][^s010-recovery]
+The owlbear grapples and badly wounds Emeric, leaving him unconscious. Coal kills it with Reknar’s Revenge, and Dayne drags Emeric clear of falling stalactites. Still attached to the anchor, the body sinks. Maren treats Emeric’s wounds, and Haskel gives him further healing. When Emeric wakes, he asks whether they saved the owlbear and goes to the water to mourn it.[^s010-fight][^s010-recovery]
 
 # The far shore
 
@@ -28,7 +28,7 @@ On the opposite shore, roots and brambles spread from a dead tree through a ruin
 
 Maren finds black metal within the surrounding rock and evidence of failed attempts to breach the doors. Bone powder, a mortar and pestle, and marks beneath the gate point to a grim attempt to force it open with the pressure of bodies re-forming at dawn. The attempt failed. The party still cannot explain what opened the gate.[^s010-bone]
 
-Drawing on Cosmic Lore from his Architect of Ruin attunement, Maren recalls that Titan’s Gates are associated with strength of will, normally close again, and are known for admitting a single visitor. This gate offers none of the resistance he expects. Recknar recalled three people descending into the mine and only one returning, a tree-like figure who killed his family. Elias proposes that the visitors passed through the gate and that something changed during the expedition. The connection remains a theory.[^s010-bone][^s010-lore]
+Drawing on Cosmic Lore from his Architect of Ruin attunement, Maren recalls that Titan’s Gates are associated with strength of will, normally close again, and are known for admitting a single visitor. This gate offers none of the resistance he expects. Reknar recalled three people descending into the mine and only one returning, a tree-like figure who killed his family. Elias proposes that the visitors passed through the gate and that something changed during the expedition. The connection remains a theory.[^s010-bone][^s010-lore]
 
 # Three empty pedestals
 

@@ -30,7 +30,7 @@ The party accepted her mission, and Emeric persuaded her to join them. Therica f
 
 ## The cosmic passage and return
 
-Therica helped secure the chain to the steering mast while Cole boarded the astral whale. During the return, an articulated wooden woman appeared, likely Therica, though her identity and relationship to the earlier clay figure remain uncertain. Therica was later seen searching the wreck.[^s004]
+Therica helped secure the chain to the steering mast while Coal boarded the astral whale. During the return, an articulated wooden woman appeared, likely Therica, though her identity and relationship to the earlier clay figure remain uncertain. Therica was later seen searching the wreck.[^s004]
 
 [Session 1](../sessions/2026-09-28-drifters-s001.md) · [Session 4](../sessions/session-004-combined.md) · [Airship investigation](../quests/airship-investigation.md)
 
@@ -90,7 +90,7 @@ Therica checks for pursuit, urges the Citizens to crew the ship and argues that 
 
 # Session 9 — repairs and Rustwater Mine
 
-Therica gathers food and makes a drafting surface for Elias from unused pages of Bernard’s journal. She asks why her affliction’s scars persisted through resurrection; Elias offers a soul-shape theory, and she says the condition began as a childhood fey curse. At the mine she remains above with the rope to support a retreat, eventually accepting a promised apple pie for another turn on lookout. No cure or completed pie is shown.[^s009-scar][^s009-supplies][^s009-theory]
+Therica gathers food and makes a drafting surface for Elias from unused pages of Bernar’s journal. She asks why her affliction’s scars persisted through resurrection; Elias offers a soul-shape theory, and she says the condition began as a childhood fey curse. At the mine she remains above with the rope to support a retreat, eventually accepting a promised apple pie for another turn on lookout. No cure or completed pie is shown.[^s009-scar][^s009-supplies][^s009-theory]
 
 [Session 9](../sessions/session-009-combined.md).
 
@@ -114,7 +114,7 @@ Therica keeps watch at the mine ropes and later helps with the wooden hull. She 
 
 # Session 12 — The Iron Tapestry heist
 
-Before the raid, Therica tells Maren and Dayne she fears the group is repeating a cycle of violence with the Court. She remembers Irdra’s demands at the barrier and hopes the people of Eok will see Dochas Ùr’s champions as potential allies. She stays behind near Whipperwill during the heist.[^s012-forge][^s012-irdra][^s012-station]
+Before the raid, Therica tells Maren and Dayne she fears the group is repeating a cycle of violence with the Court. She remembers Irdra’s demands at the barrier and hopes the people of Eok will see Dochas Ùr’s champions as potential allies. She stays behind near Whippoorwill during the heist.[^s012-forge][^s012-irdra][^s012-station]
 
 [Session 12](../sessions/session-012-combined.md).
 

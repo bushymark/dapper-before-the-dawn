@@ -18,13 +18,13 @@ party: the-citizens
 
 # Session 2 — before the Drifters
 
-Koris arrives in Lastings from Ti’Swa seeking Glass Needle admission, bringing tuition, family keepsakes, cursed objects and Poppy. She gives some of her visitor time to a boy, then receives a week from Dayne. Poppy bites Ustalav during the struggle over the invention. Koris later takes temporary custody of the white-haired child’s heat-draining snow globe and promises to return it, bearing the cold herself. She joins the school-bound voyage. This is her collection before the later wreck, not a restoration of her missing possessions in Session 8.[^s002-arrival][^s002-rescue][^s002-globe][^s002-departure]
+Koris arrives in Lastings from Ti'swa seeking Glass Needle admission, bringing tuition, family keepsakes, cursed objects and Poppy. She gives some of her visitor time to a boy, then receives a week from Dayne. Poppy bites Ustilavf during the struggle over the invention. Koris later takes temporary custody of the white-haired child’s heat-draining snow globe and promises to return it, bearing the cold herself. She joins the school-bound voyage. This is her collection before the later wreck, not a restoration of her missing possessions in Session 8.[^s002-arrival][^s002-rescue][^s002-globe][^s002-departure]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
 # Adventures
 
-Koris calls forth the crocodilian companion Swamp Poppy to protect the children. It attacks Cole despite instructions to avoid hurting people. She crosses back toward the children with help from Maren’s wind, reassures them about their victus objects, and accompanies them across the gap after they grow wings. Ancestry and the mechanism behind the companion are unresolved.[^s003]
+Koris calls forth the crocodilian companion Swamp Poppy to protect the children. It attacks Coal despite instructions to avoid hurting people. She crosses back toward the children with help from Maren’s wind, reassures them about their victus objects, and accompanies them across the gap after they grow wings. Ancestry and the mechanism behind the companion are unresolved.[^s003]
 
 # Shared transition
 
@@ -34,7 +34,7 @@ The combined group experiences narrated death and continued awareness as objects
 
 # Session 4 development
 
-Koris remanifests Swamp Poppy and later uses stillness magic to slow meteors and avert immediate moon collision. The GM explicitly spells Ti’Swa and describes her upbringing where time does not pass. Her remanifested body is a yellow, floral-stitched fabric doll with a hat and difficult movement/strength in the narrative. She searches for her bags and eidolon, expresses anger at the Drifters, and says her Glass Needle plans are ruined. Exact inventory recovery and the garbled object of her intended study remain unresolved.[^s004]
+Koris remanifests Swamp Poppy and later uses stillness magic to slow meteors and avert immediate moon collision. She grew up in Ti'swa, where time does not pass. Her remanifested body is a yellow, floral-stitched fabric doll with a hat and difficult movement/strength in the narrative. She searches for her bags and eidolon, expresses anger at the Drifters, and says her Glass Needle plans are ruined. Exact inventory recovery and the garbled object of her intended study remain unresolved.[^s004]
 
 [Combined Session 4](../sessions/session-004-combined.md).
 
@@ -56,7 +56,7 @@ Koris recovers her enchanted satchel intact but emptied; the telescope, tuition 
 
 # Session 6 — preparations before dawn
 
-Koris accompanies Maren, Emeric and Therica to the theater tent and is entrusted with the prepared diversion device. Her enchanted backpack is not an extradimensional space large enough to store the group’s bodies. Apherion proposes testing whether her crocodile-like form returns after death; Emeric explicitly rejects it. No experiment occurs. The later recovery discussion makes collecting the Citizens’ victus objects a requirement, not optional loot.[^s006]
+Koris accompanies Maren, Emeric and Therica to the theater tent and is entrusted with the prepared diversion device. Her enchanted backpack is not an extradimensional space large enough to store the group’s bodies. Apeiron proposes testing whether her crocodile-like form returns after death; Emeric explicitly rejects it. No experiment occurs. The later recovery discussion makes collecting the Citizens’ victus objects a requirement, not optional loot.[^s006]
 
 [Session 6](../sessions/session-006-combined.md).
 
@@ -65,7 +65,7 @@ Koris accompanies Maren, Emeric and Therica to the theater tent and is entrusted
 
 # Session 7 — escape and return
 
-Koris lends the cursed blade to Cole while insisting it remains in her charge. She handles the pyrotechnic diversion, and Swamp Poppy nonlethally subdues the shield guard. Poppy later attacks the general and dismisses as the gorgon petrifies his leg. Koris retrieves Dayne’s pocket watch and selected belongings while leaving her tuition money; her mother’s handkerchief is accounted for in her box. At dawn she returns as a small white-furred traveler with lavender eyes, pink nose and a decorated straw-hat victus with a large red flower and woven vines. Destruction of her victus is debated but does not happen.[^s007]
+Koris lends the cursed blade to Coal while insisting it remains in her charge. She handles the pyrotechnic diversion, and Swamp Poppy nonlethally subdues the shield guard. Poppy later attacks the general and dismisses as the gorgon petrifies his leg. Koris retrieves Dayne’s pocket watch and selected belongings while leaving her tuition money; her mother’s handkerchief is accounted for in her box. At dawn she returns as a small white-furred traveler with lavender eyes, pink nose and a decorated straw-hat victus with a large red flower and woven vines. Destruction of her victus is debated but does not happen.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 
@@ -94,7 +94,7 @@ Koris’s foraging supplies food for five, supplemented by the old sausages so D
 
 # Session 9 — repairs and Rustwater Mine
 
-Koris helps around the repair effort and chooses to stay above with Cole’s three Toskers, hoping to learn their names and what they eat. She does not accompany the deeper mine scouting. No new recovery of her snow globe, tuition or other missing belongings is established.[^s009-trade][^s009-supplies]
+Koris helps around the repair effort and chooses to stay above with Coal’s three Toskers, hoping to learn their names and what they eat. She does not accompany the deeper mine scouting. No new recovery of her snow globe, tuition or other missing belongings is established.[^s009-trade][^s009-supplies]
 
 [Session 9](../sessions/session-009-combined.md).
 

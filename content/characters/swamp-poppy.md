@@ -10,13 +10,13 @@ character_role: NPC
 
 # Session 2 — before the Drifters
 
-Poppy accompanies Koris on her first visit to Lastings, prevents a dangerous jump toward an elevator and later bites Ustalav in the neck during his struggle over the children’s vial. The attack contributes to the platform crisis; no one dies. Poppy subsequently helps stow the snow globe Koris has promised to care for.[^s002-arrival][^s002-rescue][^s002-globe]
+Poppy accompanies Koris on her first visit to Lastings, prevents a dangerous jump toward an elevator and later bites Ustilavf in the neck during his struggle over the children’s vial. The attack contributes to the platform crisis; no one dies. Poppy subsequently helps stow the snow globe Koris has promised to care for.[^s002-arrival][^s002-rescue][^s002-globe]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
 # Observations
 
-[Koris](koris.md) calls Swamp Poppy out of a bag in a dark, nightmarish manifestation. She instructs it to protect the children without harming anyone, but it attacks Cole. Its crocodilian face appears to melt and reform against Cole’s heat.[^s003]
+[Koris](koris.md) calls Swamp Poppy out of a bag in a dark, nightmarish manifestation. She instructs it to protect the children without harming anyone, but it attacks Coal. Its crocodilian face appears to melt and reform against Coal’s heat.[^s003]
 
 Maren’s psychic attack encounters no centralized brain and a presence of overwhelming scale. The GM rules psychic immunity for this encounter. These observations do not establish ancestry, full statistics or an identity with a guardian beast. It is distinct from Elias’s blue feline construct.[^s003]
 

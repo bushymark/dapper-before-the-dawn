@@ -30,7 +30,7 @@ The festival’s official title and its in-world calendar date remain unknown. �
 
 # Kite competition and party assembly
 
-Emeric was helping an unnamed child build a kite in the street to welcome the child's father home from a long voyage, as part of a kite-festival tradition in Rios. He encountered Cole and Maren and brought them over to help, uniting the party. All three assisted with construction. In the subsequent skill-based kite competition, they used combat maneuvers and kite piloting to help the child win with the last kite standing.[^kite-dictation]
+Emeric was helping an unnamed child build a kite in the street to welcome the child's father home from a long voyage, as part of a kite-festival tradition in Rios. He encountered Coal and Maren and brought them over to help, uniting the party. All three assisted with construction. In the subsequent skill-based kite competition, they used combat maneuvers and kite piloting to help the child win with the last kite standing.[^kite-dictation]
 
 The child’s and father’s names, specific rolls, mechanical abilities and any prize remain unspecified.
 

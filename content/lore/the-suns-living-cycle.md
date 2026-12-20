@@ -32,7 +32,7 @@ Even if the dispersed sun was evading impact, the reason for the meteor and the 
 
 # Session 11 — The Iron Tapestry
 
-After a short day, night continues through the group’s downtime near Whipperwill. The clock reaches 216 hours since dawn. The party has yet to establish the cause.[^s011-night][^s011-board]
+After a short day, night continues through the group’s downtime near Whippoorwill. The clock reaches 216 hours since dawn. The party has yet to establish the cause.[^s011-night][^s011-board]
 
 [Session 11](../sessions/session-011-combined.md).
 

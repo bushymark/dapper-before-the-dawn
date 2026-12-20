@@ -14,7 +14,7 @@ The Bloom is described during legal recall as a criminal organization resembling
 
 # The mines and the smith’s family
 
-[Recknar](../characters/mysterious-blacksmith.md) says its leader and a walking, flower-marked tree sought something in the pool below his mines about ten years earlier. The first visit failed to obtain what they wanted. A wooden figure he recognized as that tree returned years later, emerged without his companions, murdered the smith’s family and named himself [Tallow](../characters/tallow.md). The sought object, companions’ fate and current organization remain unresolved.[^s005]
+[Reknar](../characters/mysterious-blacksmith.md) says its leader and a walking, flower-marked tree sought something in the pool below his mines about ten years earlier. The first visit failed to obtain what they wanted. A wooden figure he recognized as that tree returned years later, emerged without his companions, murdered the smith’s family and named himself [Tallow](../characters/tallow.md). The sought object, companions’ fate and current organization remain unresolved.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 
@@ -22,7 +22,7 @@ The Bloom is described during legal recall as a criminal organization resembling
 
 # Session 9 — repairs and Rustwater Mine
 
-The GM associates older living-wood ships with the Bloom and says Court society moved away from that technology as it became stigmatized. In Rustwater Mine, an old camp is consistent with Recknar’s visitors, but no new Bloom member is encountered or captured, and the group does not establish what the organization sought below.[^s009-repairs][^s009-mine]
+The GM associates older living-wood ships with the Bloom and says Court society moved away from that technology as it became stigmatized. In Rustwater Mine, an old camp is consistent with Reknar’s visitors, but no new Bloom member is encountered or captured, and the group does not establish what the organization sought below.[^s009-repairs][^s009-mine]
 
 [Session 9](../sessions/session-009-combined.md).
 

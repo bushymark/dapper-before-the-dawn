@@ -15,7 +15,7 @@ tags:
 
 Everyone contributed a piece of themselves to Elias, who begins shaping the contributions and inscribing runes to craft focus/foci. Whether the pieces are literally souls is questioned; amount, permanence and consequences remain unknown.[^s003-gap-recollection]
 
-The group plans to harpoon the whale using the remains of [Whipperwill](../places/wickerwill.md) to obtain speed. Spellcasters would generate **fire, water, lightning and earth** for the necessary elemental mass, and Elias would use the crafted focus. At the Session 3 stopping point, no successful completion or return was established; the Session 4 outcome is recorded below. Whether these contributions paid Apherion’s earlier cost remains unknown.[^s003-gap-recollection]
+The group plans to harpoon the whale using the remains of [Whippoorwill](../places/wickerwill.md) to obtain speed. Spellcasters would generate **fire, water, lightning and earth** for the necessary elemental mass, and Elias would use the crafted focus. At the Session 3 stopping point, no successful completion or return was established; the Session 4 outcome is recorded below. Whether these contributions paid Apeiron’s earlier cost remains unknown.[^s003-gap-recollection]
 
 # Related
 

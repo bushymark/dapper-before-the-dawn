@@ -9,7 +9,7 @@ tags:
 
 # Eok’s rail service
 
-The Iron Tapestry connects major cities in Eok and carries goods from Alora Valley. Elias raises it as a source of engine components for [Whipperwill](../places/wickerwill.md). The party discusses taking parts from a train and drawing the Court’s attention away from the forge.[^s011-plan]
+The Iron Tapestry connects major cities in Eok and carries goods from Alora Valley. Elias raises it as a source of engine components for [Whippoorwill](../places/wickerwill.md). The party discusses taking parts from a train and drawing the Court’s attention away from the forge.[^s011-plan]
 
 # Alora Stop 8
 

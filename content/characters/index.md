@@ -10,7 +10,7 @@ description: Characters — campaign history and connections.
 ### Drifters
 
 - [Maren](maren.md)
-- [Cole Buckit](cole-buckit.md)
+- [Coal](cole-buckit.md)
 - [Emeric Bellamy](emeric-bellamy.md)
 
 ### Citizens
@@ -22,7 +22,7 @@ description: Characters — campaign history and connections.
 
 ## Non-player characters
 
-- [Bernard von Kepler — spelling provisional](bernard-von-kepler.md) — blind astronomer and Whipperwill’s captain; spelling provisional.
+- [Bernar](bernard-von-kepler.md) — blind astronomer and original captain of the Whippoorwill.
 
 - [Therica Ashtongue](therica-ashtongue.md)
 - [Sledge](sledge.md)
@@ -31,27 +31,27 @@ description: Characters — campaign history and connections.
 - [Silvestro Casetti](silvestro-cassetti.md)
 - [Paedan Dahhm](paedan-dahhm.md)
 - [Therus](therus.md)
-- [General Maochao](general-maochao.md)
+- [General Miao Shao](general-maochao.md)
 - [Commodore Signet](commodore-signet.md) — Court officer associated with the Primly Spanked.
-- [Irdra — general at the gate](general-at-the-barrier.md)
-- [Whipperwill’s captain — name unknown](wickerwill-captain.md)
+- [Irdra Miacine, Legend](general-at-the-barrier.md)
+- [Bernar during the Whippoorwill boarding](wickerwill-captain.md)
 
-- [Recknar — the mysterious blacksmith](mysterious-blacksmith.md)
+- [Reknar — the mysterious blacksmith](mysterious-blacksmith.md)
 - [Smidgen — the patchwork](smidgen.md)
 - [Tallow — spelling provisional](tallow.md)
 - [Yan Savos — spelling provisional](yan-savos.md)
 
-- [Dr. Ustalav](doctor-ustalav.md) — rejected faculty candidate, spelling provisional.
-- [The three young inventors](glass-needle-young-inventors.md) — Finn, Tunky and their white-haired friend.
-- [Shamus the Grimm](shamus-the-grimm.md) — Rios visitor, spelling provisional.
+- [Dr. Ustilavf](doctor-ustalav.md) — rejected faculty candidate.
+- [The three young inventors](glass-needle-young-inventors.md) — Professor Finn, Tunkey, and Rhetts.
+- [Seamus The Grymm](shamus-the-grimm.md) — Rios visitor.
 
-- [Follows Interesting Smells](follows-interesting-smells.md) and [Sleeps Under Leaves](sleeps-under-leaves.md) — firbolg traders.
+- [Follows-Interesting-Smells](follows-interesting-smells.md) and [Sleeps-Under-Leaves](sleeps-under-leaves.md) — firbolg traders.
 
 ### Other beings
 
 - [The chained owlbear of Rustwater](rustwater-owlbear.md).
 
-- [Apherion](apherion.md)
+- [Apeiron](apherion.md)
 - [Oma — astral whale](oma.md)
 - [Swamp Poppy](swamp-poppy.md)
 - [Vaeldraxin (Vael)](vaeldraxin.md) — Campaign 1 antagonist and creator of the Howl.

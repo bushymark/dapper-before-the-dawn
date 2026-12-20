@@ -1,6 +1,6 @@
 ---
 type: Entity
-title: Recknar — the mysterious blacksmith
+title: Reknar — the mysterious blacksmith
 description: A master blacksmith whose family loss leads to revenge against Court
   messengers.
 tags:
@@ -9,11 +9,11 @@ tags:
 character_role: NPC
 ---
 
-![Portrait of the mysterious blacksmith](../assets/portraits/mysterious-blacksmith.png)
+![Portrait of Reknar](../assets/portraits/mysterious-blacksmith.png)
 
 # Identity and forge
 
-The exhausted human blacksmith calls himself a name rendered **Recknar / Reckonar**; its spelling remains provisional. His once-renowned forge stands beside an unfinished settlement and several mine entrances in the forest south of [Alora Valley](../places/alora-valley.md). Work has stopped for about two years. Display cases are broken, plaques empty, and stock metal used up. He is sleepless and malnourished, and a rope with a loop suggests he has been preparing to end his life.[^s005]
+**Reknar** is an exhausted human blacksmith. His once-renowned forge stands beside an unfinished settlement and several mine entrances in the forest south of [Alora Valley](../places/alora-valley.md). Work has stopped for about two years. Display cases are broken, plaques empty, and stock metal used up. He is sleepless and malnourished, and a rope with a loop suggests he has been preparing to end his life.[^s005]
 
 # Family and the Bloom
 
@@ -27,7 +27,7 @@ He wanted revenge against the Court for failing his family, rather than having r
 
 # The party’s departure
 
-He gives the party a cart and offers shelter and use of the forge. Cole lights the hearth and offers to avenge his family if Tallow is ever encountered, but fails to sustain the brief hope that offer raises. Cole also hears many angry voices that seem angry *with* the smith rather than at him. Koris removes the blade and entrusts it to Haskel. The party chooses to continue toward its missing bodies instead of exploring the mines.[^s005]
+He gives the party a cart and offers shelter and use of the forge. Coal lights the hearth and offers to avenge his family if Tallow is ever encountered, but fails to sustain the brief hope that offer raises. Coal also hears many angry voices that seem angry *with* the smith rather than at him. Koris removes the blade and entrusts it to Haskel. The party chooses to continue toward its missing bodies instead of exploring the mines.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 
@@ -45,7 +45,7 @@ After restoration the group proposes hiding in the mine below his house and chec
 
 # Session 8 — refuge and a shared course
 
-The party returns to the Last Ember and Dayne finds bone ash in the forge. The GM explains that Recknar ended his own life there, settling the previous session’s fear without retroactively making it observed in Session 7. His workshop and keepsakes remain, and the GM confirms he had explicitly left the premises and supplies for the group to use. The red scales found behind the forge have no established owner or species.[^s008-yt]
+The party returns to The Last Light and Dayne finds bone ash in the forge. The GM explains that Reknar ended his own life there, settling the previous session’s fear without retroactively making it observed in Session 7. His workshop and keepsakes remain, and the GM confirms he had explicitly left the premises and supplies for the group to use. The red scales found behind the forge have no established owner or species.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
@@ -57,7 +57,7 @@ The party returns to the Last Ember and Dayne finds bone ash in the forge. The G
 
 # Session 9 — repairs and Rustwater Mine
 
-The party enters Recknar’s mine and retrieves iron. As Maren leaves, he encounters a working miner’s memories of family gifts, Recknar’s approaching footsteps and an intense, recently personal hatred. He accepts the presence as Architect of Ruin. This is an apparition encounter after the smith’s death, not his bodily resurrection. Its precise nature remains uncertain.[^s009-mine][^s009-remnant]
+The party enters Reknar’s mine and retrieves iron. As Maren leaves, he encounters a working miner’s memories of family gifts, Reknar’s approaching footsteps and an intense, recently personal hatred. He accepts the presence as Architect of Ruin. This is an apparition encounter after the smith’s death, not his bodily resurrection. Its precise nature remains uncertain.[^s009-mine][^s009-remnant]
 
 [Session 9](../sessions/session-009-combined.md).
 
@@ -67,7 +67,7 @@ The party enters Recknar’s mine and retrieves iron. As Maren leaves, he encoun
 
 # Session 10 — The owlbear and the Titan’s Gate
 
-During the gate investigation, the group revisits Recknar’s account of three people going below roughly eight years earlier. Only one returned after several weeks. Recknar describes the killer of his family as tree-like or wooden, but whether the figure looked that way before entering the mine remains unclear. A connection to the Titan’s Gate remains a party theory.[^s010-bone][^s010-lore]
+During the gate investigation, the group revisits Reknar’s account of three people going below roughly eight years earlier. Only one returned after several weeks. Reknar describes the killer of his family as tree-like or wooden, but whether the figure looked that way before entering the mine remains unclear. A connection to the Titan’s Gate remains a party theory.[^s010-bone][^s010-lore]
 
 [Session 10](../sessions/session-010-combined.md)
 

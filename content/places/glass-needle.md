@@ -9,7 +9,7 @@ tags:
 
 # Session 2 — before the Drifters
 
-Headmistress Vesper asks Dayne to assess a faculty candidate in Lastings. He rejects Dr. Ustalav and instead offers Elias a post, subject to Court arrangements, along with a route for the three inventors and Koris to present their work for admission and scholarships. The Glass Needle is visible as a pale-green, tapering tower linked by branching transport routes. The group sets off toward it aboard Whipperwill; arrival and completed enrollment are not shown.[^s002-road][^s002-interview][^s002-offer][^s002-departure]
+Headmistress Vesper asks Dayne to assess a faculty candidate in Lastings. He rejects Dr. Ustilavf and instead offers Elias a post, subject to Court arrangements, along with a route for the three inventors and Koris to present their work for admission and scholarships. The Glass Needle is visible as a pale-green, tapering tower linked by branching transport routes. The group sets off toward it aboard Whippoorwill; arrival and completed enrollment are not shown.[^s002-road][^s002-interview][^s002-offer][^s002-departure]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
@@ -26,7 +26,7 @@ The Session 3 steering discussion also mentions this landmark below the airship.
 
 # Session 5 — Academy pressures
 
-Dayne’s household context identifies the Glass Needle as an academy connected with his work and his wife’s dealings. Recent pressure is described to draw scholars, academics and scientists into it after a place rendered “Corvallis” is no more. The earlier [Corvallis account](corvallis.md) establishes a destroyed university city, while the exact disaster remains unresolved. This does not explain Koris’s intended subject of study.[^s005]
+Dayne’s household context identifies the Glass Needle as an academy connected with his work and his wife’s dealings. Recent pressure is described to draw scholars, academics and scientists into it after the destruction of [Corvalis](corvallis.md), a university city. The exact cause of the disaster remains unresolved. This does not explain Koris’s intended subject of study.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 

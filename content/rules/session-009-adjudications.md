@@ -23,7 +23,7 @@ Maren may immediately change his attunement to include the new apparition, gains
 
 # The route and the encounter
 
-Melting the bypass wide enough for Cole is offered at a cost: roughly seven or eight hours and a penalty to the next repair work, or one person forgoing a repair roll. The group rejects that method and breaks the rock instead, accepting noise and loss of stealth. No time penalty from the rejected option is imposed as an accomplished event.[^s009-rules][^s009-owlbear]
+Melting the bypass wide enough for Coal is offered at a cost: roughly seven or eight hours and a penalty to the next repair work, or one person forgoing a repair roll. The group rejects that method and breaks the rock instead, accepting noise and loss of stealth. No time penalty from the rejected option is imposed as an accomplished event.[^s009-rules][^s009-owlbear]
 
 The GM offers 500 XP for the owlbear encounter after the scene ends, but no victory or that award occurs. Jokes about an experience farm are not an adopted campaign action.[^s009-owlbear]
 

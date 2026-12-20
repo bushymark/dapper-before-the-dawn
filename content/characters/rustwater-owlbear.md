@@ -22,7 +22,7 @@ No combat, release or rescue occurs before play ends. Blood and bones suggest vi
 
 # Session 10 — The owlbear and the Titan’s Gate
 
-The light orbiting the owlbear was an aeon stone that let it walk on water. The heavy chain trailed to an anchor, which pulled it under after Cole removed the stone. Attempts to sever the chain failed. The owlbear gravely wounded Emeric before Cole killed it with Recknar’s Revenge. Its body sank with the anchor attached. Emeric mourned it after regaining consciousness.[^s010-stone][^s010-fight][^s010-recovery]
+The light orbiting the owlbear was an aeon stone that let it walk on water. The heavy chain trailed to an anchor, which pulled it under after Coal removed the stone. Attempts to sever the chain failed. The owlbear gravely wounded Emeric before Coal killed it with Reknar’s Revenge. Its body sank with the anchor attached. Emeric mourned it after regaining consciousness.[^s010-stone][^s010-fight][^s010-recovery]
 
 [Session 10](../sessions/session-010-combined.md)
 

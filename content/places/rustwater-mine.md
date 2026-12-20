@@ -1,7 +1,7 @@
 ---
 type: Place
 title: Rustwater Mine — spelling provisional
-description: Recknar’s iron mine, its underground lake and the Titan’s Gate.
+description: Reknar’s iron mine, its underground lake and the Titan’s Gate.
 tags:
 - dapper-before-the-dawn
 - session-9
@@ -9,11 +9,11 @@ tags:
 
 # Iron and the old camp
 
-Rustwater Mine lies north of the Last Ember. A short descent leads to abandoned tools, skeletons, damaged weapons and a camp consistent with the visitors Recknar described. The smith’s excavations end near a rich exposed iron vein. The party collects the available ore in Session 9, while further material remains to be mined.[^s009-mine]
+Rustwater Mine lies north of The Last Light. A short descent leads to abandoned tools, skeletons, damaged weapons and a camp consistent with the visitors Reknar described. The smith’s excavations end near a rich exposed iron vein. The party collects the available ore in Session 9, while further material remains to be mined.[^s009-mine]
 
 # Growing barriers
 
-Stone and metal merge into gates that appear to grow from the surrounding walls. One has been forced open; another is incomplete, and a deeper sealed barrier withstands Cole’s force. Elias finds that its lock-like shape does not amount to a working lock. Maren’s detection reveals no magic explaining the nearby growth. A side passage has been dug around it, although the wall is growing toward that bypass too.[^s009-mine][^s009-gate]
+Stone and metal merge into gates that appear to grow from the surrounding walls. One has been forced open; another is incomplete, and a deeper sealed barrier withstands Coal’s force. Elias finds that its lock-like shape does not amount to a working lock. Maren’s detection reveals no magic explaining the nearby growth. A side passage has been dug around it, although the wall is growing toward that bypass too.[^s009-mine][^s009-gate]
 
 # The lake beyond
 
@@ -47,7 +47,7 @@ The party defeats the owlbear and crosses the lake to a ruined encampment built 
 
 # Session 11 — The Iron Tapestry
 
-The party leaves the gate together and carries the iron ore to the forge. Cole later returns for the mantle ashes and salvage, discovering a long white feather with prismatic coloring. Its source is unknown.[^s011-return][^s011-salvage]
+The party leaves the gate together and carries the iron ore to the forge. Coal later returns for the mantle ashes and salvage, discovering a long white feather with prismatic coloring. Its source is unknown.[^s011-return][^s011-salvage]
 
 [Session 11](../sessions/session-011-combined.md).
 

@@ -16,7 +16,7 @@ The GM resolves missing equipment with item-specific d20 thresholds, generally t
 
 The table’s exploration rules include avoiding notice through Stealth or Survival against trackers, defending with a shield/stance or suitable short party buff as initiative starts, following an expert for assistance, investigating for ongoing relevant recall knowledge, scouting for a personal untyped +2 initiative bonus, and sustaining magic for a continually available cantrip. Sustaining magic also returns one slot of at most half the highest castable rank, rounded up, at combat’s end. This records the campaign explanation; no combat here tests that recovery.[^s005]
 
-The Drifters’ **Rios Ready** is described as drawing a weapon when initiative is rolled. Haskel’s maintained low-gravity singularity halves bulk, doubles jumps and reduces effective falling distance to a quarter within its area. Cole briefly lifts the airship using that effect and his lifting belt, but its size, encumbrance and damage to trees make travel impractical.[^s005]
+The Drifters’ **Rios Ready** is described as drawing a weapon when initiative is rolled. Haskel’s maintained low-gravity singularity halves bulk, doubles jumps and reduces effective falling distance to a quarter within its area. Coal briefly lifts the airship using that effect and his lifting belt, but its size, encumbrance and damage to trees make travel impractical.[^s005]
 
 # Bodies and rest
 

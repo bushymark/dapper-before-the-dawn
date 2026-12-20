@@ -41,13 +41,13 @@ Before departure, the party was told that Eok has advanced technology and many i
 
 Upon arrival, the party asked to speak with **Therus**, the current leader of the Court of Conscience. Therus is **Paedan Dahhm’s son and successor**: Paedan had led the Court previously and had interacted with the Pillar Morgaen many years earlier. This establishes the recalled succession and relationship, not that the party had already met Therus.[^arrival-dictation]
 
-The party was introduced to **General Maochao**, a rakshasa who captained an airship. This introduction does not yet establish that his airship was offered, acquired or boarded.[^arrival-dictation]
+The party was introduced to **General Miao Shao**, a rakshasa who captained an airship. This introduction does not yet establish that his airship was offered, acquired or boarded.[^arrival-dictation]
 
 The party reached Lastings, but its audience ended in rejection and severe restrictions.[^audience-dictation]
 
 # Diplomatic setback
 
-Therus became petulant, refusing questions or leeway, rejecting the party and casting them out of the encounter. General Maochao then escorted them back to their ship and conveyed severe restrictions: they could not freely go places, speak to people, explore or investigate, with military accompaniment required. The party was left with no apparent diplomatic route to airship access or independent investigation at that point. This does not establish permanent impossibility, a specific legal sentence, or the duration and exact exceptions of the restrictions.[^audience-dictation]
+Therus became petulant, refusing questions or leeway, rejecting the party and casting them out of the encounter. General Miao Shao then escorted them back to their ship and conveyed severe restrictions: they could not freely go places, speak to people, explore or investigate, with military accompaniment required. The party was left with no apparent diplomatic route to airship access or independent investigation at that point. This does not establish permanent impossibility, a specific legal sentence, or the duration and exact exceptions of the restrictions.[^audience-dictation]
 
 Therus told the party not to fear the falling object, identifying it as a **guardian beast**. He described these as common in Eok, falling from the sky to defend people, and treated information about them as sacred knowledge. The recollection is unclear whether the protected people were in Rios or Eok, and whether they were said to hatch from “tears” or “fears.” These are Therus’s claims; the object’s identity, origin and protective purpose are not independently confirmed.[^audience-dictation]
 
@@ -55,9 +55,9 @@ Therus told the party not to fear the falling object, identifying it as a **guar
 
 # Attempted seizure
 
-After returning to their ship, the party concluded that there was no apparent peaceful route forward. Cole began challenging military personnel to duels. The party assessed these soldiers as exceptionally weak, lacking real weapons and unable to threaten them meaningfully; this is their assessment of the encountered personnel, not a measured claim about all Eok forces.[^ending-dictation]
+After returning to their ship, the party concluded that there was no apparent peaceful route forward. Coal began challenging military personnel to duels. The party assessed these soldiers as exceptionally weak, lacking real weapons and unable to threaten them meaningfully; this is their assessment of the encountered personnel, not a measured claim about all Eok forces.[^ending-dictation]
 
-Seeing an airship being loaded at the docks, the party fought its way into the airship’s hold and attempted to take it by force. **Session 1 ended during this combat.** At that stopping point, successful seizure, control, casualties and resolution were not established; later developments appear below. The airship is not identified as Maochao’s vessel.[^ending-dictation]
+Seeing an airship being loaded at the docks, the party fought its way into the airship’s hold and attempted to take it by force. **Session 1 ended during this combat.** At that stopping point, successful seizure, control, casualties and resolution were not established; later developments appear below. The airship is not identified as Miao Shao’s vessel.[^ending-dictation]
 
 [Combat record](../events/airship-seizure-attempt.md).
 
@@ -108,7 +108,7 @@ The immediate priority remains body recovery. A guarded [Resolute](../places/res
 
 # Session 7 — escape and return
 
-The party has escaped Alora and recovered its original bodies, but still has no airship or resolved explanation for the sun event. Haskel briefly considers taking Resolute, then seeks Bernard’s help instead. No ship is seized. The group ends in flight, considering refuge at the blacksmith’s mine and contact with Citizen families.[^s007]
+The party has escaped Alora and recovered its original bodies, but still has no airship or resolved explanation for the sun event. Haskel briefly considers taking Resolute, then seeks Bernar’s help instead. No ship is seized. The group ends in flight, considering refuge at the blacksmith’s mine and contact with Citizen families.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 
@@ -117,7 +117,7 @@ The party has escaped Alora and recovered its original bodies, but still has no 
 
 # Session 8 — refuge and a shared course
 
-Haskel’s living-sun explanation does not convince the group that the impacts are harmless. They agree to rebuild Whipperwill as an investigative vessel while seeking information through Bernard and considering Dayne’s family. Actual repairs are deferred, a six-week work period is projected, and no ship is yet operational. The meteor mystery and any threat to Rios or Eok remain unresolved.[^s008-yt]
+Haskel’s living-sun explanation does not convince the group that the impacts are harmless. They agree to rebuild Whippoorwill as an investigative vessel while seeking information through Bernar and considering Dayne’s family. Actual repairs are deferred, a six-week work period is projected, and no ship is yet operational. The meteor mystery and any threat to Rios or Eok remain unresolved.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
@@ -141,7 +141,7 @@ Repairs and the missing engine are immediate obstacles to resuming the sky inves
 
 # Session 12 — The Iron Tapestry heist
 
-The dawn counter reaches 225 hours. Maren suspects a connection to the event that drew the Court’s attention during the party’s time in the Astral Sea. The effort to recover an engine for Whipperwill ends at the train wreck with salvage still pending.[^s012-sky][^s012-board][^s012-aftermath]
+The dawn counter reaches 225 hours. Maren suspects a connection to the event that drew the Court’s attention during the party’s time in the Astral Sea. The effort to recover an engine for Whippoorwill ends at the train wreck with salvage still pending.[^s012-sky][^s012-board][^s012-aftermath]
 
 [Session 12](../sessions/session-012-combined.md).
 

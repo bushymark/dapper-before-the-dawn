@@ -13,7 +13,7 @@ Dayne’s invested fiddle grants trained proficiency for playing it. For the nex
 
 # Retraining and repair
 
-Haskel uses a downtime activity to train with Cole. The GM removes his noncombatant penalty after they spar. Dayne’s failed repair check still makes his spindle operational, with further maintenance required if it breaks again. The airship work is tracked separately from standard downtime activities.[^s011-spar][^s011-work]
+Haskel uses a downtime activity to train with Coal. The GM removes his noncombatant penalty after they spar. Dayne’s failed repair check still makes his spindle operational, with further maintenance required if it breaks again. The airship work is tracked separately from standard downtime activities.[^s011-spar][^s011-work]
 
 [Session 11](../sessions/session-011-combined.md).
 

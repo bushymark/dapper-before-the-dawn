@@ -39,7 +39,7 @@ The rural-looking settlement is described as vast despite having no obvious vall
 
 # Session 7 — escape and return
 
-The retirement celebration becomes a fight after the play/fireworks diversion draws off most guards. The party retrieves its bodies and selected possessions, while a mechanical gorgon partly petrifies the general. With Bernard’s intervention, all eight escape by cart into the woods and are restored at dawn. The gorgon is left intact and the general alive. The party does not return to Alora before the session ends.[^s007]
+The retirement celebration becomes a fight after the play/fireworks diversion draws off most guards. The party retrieves its bodies and selected possessions, while a mechanical gorgon partly petrifies the general. With Bernar’s intervention, all eight escape by cart into the woods and are restored at dawn. The gorgon is left intact and the general alive. The party does not return to Alora before the session ends.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 

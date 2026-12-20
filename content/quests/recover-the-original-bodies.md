@@ -31,7 +31,7 @@ Recovery of corpses, restoration of original bodies, inventory/bags, route arriv
 
 # Session 5 — bodies located, recovery planned
 
-Emeric discloses the roughly thirty-hour limit to the party, superseding the previous private warning. The group reaches [Alora Valley](../places/alora-valley.md) and shelters with [Smidgen](../characters/smidgen.md). Eight coffin-like containers are visible beside the general’s retirement stage, with a hand belonging to one of their bodies inside one. Cole and Maren propose a historical play as cover for taking back the bodies. No body is recovered and no play performed. The GM clarifies that variable day/night and the party’s partial translocation explain the lack of ordinary resurrection; no dawn has occurred since their return. Custody of belongings, restoration into bodies and legal outcomes remain open.[^s005]
+Emeric discloses the roughly thirty-hour limit to the party, superseding the previous private warning. The group reaches [Alora Valley](../places/alora-valley.md) and shelters with [Smidgen](../characters/smidgen.md). Eight coffin-like containers are visible beside the general’s retirement stage, with a hand belonging to one of their bodies inside one. Coal and Maren propose a historical play as cover for taking back the bodies. No body is recovered and no play performed. The GM clarifies that variable day/night and the party’s partial translocation explain the lack of ordinary resurrection; no dawn has occurred since their return. Custody of belongings, restoration into bodies and legal outcomes remain open.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 
@@ -40,7 +40,7 @@ Emeric discloses the roughly thirty-hour limit to the party, superseding the pre
 
 # Session 6 — preparations before dawn
 
-The recovery plan now has two teams: Koris, Maren, Emeric and Therica provide performance/pyrotechnic diversion, while Cole, Haskel, Dayne and Elias open the coffins and load the bodies onto the cart. The supplies are retrieved and the diversion assembled, but its check and activation are deferred. Haskel conditions opening on no further murder. The Citizens’ victus possessions must be collected as well. Dawn, plot coverage and body–soul proximity limit escape; violent destruction is not guaranteed safe. No coffin is opened or body recovered. The final allocation of fighting, loading and retreat remains dependent on what the distraction actually achieves.[^s006]
+The recovery plan now has two teams: Koris, Maren, Emeric and Therica provide performance/pyrotechnic diversion, while Coal, Haskel, Dayne and Elias open the coffins and load the bodies onto the cart. The supplies are retrieved and the diversion assembled, but its check and activation are deferred. Haskel conditions opening on no further murder. The Citizens’ victus possessions must be collected as well. Dawn, plot coverage and body–soul proximity limit escape; violent destruction is not guaranteed safe. No coffin is opened or body recovered. The final allocation of fighting, loading and retreat remains dependent on what the distraction actually achieves.[^s006]
 
 [Session 6](../sessions/session-006-combined.md).
 

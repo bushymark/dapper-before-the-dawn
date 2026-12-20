@@ -22,7 +22,7 @@ Wiki home
 - [Guardian beasts](guardian-beasts.md).
 - [Koris’s cursed collection](koris-cursed-collection.md).
 
-- [Lifespan](lifespan.md) · [Whipperwill’s chain reactor](chain-reactor.md) · [The miner’s snow globe](white-haired-childs-snow-globe.md).
+- [Lifespan](lifespan.md) · [Whippoorwill’s chain reactor](chain-reactor.md) · [The miner’s snow globe](white-haired-childs-snow-globe.md).
 
 - [Living stone and metal](living-stone-and-metal.md) · [Maren’s remnants](marens-remnants.md) · [Toskers and repair tape](toskers-and-quick-seal-tape.md).
 
@@ -32,4 +32,4 @@ Wiki home
 
 - [Iron Tapestry](iron-tapestry.md) — the intercity rail service and Alora Stop 8.
 
-- [Project Silverstrand](project-silverstrand.md) — the Corvallis project and its guarded cargo.
+- [Project Silverstrand](project-silverstrand.md) — the Corvalis project and its guarded cargo.

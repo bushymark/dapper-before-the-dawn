@@ -16,9 +16,9 @@ That theory connects the Rios remnants to a spiritual sundering associated with 
 
 # A presence in Rustwater
 
-In the mine, See the Unseen reveals a working miner and memories of buying shoes for his daughter. Recknar’s footsteps approach amid a tiny spectral hand and overwhelming rage. Maren accepts the presence, and his cloak becomes blood-red and pick-tipped. The GM describes it as feeling like a recently dead individual mind, unlike the diffuse concepts Maren knew before. He gains lasting access to Architect of Ruin and special permission to attune to it during the session.[^s009-remnant]
+In the mine, See the Unseen reveals a working miner and memories of buying shoes for his daughter. Reknar’s footsteps approach amid a tiny spectral hand and overwhelming rage. Maren accepts the presence, and his cloak becomes blood-red and pick-tipped. The GM describes it as feeling like a recently dead individual mind, unlike the diffuse concepts Maren knew before. He gains lasting access to Architect of Ruin and special permission to attune to it during the session.[^s009-remnant]
 
-Maren has never lost control to a remnant, but acknowledges that this experience is new. He agrees to keep the group informed. Its desire for violence is clear; its exact unfinished purpose and whether it constitutes Recknar’s complete soul remain unknown.[^s009-theory]
+Maren has never lost control to a remnant, but acknowledges that this experience is new. He agrees to keep the group informed. Its desire for violence is clear; its exact unfinished purpose and whether it constitutes Reknar’s complete soul remain unknown.[^s009-theory]
 
 [^s009-theory]: Original Session 9 recording, 02:55–03:17. Local machine transcription and selected video review; no independent listening or speaker diarization.
 

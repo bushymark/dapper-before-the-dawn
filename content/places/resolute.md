@@ -20,7 +20,7 @@ The group discusses another airship as an alternative escape, but has no settled
 
 # Session 7 — escape and return
 
-Bernard von Kepler approaches from Resolute’s direction, across the scarecrow field. Haskel considers taking a ship but chooses to approach Bernard instead. The party escapes by cart and never boards or captures Resolute. Its exact name spelling, command and personnel remain unresolved.[^s007]
+Bernar approaches from Resolute’s direction, across the scarecrow field. Haskel considers taking a ship but chooses to approach Bernar instead. The party escapes by cart and never boards or captures Resolute. Its exact name spelling, command and personnel remain unresolved.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 

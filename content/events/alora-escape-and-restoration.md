@@ -12,7 +12,7 @@ tags:
 
 The retirement play draws off most guards but fails to conceal the recovery team completely. The coffins are unlocked, and the original bodies are loaded onto the cart during the encounter. All eight originals are present at departure; the Citizens’ victus objects and selected belongings are retrieved.
 
-Bernard offers limited help, Therica’s lasso diverts the gorgon onto the general, and the party escapes. The general remains alive and partly petrified. One binder dies in a fall; the other binder and shield guard are neutralized nonlethally. Their later resurrection or recovery is not shown.
+Bernar offers limited help, Therica’s lasso diverts the gorgon onto the general, and the party escapes. The general remains alive and partly petrified. One binder dies in a fall; the other binder and shield guard are neutralized nonlethally. Their later resurrection or recovery is not shown.
 
 # Dawn in the woods
 

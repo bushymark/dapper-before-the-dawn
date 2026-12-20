@@ -18,7 +18,7 @@ party: the-citizens
 
 # Session 2 — before the Drifters
 
-Elias travels under Haskel’s supervision after release from the Fall. The ban on inventing and tinkering prevents him from modifying Whipperwill’s chain reactor. He advises the young inventors on their unstable material, then redirects it during the platform crisis despite glass cutting his hands. The GM says this also averts a much larger thermal catastrophe. Dayne offers him a teaching position subject to Court arrangements; Elias advocates for the children’s places. He later explains magic and science to Koris. His Corvallis materials remain sealed aboard the ship for eventual destruction; they are not destroyed in this session.[^s002-ship][^s002-rescue][^s002-offer][^s002-departure]
+Elias travels under Haskel’s supervision after release from the Fall. The ban on inventing and tinkering prevents him from modifying Whippoorwill’s chain reactor. He advises the young inventors on their unstable material, then redirects it during the platform crisis despite glass cutting his hands. The GM says this also averts a much larger thermal catastrophe. Dayne offers him a teaching position subject to Court arrangements; Elias advocates for the children’s places. He later explains magic and science to Koris. His Corvalis materials remain sealed aboard the ship for eventual destruction; they are not destroyed in this session.[^s002-ship][^s002-rescue][^s002-offer][^s002-departure]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
@@ -66,7 +66,7 @@ Elias’s badly damaged robotic feline returns from the bushes. He identifies hi
 
 # Session 6 — preparations before dawn
 
-Elias proposes the two-team plan and modifies existing theatrical effects into a larger diversion with Cole’s help. He describes it as copying known work, but the GM says the modification could count against his continuing invention restriction. Haskel permits him to proceed after a private conversation about ambition and doing good; this does not clear him legally. Elias later intends to imitate the coffin-opening symbol after watching Haskel, but has not done so. His damaged mechanical feline is considered as a possible carrier, not shown transporting a coffin.[^s006]
+Elias proposes the two-team plan and modifies existing theatrical effects into a larger diversion with Coal’s help. He describes it as copying known work, but the GM says the modification could count against his continuing invention restriction. Haskel permits him to proceed after a private conversation about ambition and doing good; this does not clear him legally. Elias later intends to imitate the coffin-opening symbol after watching Haskel, but has not done so. His damaged mechanical feline is considered as a possible carrier, not shown transporting a coffin.[^s006]
 
 [Session 6](../sessions/session-006-combined.md).
 
@@ -104,7 +104,7 @@ Elias’s surname is given as Silverstrand, with spelling still unconfirmed. He 
 
 # Session 9 — repairs and Rustwater Mine
 
-Elias surveys the repair project and helps the others’ first week of work. Therica makes him a drawing surface from unused pages of Bernard’s salvaged journal, and he uses it for engine plans. His suggestion that resurrection preserves scars through the soul’s shape is a theory. In the mine he helps gather ore and recognizes that the deeper gate’s lock-like appearance does not make it an opening mechanism.[^s009-repairs][^s009-scar][^s009-mine][^s009-gate]
+Elias surveys the repair project and helps the others’ first week of work. Therica makes him a drawing surface from unused pages of Bernar’s salvaged journal, and he uses it for engine plans. His suggestion that resurrection preserves scars through the soul’s shape is a theory. In the mine he helps gather ore and recognizes that the deeper gate’s lock-like appearance does not make it an opening mechanism.[^s009-repairs][^s009-scar][^s009-mine][^s009-gate]
 
 [Session 9](../sessions/session-009-combined.md).
 
@@ -118,7 +118,7 @@ Elias surveys the repair project and helps the others’ first week of work. The
 
 # Session 10 — The owlbear and the Titan’s Gate
 
-During the fight Elias is outside Emeric’s mental link. At the gate, he proposes that Recknar’s visitors may have passed through it, anchors a rope outside, and sets Liger ticking once per second to help track time inside.[^s010-start][^s010-lore][^s010-entry]
+During the fight Elias is outside Emeric’s mental link. At the gate, he proposes that Reknar’s visitors may have passed through it, anchors a rope outside, and sets Liger ticking once per second to help track time inside.[^s010-start][^s010-lore][^s010-entry]
 
 [Session 10](../sessions/session-010-combined.md)
 
@@ -130,7 +130,7 @@ During the fight Elias is outside Emeric’s mental link. At the gate, he propos
 
 # Session 11 — The Iron Tapestry
 
-Elias and Liger recover an owl-shaped Duo Link from the owlbear, and Elias gets the translation device working. He forms metal and installs ship piping with Haskel’s assistance. He starts a consumable target light, with final components still to be settled. Signet, whose ship passes over the forest, oversaw and reported on his work in Corvallis.[^s011-return][^s011-patrol][^s011-work]
+Elias and Liger recover an owl-shaped Duo Link from the owlbear, and Elias gets the translation device working. He forms metal and installs ship piping with Haskel’s assistance. He starts a consumable target light, with final components still to be settled. Signet, whose ship passes over the forest, oversaw and reported on his work in Corvalis.[^s011-return][^s011-patrol][^s011-work]
 
 [Session 11](../sessions/session-011-combined.md).
 

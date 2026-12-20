@@ -9,11 +9,11 @@ tags:
 
 # Ships with a preferred pilot
 
-Living wood forms Whipperwill’s hull. In the older Court ships, it recognizes a pilot and resists someone else’s attempt to steer; the wheel itself can work against an unfamiliar pilot. The technology became associated with the Bloom and fell out of favor as brass, iron and steam became more accepted. This is the setting history given during Dayne’s attempt to understand the damaged vessel.[^s009-repairs]
+Living wood forms Whippoorwill’s hull. In the older Court ships, it recognizes a pilot and resists someone else’s attempt to steer; the wheel itself can work against an unfamiliar pilot. The technology became associated with the Bloom and fell out of favor as brass, iron and steam became more accepted. This is the setting history given during Dayne’s attempt to understand the damaged vessel.[^s009-repairs]
 
 # Dayne’s connection
 
-Dayne approaches Whipperwill gently and binds its detached wheel to his arm. The vessel recognizes him as its pilot, recalling his help during its distress. In a private moment, broken timber bends toward his hand and begins strengthening. The response helps the living-wood repair track; it does not finish the hull or restore lift by itself.[^s009-repairs]
+Dayne approaches Whippoorwill gently and binds its detached wheel to his arm. The vessel recognizes him as its pilot, recalling his help during its distress. In a private moment, broken timber bends toward his hand and begins strengthening. The response helps the living-wood repair track; it does not finish the hull or restore lift by itself.[^s009-repairs]
 
 # Boats beneath the mine
 
@@ -27,7 +27,7 @@ The mine’s growing metal and stone raise an analogy, but a shared origin is no
 
 # Session 11 — The Iron Tapestry
 
-Dayne plays his invested fiddle at Whipperwill to work with the living wood. By the end of downtime the board shows Living Wood 7/10.[^s011-work][^s011-board]
+Dayne plays his invested fiddle at Whippoorwill to work with the living wood. By the end of downtime the board shows Living Wood 7/10.[^s011-work][^s011-board]
 
 [Session 11](../sessions/session-011-combined.md).
 
@@ -37,7 +37,7 @@ Dayne plays his invested fiddle at Whipperwill to work with the living wood. By 
 
 # Session 12 — The Iron Tapestry heist
 
-Emeric tells Dayne that Whipperwill began accepting his healing magic after the living wood recognized Dayne. The board displays Living Wood 8/10 during the heist. The source of Dayne’s connection remains open.[^s012-repair][^s012-board]
+Emeric tells Dayne that Whippoorwill began accepting his healing magic after the living wood recognized Dayne. The board displays Living Wood 8/10 during the heist. The source of Dayne’s connection remains open.[^s012-repair][^s012-board]
 
 [Session 12](../sessions/session-012-combined.md).
 

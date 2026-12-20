@@ -16,7 +16,7 @@ Known as Sledge, he is very large and heavily muscular, with a long beard, and i
 
 Sledge argues with the [expectant father from Eok](eokian-expectant-father.md), pulls him into an alley, and lifts/pins him by the belt. Sledge alleges that the man intends to kill his child as part of his people's culture. This is Sledge's accusation, not an established outcome.[^transcript]
 
-[Cole](cole-buckit.md) intervenes diplomatically. Although Sledge initially refuses to release Nataniel, Cole’s discussion of strange practices in Dochas Ùr and Rios brings the encounter to a peaceful end. Sledge remains unhappy; no broader agreement is known.[^transcript][^sledge-dictation]
+[Coal](cole-buckit.md) intervenes diplomatically. Although Sledge initially refuses to release Nataniel, Coal’s discussion of strange practices in Dochas Ùr and Rios brings the encounter to a peaceful end. Sledge remains unhappy; no broader agreement is known.[^transcript][^sledge-dictation]
 
 See [September 28 session](../sessions/2026-09-28-drifters-s001.md).
 

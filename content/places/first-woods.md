@@ -13,7 +13,7 @@ The forest is named as **First Woods** in the opening route description, with sp
 
 After five or six hours, the party pauses near a well and finds a half-dozen gaunt wolves unable to feed themselves. They have repeatedly starved and returned through resurrection magic. Traffic from soldiers has helped scare away game; a search could find food but would cost hours the party cannot spare. The group gives the wolves space and commits to return.[^s005]
 
-Farther along stands [Recknar’s forge](../characters/mysterious-blacksmith.md), surrounded by abandoned building work and mine entrances. Beyond the woods the road opens into the giant produce fields surrounding Alora.[^s005]
+Farther along stands [Reknar’s forge](../characters/mysterious-blacksmith.md), surrounded by abandoned building work and mine entrances. Beyond the woods the road opens into the giant produce fields surrounding Alora.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 
@@ -22,7 +22,7 @@ Farther along stands [Recknar’s forge](../characters/mysterious-blacksmith.md)
 
 # Session 8 — refuge and a shared course
 
-The Last Ember becomes a place of refuge, food and rest before the group returns to Whipperwill’s wreck. Haskel’s knowledge assessment estimates several days for gorgon reinforcements and potentially weeks to search the woods, while cities remain dangerous. The crew agrees to rebuild but does not yet complete the projected six-week work period.[^s008-yt]
+The Last Light becomes a place of refuge, food and rest before the group returns to Whippoorwill’s wreck. Haskel’s knowledge assessment estimates several days for gorgon reinforcements and potentially weeks to search the woods, while cities remain dangerous. The crew agrees to rebuild but does not yet complete the projected six-week work period.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
@@ -34,7 +34,7 @@ The Last Ember becomes a place of refuge, food and rest before the group returns
 
 # Session 9 — repairs and Rustwater Mine
 
-Travelers still pass the forge road. Cole meets firbolg traders going from Lastings toward Alora, while the party works on the wreck and secures ore from Rustwater Mine. The patrol danger remains; no Court search reaches the group during the recorded events.[^s009-trade][^s009-mine]
+Travelers still pass the forge road. Coal meets firbolg traders going from Lastings toward Alora, while the party works on the wreck and secures ore from Rustwater Mine. The patrol danger remains; no Court search reaches the group during the recorded events.[^s009-trade][^s009-mine]
 
 [Session 9](../sessions/session-009-combined.md).
 

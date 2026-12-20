@@ -9,9 +9,9 @@ tags:
 
 # Observed event
 
-A car-sized, prismatic egg-like object cuts [Whipperwill](../places/wickerwill.md) in two. The ship and separated passenger groups begin to fall. This follows the [seizure attempt](airship-seizure-attempt.md); the narration does not establish a successfully acquired operational airship.[^s003]
+A car-sized, prismatic egg-like object cuts [Whippoorwill](../places/wickerwill.md) in two. The ship and separated passenger groups begin to fall. This follows the [seizure attempt](airship-seizure-attempt.md); the narration does not establish a successfully acquired operational airship.[^s003]
 
-Dayne redirects the wreck away from the city toward northern forest. Cole drops weapons and turns toward saving lives; Maren helps Koris reach the children with an updraft. The children grow radiant feathered wings after help is accepted. Elias attempts an engine-powered escape, but the intended time-jump lacks sufficient power and a fallback teleportation triggers.[^s003]
+Dayne redirects the wreck away from the city toward northern forest. Coal drops weapons and turns toward saving lives; Maren helps Koris reach the children with an updraft. The children grow radiant feathered wings after help is accepted. Elias attempts an engine-powered escape, but the intended time-jump lacks sufficient power and a fallback teleportation triggers.[^s003]
 
 # Limits
 

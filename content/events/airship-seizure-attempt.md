@@ -10,13 +10,13 @@ tags:
 
 # Sequence and stopping point
 
-After returning to their ship, the party concluded that there was no apparent peaceful route forward. Cole began challenging military personnel to duels. The party assessed these soldiers as exceptionally weak, lacking real weapons and unable to threaten them meaningfully; this is their assessment of the encountered personnel, not a measured claim about all Eok forces.[^ending-dictation]
+After returning to their ship, the party concluded that there was no apparent peaceful route forward. Coal began challenging military personnel to duels. The party assessed these soldiers as exceptionally weak, lacking real weapons and unable to threaten them meaningfully; this is their assessment of the encountered personnel, not a measured claim about all Eok forces.[^ending-dictation]
 
-Seeing an airship being loaded at the docks, the party fought its way into the airship’s hold and attempted to take it by force. **Session 1 ended during this combat.** At that stopping point, successful seizure, control, casualties and resolution were not established; later developments are recorded below. The airship is not identified as Maochao’s vessel.[^ending-dictation]
+Seeing an airship being loaded at the docks, the party fought its way into the airship’s hold and attempted to take it by force. **Session 1 ended during this combat.** At that stopping point, successful seizure, control, casualties and resolution were not established; later developments are recorded below. The airship is not identified as Miao Shao’s vessel.[^ending-dictation]
 
 # Related
 
-[Mission](../quests/airship-investigation.md), [Cole](../characters/cole-buckit.md), [Lastings](../places/lastings.md), [session](../sessions/2026-09-28-drifters-s001.md).
+[Mission](../quests/airship-investigation.md), [Coal](../characters/cole-buckit.md), [Lastings](../places/lastings.md), [session](../sessions/2026-09-28-drifters-s001.md).
 
 # Session 3 development
 

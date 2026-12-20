@@ -15,7 +15,7 @@ Haskel initially describes falling eggs and impact arrivals. That picture is qua
 
 # Examples discussed
 
-- **Ti’Swa:** a cloud ray wanders the marshes rather than being caged over the settlement.
+- **Ti'swa:** a cloud ray wanders the marshes rather than being caged over the settlement.
 - **Solm** (spoken name provisional): a city of vampires whose guardian is a house-sized bat.
 - **Kailo Kolo** (spoken name provisional): a previous guardian was killed under mysterious circumstances; a replacement followed a meteor striking the ocean. Its present form is unknown.
 

@@ -8,19 +8,19 @@ tags:
 - session-12
 ---
 
-Played December 6, 2026. The party sets out from [the Last Ember](../places/the-last-ember.md) to find the engine parts still needed for [Whipperwill](../places/wickerwill.md). The repair board shows **22/30** with Hull 6/10, Living Wood 8/10 and Lift 8/10. By the heist, **225 hours** have passed since dawn.[^s012-date][^s012-station][^s012-board]
+Played December 6, 2026. The party sets out from [The Last Light](../places/the-last-ember.md) to find the engine parts still needed for [Whippoorwill](../places/wickerwill.md). The repair board shows **22/30** with Hull 6/10, Living Wood 8/10 and Lift 8/10. By the heist, **225 hours** have passed since dawn.[^s012-date][^s012-station][^s012-board]
 
 # Before the heist
 
 Therica tells Maren and Dayne that she fears a train raid will reinforce the Court’s view of the Drifters and lead to more reprisals. She remembers Irdra arriving at the barrier of Dochas Ùr with an army and demanding that the city surrender people. Maren recognizes the name from his dream. Dayne says the expedition was little known in Eok and raises his wife’s connections at the Glass Needle as a possible opening for diplomacy.[^s012-forge][^s012-irdra]
 
-Emeric tells Dayne that Whipperwill’s living wood began accepting his magic after it recognized Dayne. Maren makes his deferred contribution check and it fails. He studies the long night and connects it to an event that drew the Court’s attention while the party was in the Astral Sea. A change in the balance of power in the Feywild is one possibility he considers.[^s012-repair][^s012-sky]
+Emeric tells Dayne that Whippoorwill’s living wood began accepting his magic after it recognized Dayne. Maren makes his deferred contribution check and it fails. He studies the long night and connects it to an event that drew the Court’s attention while the party was in the Astral Sea. A change in the balance of power in the Feywild is one possibility he considers.[^s012-repair][^s012-sky]
 
 # The last shuttle out of Alora
 
-Koris leads the party to Stop 8. Therica stays behind near Whipperwill. At the station, Dayne persuades two Court pages, Ben and Traffy, to hold off on the alarm. They show him a manifest for the last passenger shuttle out of Alora Valley before a shutdown. It lists pieces of [Project Silverstrand](../lore/project-silverstrand.md) headed to Lastings for onward transport to Brightfall and destruction. Dayne recognizes the project as connected to Elias’s imprisonment and the destruction of Corvallis.[^s012-station][^s012-pages][^s012-manifest]
+Koris leads the party to Stop 8. Therica stays behind near Whippoorwill. At the station, Dayne persuades two Court pages, Ben and Traffy, to hold off on the alarm. They show him a manifest for the last passenger shuttle out of Alora Valley before a shutdown. It lists pieces of [Project Silverstrand](../lore/project-silverstrand.md) headed to Lastings for onward transport to Brightfall and destruction. Dayne recognizes the project as connected to Elias’s imprisonment and the destruction of Corvalis.[^s012-station][^s012-pages][^s012-manifest]
 
-The pages agree to request a slowdown. The party binds them so they can truthfully report coercion under the Court’s third precept. Koris explains that Forged conductors channel current for the shuttles. The party is looking for precision components to rebuild Whipperwill’s engine.[^s012-pages][^s012-glass]
+The pages agree to request a slowdown. The party binds them so they can truthfully report coercion under the Court’s third precept. Koris explains that Forged conductors channel current for the shuttles. The party is looking for precision components to rebuild Whippoorwill’s engine.[^s012-pages][^s012-glass]
 
 # The rail breaks
 
@@ -30,13 +30,13 @@ Elias tries to force a full stop. Haskel pulls away his tool and challenges his 
 
 The **Primly Spanked** circles overhead. [Commodore Signet](../characters/commodore-signet.md) descends in the smaller **Marginalia** and singles out Elias as her main concern. Maren uses Command to make the Conductor look away, and Emeric later calms it. Haskel starts uncoupling the cannon car to keep the weapon from being used. Elias has Liger shift the weight of a partly detached car, and it tips off the rail.[^s012-conductor][^s012-attack][^s012-screen]
 
-Cole jumps onto the Marginalia. Signet recognizes him as the figure she saw burning in the woods. Cole damages the craft in the exchange and then strikes through its hull, sending it down with both of them aboard. Signet starts to warn him about one of his companions, but the impact cuts her off.[^s012-attack]
+Coal jumps onto the Marginalia. Signet recognizes him as the figure she saw burning in the woods. Coal damages the craft in the exchange and then strikes through its hull, sending it down with both of them aboard. Signet starts to warn him about one of his companions, but the impact cuts her off.[^s012-attack]
 
 # At the wreck
 
 At the front of the shuttle, archivists block Dayne and Elias from the chest carrying Project Silverstrand. Elias cuts the lights and sets a cloth alight in the struggle. When Dayne cannot reach the chest, the two try to bring the engine car down for salvage. Dayne tips it off the elevated rail. The GM describes the resulting deaths as temporary under the resurrection plot. The party has yet to see anyone return.[^s012-engine][^s012-aftermath]
 
-Haskel uses gravity to bring the group down. They find Cole alive after the fall. Signet’s fate remains open, and the group has yet to determine whether the Silverstrand cargo or any usable engine components survived.[^s012-aftermath]
+Haskel uses gravity to bring the group down. They find Coal alive after the fall. Signet’s fate remains open, and the group has yet to determine whether the Silverstrand cargo or any usable engine components survived.[^s012-aftermath]
 
 [^s012-forge]: Supplied YouTube subtitles, lines 11–143.
 

@@ -22,7 +22,7 @@ The GM clarifies that the party’s partial physical and magical relocation inte
 
 # Strain at the boundary
 
-[Recknar](../characters/mysterious-blacksmith.md) repeatedly killed two captive messengers to exhaust a marginal rural plot. He says its boundary receded by miles, leaving the captives permanently dead and potentially exposing distant Court barracks. The bodies support the immediate outcome; the full extent and any remote casualties remain unverified.[^s005]
+[Reknar](../characters/mysterious-blacksmith.md) repeatedly killed two captive messengers to exhaust a marginal rural plot. He says its boundary receded by miles, leaving the captives permanently dead and potentially exposing distant Court barracks. The bodies support the immediate outcome; the full extent and any remote casualties remain unverified.[^s005]
 
 The forest’s starving wolves show another cost: creatures can die of hunger and return without their underlying food shortage being solved. The party plans to return with help.[^s005]
 
@@ -48,7 +48,7 @@ The GM’s final clarification requires dawn within covered territory, body–so
 
 # Session 7 — escape and return
 
-The remaining binder sustains a spell that immediately restores the general after Cole’s killing blow; the effect persists through Dayne’s follow-up. Killing the binder by a fall ends that support. This immediate combat restoration is distinct from the group’s return at dawn. After recovering all eight original bodies and the Citizens’ victus objects, the temporary forms fail in the woods and all eight people awaken in their originals. Dayne’s victus is a wedding ring; Haskel’s is a compass; Koris’s is a decorated straw hat. Later tracking/destruction concerns and whether contributing essence changed the objects remain unresolved; none is destroyed.[^s007]
+The remaining binder sustains a spell that immediately restores the general after Coal’s killing blow; the effect persists through Dayne’s follow-up. Killing the binder by a fall ends that support. This immediate combat restoration is distinct from the group’s return at dawn. After recovering all eight original bodies and the Citizens’ victus objects, the temporary forms fail in the woods and all eight people awaken in their originals. Dayne’s victus is a wedding ring; Haskel’s is a compass; Koris’s is a decorated straw hat. Later tracking/destruction concerns and whether contributing essence changed the objects remain unresolved; none is destroyed.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 

@@ -27,7 +27,7 @@ According to Therica’s briefing, the Court in Eok has airship technology that 
 
 # Voyage account
 
-Nathaniel reportedly said the Court has an adventurers’ guild. His incomplete and unreliable account also described customs and practices of Eok; see voyage briefing. These are attributed claims, not an adopted complete Court code.[^sea-dictation]
+Nataniel reportedly said the Court has an adventurers’ guild. His incomplete and unreliable account also described customs and practices of Eok; see voyage briefing. These are attributed claims, not an adopted complete Court code.[^sea-dictation]
 
 # Leadership at arrival
 
@@ -39,13 +39,13 @@ See [Paedan](../characters/paedan-dahhm.md), [Therus](../characters/therus.md) a
 
 During the conversation, the party understood Therus to be a child who hated his parents and Rios, resented Paedan’s affection for Rios, and disliked the party. They learned that his parents were serving time and that he had turned them in, condemning them before becoming the Court’s de facto leader. This records the information obtained and the party’s assessment during the audience; the charges, sentence, exact age and parents’ own account are not known.[^audience-dictation]
 
-Therus became petulant, refusing questions or leeway, rejecting the party and casting them out of the encounter. General Maochao then escorted them back to their ship and conveyed severe restrictions: they could not freely go places, speak to people, explore or investigate, with military accompaniment required. The party was left with no apparent diplomatic route to airship access or independent investigation at that point. This does not establish permanent impossibility, a specific legal sentence, or the duration and exact exceptions of the restrictions.[^audience-dictation]
+Therus became petulant, refusing questions or leeway, rejecting the party and casting them out of the encounter. General Miao Shao then escorted them back to their ship and conveyed severe restrictions: they could not freely go places, speak to people, explore or investigate, with military accompaniment required. The party was left with no apparent diplomatic route to airship access or independent investigation at that point. This does not establish permanent impossibility, a specific legal sentence, or the duration and exact exceptions of the restrictions.[^audience-dictation]
 
 See [encounter record](../events/therus-audience.md).
 
 # Encountered military personnel
 
-After the audience, Cole challenged soldiers to duels. The party judged the personnel they encountered weak and lacking real weapons. This is a local assessment, not evidence that all Court forces are incapable of threatening the party.[^ending-dictation]
+After the audience, Coal challenged soldiers to duels. The party judged the personnel they encountered weak and lacking real weapons. This is a local assessment, not evidence that all Court forces are incapable of threatening the party.[^ending-dictation]
 
 # Session 3 development
 
@@ -98,7 +98,7 @@ The party learns more about [Court roles and judgment](../lore/court-roles-and-j
 
 # Session 7 — escape and return
 
-Court forces oppose recovery at Alora: binders provide spell support, a forward guard uses an anti-magic mirror shield, and a mechanical gorgon approaches with petrifying light. One binder dies in a fall; another binder and the shield guard are subdued nonlethally. Bernard von Kepler intervenes after receiving Haskel’s Astral Sea account and promises to speak to the Court. No institutional pardon or protection guarantee follows; the party flees.[^s007]
+Court forces oppose recovery at Alora: binders provide spell support, a forward guard uses an anti-magic mirror shield, and a mechanical gorgon approaches with petrifying light. One binder dies in a fall; another binder and the shield guard are subdued nonlethally. Bernar intervenes after receiving Haskel’s Astral Sea account and promises to speak to the Court. No institutional pardon or protection guarantee follows; the party flees.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 
@@ -107,7 +107,7 @@ Court forces oppose recovery at Alora: binders provide spell support, a forward 
 
 # Session 8 — refuge and a shared course
 
-The Court’s continuing pursuit remains a concern despite the woodland respite. Haskel hopes Bernard can help; the Drifters seek independent answers as well. The GM explains the residuum burden of the victus system, the first and second drafts, and controlled access to information about the sky. Guardian beasts are described as celestial protectors distinct from Court gorgons. Opposing forces receive a training/level escalation through the GM’s closing downtime action; no pardon, new battle or collective declaration of war occurs.[^s008-yt]
+The Court’s continuing pursuit remains a concern despite the woodland respite. Haskel hopes Bernar can help; the Drifters seek independent answers as well. The GM explains the residuum burden of the victus system, the first and second drafts, and controlled access to information about the sky. Guardian beasts are described as celestial protectors distinct from Court gorgons. Opposing forces receive a training/level escalation through the GM’s closing downtime action; no pardon, new battle or collective declaration of war occurs.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
@@ -119,7 +119,7 @@ The Court’s continuing pursuit remains a concern despite the woodland respite.
 
 # Session 11 — The Iron Tapestry
 
-The party identifies Commodore Signet’s Primly Spanked on two reconnaissance passes over the forest. Cole believes the Court may be narrowing its search and may still assume the Citizens are captives. The group expects any capture operation to involve gorgons.[^s011-patrol]
+The party identifies Commodore Signet’s Primly Spanked on two reconnaissance passes over the forest. Coal believes the Court may be narrowing its search and may still assume the Citizens are captives. The group expects any capture operation to involve gorgons.[^s011-patrol]
 
 [Session 11](../sessions/session-011-combined.md).
 

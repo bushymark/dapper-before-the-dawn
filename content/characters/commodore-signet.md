@@ -9,9 +9,9 @@ tags:
 character_role: NPC
 ---
 
-# Corvallis and the Court
+# Corvalis and the Court
 
-Signet supervised Elias’s work in [Corvallis](../places/corvallis.md) on behalf of the Court, checked his progress and carried his notes back to the project’s funders. Elias remembers her as strict about procedure. She survived the destruction of Corvallis. Haskel describes her as intelligent and cunning and knows her reputation for ruthlessness.[^s011-patrol]
+Signet supervised Elias’s work in [Corvalis](../places/corvallis.md) on behalf of the Court, checked his progress and carried his notes back to the project’s funders. Elias remembers her as strict about procedure. She survived the destruction of Corvalis. Haskel describes her as intelligent and cunning and knows her reputation for ruthlessness.[^s011-patrol]
 
 # The Primly Spanked
 
@@ -23,7 +23,7 @@ Haskel identifies the **Primly Spanked** as Signet’s ship. The metal airship h
 
 # Session 12 — The Iron Tapestry heist
 
-During the heist, Signet leaves the circling Primly Spanked in the **Marginalia**, a smaller armed craft. She singles out Elias and confirms that she saw Cole in the woods. Cole boards her craft and brings it down. She starts to warn him about a companion before impact. Her fate after the crash remains unknown.[^s012-attack][^s012-screen][^s012-aftermath]
+During the heist, Signet leaves the circling Primly Spanked in the **Marginalia**, a smaller armed craft. She singles out Elias and confirms that she saw Coal in the woods. Coal boards her craft and brings it down. She starts to warn him about a companion before impact. Her fate after the crash remains unknown.[^s012-attack][^s012-screen][^s012-aftermath]
 
 [Session 12](../sessions/session-012-combined.md).
 

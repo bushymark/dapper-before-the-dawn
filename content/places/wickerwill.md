@@ -1,7 +1,7 @@
 ---
 type: Vessel
-title: Whipperwill
-description: Whipperwill — campaign history and connections.
+title: Whippoorwill
+description: Whippoorwill — campaign history and connections.
 tags:
 - dapper-before-the-dawn
 - session-3
@@ -9,13 +9,13 @@ tags:
 
 # Session 2 — before the Drifters
 
-Bernard von Kepler captains the living-wood-and-metal airship, with Haskel accompanying Elias under release restrictions. A chain reactor supplies controlled energy through temporal splitting and recombination. Corvallis research materials remain sealed in the lower hold, intended for destruction. The Citizens and three young inventors depart Lastings for Glass Needle aboard her at the end of Session 2, before the contested boarding of Session 3.[^s002-ship][^s002-departure]
+Bernar captains the living-wood-and-metal airship, with Haskel accompanying Elias under release restrictions. A chain reactor supplies controlled energy through temporal splitting and recombination. Corvalis research materials remain sealed in the lower hold, intended for destruction. The Citizens and three young inventors depart Lastings for Glass Needle aboard her at the end of Session 2, before the contested boarding of Session 3.[^s002-ship][^s002-departure]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
 # Vessel and name
 
-**Whipperwill** is the Citizens’ living-wood airship. Its blind [captain](../characters/wickerwill-captain.md) favors a traditional wheel. Later, a living boat appears in the cosmic passage and dislikes the name Whipperwill, requesting a new one. It appears to continue the airship’s story, but the transition is unexplained and no replacement name is known.[^s003-name-correction][^s003]
+**Whippoorwill** is the Citizens’ living-wood airship. Its original captain, [Bernar](../characters/bernard-von-kepler.md), favors a traditional wheel. Later, a living boat appears in the cosmic passage and dislikes the name Whippoorwill, requesting a new one. It appears to continue the airship’s story, but the transition is unexplained and no replacement name is known.[^s003-name-correction][^s003]
 
 # State
 
@@ -46,7 +46,7 @@ The still-torn spectral vessel is pushed, piloted and protected during the retur
 
 # Session 5 — wreck and cart
 
-At the beginning, the wreck’s wooden frame is burdened by sleek metal, chrome and alloy piping following the return. Cole briefly lifts the vessel with help from Haskel’s gravity effect, but its size and collision with trees make carrying it impractical. The party proceeds on foot and later uses the smith’s cart. No repaired flight or new vessel name is established.[^s005]
+At the beginning, the wreck’s wooden frame is burdened by sleek metal, chrome and alloy piping following the return. Coal briefly lifts the vessel with help from Haskel’s gravity effect, but its size and collision with trees make carrying it impractical. The party proceeds on foot and later uses the smith’s cart. No repaired flight or new vessel name is established.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 
@@ -55,7 +55,7 @@ At the beginning, the wreck’s wooden frame is burdened by sleek metal, chrome 
 
 # Session 8 — refuge and a shared course
 
-The party returns to the physical wreck and agrees to rebuild it. The two halves are misaligned, with exposed ribs and much exterior metal gone. Elias expects to restore mechanics while Cole commits to hull work. The GM defers actual repair actions to the next session; the displayed board is at 0/30 VP and zero rolls. Roughly six weeks in the woods is projected, not elapsed. No operational airship or replacement name is established.[^s008-yt]
+The party returns to the physical wreck and agrees to rebuild it. The two halves are misaligned, with exposed ribs and much exterior metal gone. Elias expects to restore mechanics while Coal commits to hull work. The GM defers actual repair actions to the next session; the displayed board is at 0/30 VP and zero rolls. Roughly six weeks in the woods is projected, not elapsed. No operational airship or replacement name is established.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
@@ -71,7 +71,7 @@ The party returns to the physical wreck and agrees to rebuild it. The two halves
 
 # Session 9 — repairs and Rustwater Mine
 
-The first repair round reaches 6/30 progress: Hull 3/10, Living Wood 3/10, Lift 0/10. Dayne is recognized as the living vessel’s pilot, and its splintered wood responds to him. Cole secures repair tape; the group obtains iron from Rustwater Mine. The ore still needs refining, the lift problem remains and the ship does not fly. No replacement name is adopted.[^s009-repairs][^s009-trade][^s009-mine]
+The first repair round reaches 6/30 progress: Hull 3/10, Living Wood 3/10, Lift 0/10. Dayne is recognized as the living vessel’s pilot, and its splintered wood responds to him. Coal secures repair tape; the group obtains iron from Rustwater Mine. The ore still needs refining, the lift problem remains and the ship does not fly. No replacement name is adopted.[^s009-repairs][^s009-trade][^s009-mine]
 
 [Session 9](../sessions/session-009-combined.md).
 
@@ -95,7 +95,7 @@ Repairs reach 19/30 with Hull 6/10, Living Wood 7/10 and Lift 6/10. Haskel’s g
 
 # Session 12 — The Iron Tapestry heist
 
-During the heist, Whipperwill’s repair board shows **22/30**, with **Hull 6/10, Living Wood 8/10 and Lift 8/10**. The missing power source keeps the vessel grounded. The party’s hoped-for replacement components remain in doubt after the shuttle wreck.[^s012-board][^s012-aftermath]
+During the heist, Whippoorwill’s repair board shows **22/30**, with **Hull 6/10, Living Wood 8/10 and Lift 8/10**. The missing power source keeps the vessel grounded. The party’s hoped-for replacement components remain in doubt after the shuttle wreck.[^s012-board][^s012-aftermath]
 
 [Session 12](../sessions/session-012-combined.md).
 

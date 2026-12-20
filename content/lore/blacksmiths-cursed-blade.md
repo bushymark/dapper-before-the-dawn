@@ -10,7 +10,7 @@ tags:
 
 # Origin and purpose
 
-[Recknar](../characters/mysterious-blacksmith.md) forged this powerful cursed weapon in his revenge against Court messengers. It has a broken, curved, jagged blade with a blackened snake-like hilt and pommel. It seems to have shaped itself alongside his hammering. Its purpose is killing; Koris senses a repeated readiness that it is “time” again.[^s005]
+[Reknar](../characters/mysterious-blacksmith.md) forged this powerful cursed weapon in his revenge against Court messengers. It has a broken, curved, jagged blade with a blackened snake-like hilt and pommel. It seems to have shaped itself alongside his hammering. Its purpose is killing; Koris senses a repeated readiness that it is “time” again.[^s005]
 
 The blade’s magical purpose does not establish an independent will that orders its bearer to kill. A successful curse-lore check distinguishes its vicious intended use from an autonomous demand for blood. It is much too heavy for Koris’s temporary doll body.[^s005]
 
@@ -27,7 +27,7 @@ The Citizens say it must be surrendered for destruction and that allowing it int
 
 # Session 7 — escape and return
 
-Koris permits Cole to wield the blade, retaining her claim to it and hoping to remove the curse. He uses it against the general, whose binder-assisted restoration allows him to survive the first killing blow. When Dayne is dying, the GM says the sword’s effect has triggered. A golden humanoid outline joins Cole’s Sure Strike motion before another spellstrike. Its identity and the blade’s full effect are not established. No curse removal or destruction of the weapon occurs.[^s007]
+Koris permits Coal to wield the blade, retaining her claim to it and hoping to remove the curse. He uses it against the general, whose binder-assisted restoration allows him to survive the first killing blow. When Dayne is dying, the GM says the sword’s effect has triggered. A golden humanoid outline joins Coal’s Sure Strike motion before another spellstrike. Its identity and the blade’s full effect are not established. No curse removal or destruction of the weapon occurs.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 

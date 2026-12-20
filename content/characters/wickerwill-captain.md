@@ -1,24 +1,24 @@
 ---
 type: NPC
-title: Whipperwill’s captain
-description: Bernard von Kepler, Whipperwill’s blind captain; exact spelling provisional.
+title: Bernar during the Whippoorwill boarding
+description: Bernar’s part in the boarding of the Whippoorwill.
 tags:
 - dapper-before-the-dawn
 - session-3
 character_role: NPC
 ---
 
-# Identity resolved by the earlier voyage
+# Bernar
 
-The captain is [Bernard von Kepler](bernard-von-kepler.md). His exact name spelling remains provisional, but Session 2 explicitly connects the named captain, Whipperwill and his relationship with Haskel. His later intervention at Alora is described in [Bernard’s history](bernard-von-kepler.md).[^s002-identity]
+[Bernar](bernard-von-kepler.md) is the Whippoorwill’s original captain and Haskel’s mentor. He later helps Haskel negotiate an escape at Alora.[^s002-identity]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
 # Captain
 
-The blind captain of [Whipperwill](../places/wickerwill.md) is transcribed as Bernard, Berner or Burner. He favors the traditional wheel, saying it lets him feel the living-wood vessel. His exact name spelling remains provisional. He is distinct from Silvestro Casetti; Session 2 identifies him as Bernard von Kepler.[^s002-identity][^s003]
+Bernar favors the traditional wheel, saying it lets him feel the living-wood [Whippoorwill](../places/wickerwill.md).[^s003]
 
-Cole strikes him in an apparent attempt to knock him unconscious. He falls bleeding and is later described as dying before Haskel heals him. On recovery he asks about a prisoner and directs the rescuer downstairs to stop him. No permanent death or later final fate is established.[^s003]
+Coal strikes him in an apparent attempt to knock him unconscious. He falls bleeding and is later described as dying before Haskel heals him. On recovery he asks about a prisoner and directs the rescuer downstairs to stop him. No permanent death or later final fate is established.[^s003]
 
 [Session 3](../sessions/session-003-combined.md).
 
@@ -27,7 +27,7 @@ Cole strikes him in an apparent attempt to knock him unconscious. He falls bleed
 
 # Session 7 — escape and return
 
-A blind astronomer called Bernard von Kepler appears at Alora and helps Haskel negotiate an escape. He is described separately on the [Bernard page](bernard-von-kepler.md). The earlier Session 2 voyage establishes that Bernard is this captain.[^s002-identity][^s007]
+A blind astronomer called Bernar appears at Alora and helps Haskel negotiate an escape. He is described separately on the [Bernar page](bernard-von-kepler.md). The earlier Session 2 voyage establishes that Bernar is this captain.[^s002-identity][^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 

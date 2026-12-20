@@ -8,13 +8,13 @@ tags:
 
 # Played sessions
 
-- **2026-09-28 — [The Drifters, session](../sessions/2026-09-28-drifters-s001.md):** child-emissary prologue/dream, Maren's festival morning, and Cole’s intervention in a family dispute (resolved peaceably). These are play dates; the in-world calendar remains unknown. In-world calendar date and full-session duration unknown.[^notes][^transcript]
+- **2026-09-28 — [The Drifters, session](../sessions/2026-09-28-drifters-s001.md):** child-emissary prologue/dream, Maren's festival morning, and Coal’s intervention in a family dispute (resolved peaceably). These are play dates; the in-world calendar remains unknown. In-world calendar date and full-session duration unknown.[^notes][^transcript]
 
 The dream is narrated with a fourteen-years-earlier framing.[^transcript] The dream’s historical truth and the child’s identity remain unanswered. Only Maren's experience of the dream and subsequent present-day waking are established here; the depicted encounter is not inserted as a confirmed historical event.[^dream-dictation]
 
-Cole resolved the Sledge encounter peaceably; neither a performed birth ceremony nor the child’s subsequent fate is established.[^sledge-dictation]
+Coal resolved the Sledge encounter peaceably; neither a performed birth ceremony nor the child’s subsequent fate is established.[^sledge-dictation]
 
-During the September 28 festival, Emeric brought Cole and Maren together to help a child build and fly a kite welcoming his father home from a long voyage. This united the party, and the child won the competition with the last kite standing.[^kite-dictation]
+During the September 28 festival, Emeric brought Coal and Maren together to help a child build and fly a kite welcoming his father home from a long voyage. This united the party, and the child won the competition with the last kite standing.[^kite-dictation]
 
 After the kite competition, a falling spark passed through the sun; the sun shattered, darkness fell, and the fragments reassembled within seconds. The comet was described as crashing far away in the sea, beyond sight. A possible apparent shift of several hours in the sun’s position remains unconfirmed.[^sun-dictation] See [event](../events/sun-shattering.md).
 
@@ -24,13 +24,13 @@ During Therica’s briefing, she proposed a sea journey to Lastings in Eok to se
 
 The party accepted the mission; Emeric persuaded Therica to join. Nataniel and Saga accompanied them, and they departed almost immediately with captain Silvestro Casetti. Therica’s prediction of House Glaren taking power remains prospective.[^departure-dictation]
 
-During the sea voyage, Silvestro discussed Titan’s Gates, and the party crossed the former Howl boundary, where Emeric and Maren had distinct experiences. Nathaniel also gave an unreliable briefing on Eok. The order of individual shipboard conversations relative to the crossing is not established.[^sea-dictation]
+During the sea voyage, Silvestro discussed Titan’s Gates, and the party crossed the former Howl boundary, where Emeric and Maren had distinct experiences. Nataniel also gave an unreliable briefing on Eok. The order of individual shipboard conversations relative to the crossing is not established.[^sea-dictation]
 
-After the sea journey, the party arrived in the destination city, requested access to Therus, learned of Paedan’s succession by his son, and was introduced to airship captain General Maochao. Upper/lower city observations are recorded in [Lastings](../places/lastings.md).[^arrival-dictation]
+After the sea journey, the party arrived in the destination city, requested access to Therus, learned of Paedan’s succession by his son, and was introduced to airship captain General Miao Shao. Upper/lower city observations are recorded in [Lastings](../places/lastings.md).[^arrival-dictation]
 
 An audience was granted shortly after arrival. The party encountered Therus through an unconscious mental/other-plane experience, heard his guardian-beast explanation, was rejected and escorted back to its ship under severe restrictions. No precise duration or subsequent outcome is known.[^audience-dictation]
 
-**Session 1 ending:** Cole challenged soldiers to duels; the party judged them weak and poorly armed, then fought into a docked airship’s hold to attempt seizure. Combat remained unresolved at the stopping point.[^ending-dictation]
+**Session 1 ending:** Coal challenged soldiers to duels; the party judged them weak and poorly armed, then fought into a docked airship’s hold to attempt seizure. Combat remained unresolved at the stopping point.[^ending-dictation]
 
 # Other adventures
 
@@ -38,7 +38,7 @@ The [Citizens’ earlier journey](../sessions/session-002-citizens.md) precedes 
 
 # Session 2 — before the Drifters
 
-Before the Drifters’ boarding, the Citizens meet in Lastings, help three young inventors survive a platform accident and set off for Glass Needle aboard Whipperwill. Dayne rejects Ustalav, offers Elias a teaching role subject to Court arrangements and opens a scholarship route. Koris takes temporary custody of a heat-draining snow globe. Played September 29, 2026, these events belong before Session 3.[^s002-date][^s002-rescue][^s002-offer][^s002-globe][^s002-departure]
+Before the Drifters’ boarding, the Citizens meet in Lastings, help three young inventors survive a platform accident and set off for Glass Needle aboard Whippoorwill. Dayne rejects Ustilavf, offers Elias a teaching role subject to Court arrangements and opens a scholarship route. Koris takes temporary custody of a heat-draining snow globe. Played September 29, 2026, these events belong before Session 3.[^s002-date][^s002-rescue][^s002-offer][^s002-globe][^s002-departure]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
@@ -117,7 +117,7 @@ The combined party resolves wreck equipment, learns the temporary-body deadline,
 
 # Session 7 — escape and return
 
-**October 4,2026 — combined Session 7, all players.** The retirement diversion is performed; a fight follows, one binder dies, the general is partly petrified but survives, and Bernard offers limited aid. The party escapes with all eight original bodies and returns to them at dawn in the woods. Further flight continues, with family contact, refuge and Court status unresolved.[^s007]
+**October 4,2026 — combined Session 7, all players.** The retirement diversion is performed; a fight follows, one binder dies, the general is partly petrified but survives, and Bernar offers limited aid. The party escapes with all eight original bodies and returns to them at dawn in the woods. Further flight continues, with family contact, refuge and Court status unresolved.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 
@@ -126,7 +126,7 @@ The combined party resolves wreck equipment, learns the temporary-body deadline,
 
 # Session 8 — refuge and a shared course
 
-**October 25, 2026 — combined Session 8, first remote session, all players.** An opening Brightfall vignette precedes the current action. The group returns to the Last Ember, discovers the smith’s death, recovers through food/tea/rest, and visits the airship wreck. Emeric’s private encounter loosens Apherion; he puts it back on. Debate ends in an agreed restoration and investigation course, not completed repairs or elapsed six weeks. The GM escalates the pursuit through enemy training.[^s008-yt]
+**October 25, 2026 — combined Session 8, first remote session, all players.** An opening Brightfall vignette precedes the current action. The group returns to The Last Light, discovers the smith’s death, recovers through food/tea/rest, and visits the airship wreck. Emeric’s private encounter loosens Apeiron; he puts it back on. Debate ends in an agreed restoration and investigation course, not completed repairs or elapsed six weeks. The GM escalates the pursuit through enemy training.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
@@ -149,7 +149,7 @@ The combined party resolves wreck equipment, learns the temporary-body deadline,
 
 # Session 9 — repairs and Rustwater Mine
 
-The first week of work advances Whipperwill to 6/30 and brings Dayne a bond with its living wood. Cole trades for Toskers and tape. The party retrieves iron, Maren accepts a wrathful remnant, and the group explores beyond a growing gate. Play ends at the underground lake with a chained owlbear revealed and no combat yet begun.[^s009-repairs][^s009-trade][^s009-mine][^s009-remnant][^s009-owlbear]
+The first week of work advances Whippoorwill to 6/30 and brings Dayne a bond with its living wood. Coal trades for Toskers and tape. The party retrieves iron, Maren accepts a wrathful remnant, and the group explores beyond a growing gate. Play ends at the underground lake with a chained owlbear revealed and no combat yet begun.[^s009-repairs][^s009-trade][^s009-mine][^s009-remnant][^s009-owlbear]
 
 [Session 9](../sessions/session-009-combined.md).
 
@@ -177,7 +177,7 @@ On November 15, the party kills the chained owlbear, crosses the Rustwater lake 
 
 # Session 11 — The Iron Tapestry
 
-The party leaves the Titan’s Gate and brings the iron back to the forge. Signet’s airship scouts the forest while Whipperwill’s repairs reach 19/30. Koris finds an Iron Tapestry stop. At the end of downtime, 216 hours have elapsed since dawn.[^s011-return][^s011-patrol][^s011-board][^s011-scout]
+The party leaves the Titan’s Gate and brings the iron back to the forge. Signet’s airship scouts the forest while Whippoorwill’s repairs reach 19/30. Koris finds an Iron Tapestry stop. At the end of downtime, 216 hours have elapsed since dawn.[^s011-return][^s011-patrol][^s011-board][^s011-scout]
 
 [Session 11](../sessions/session-011-combined.md).
 
@@ -191,7 +191,7 @@ The party leaves the Titan’s Gate and brings the iron back to the forge. Signe
 
 # Session 12 — The Iron Tapestry heist
 
-On December 6, the party boards the final shuttle out of Alora Valley to seek engine parts. Signet’s craft and the engine car fall during the fight. The group reaches the wreck with Cole alive and salvage still uncertain. The repair board reads 22/30, and 225 hours have passed since dawn.[^s012-manifest][^s012-rail][^s012-attack][^s012-aftermath][^s012-board]
+On December 6, the party boards the final shuttle out of Alora Valley to seek engine parts. Signet’s craft and the engine car fall during the fight. The group reaches the wreck with Coal alive and salvage still uncertain. The repair board reads 22/30, and 225 hours have passed since dawn.[^s012-manifest][^s012-rail][^s012-attack][^s012-aftermath][^s012-board]
 
 [Session 12](../sessions/session-012-combined.md).
 

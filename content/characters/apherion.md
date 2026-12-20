@@ -1,7 +1,7 @@
 ---
 type: Entity
-title: Apherion
-description: Apherion — campaign history and connections.
+title: Apeiron
+description: Emeric’s gauntlet and the voice associated with it.
 tags:
 - dapper-before-the-dawn
 - session-3
@@ -10,11 +10,11 @@ character_role: NPC
 
 # Identity and connection
 
-**Apherion** is the voice and named presence encountered during the rescue. A connection to [Emeric Bellamy](emeric-bellamy.md) is apparent, but its nature, origin and extent remain unknown.[^s003-name-correction]
+**Apeiron** is [Emeric Bellamy](emeric-bellamy.md)’s gauntlet. The voice associated with it was heard during the rescue, and its origin remains unknown.[^s003-name-correction]
 
 # Recorded actions
 
-Apherion offers help during the rescue at an unspecified cost, and the children grow radiant wings. Later, the presence warns that Elias’s attempted engine escape will kill them; its intervention is accepted. After the group dies, Apherion tethers their souls. The bargain’s exact terms and Apherion’s nature remain unknown.[^s003]
+Apeiron offers help during the rescue at an unspecified cost, and the children grow radiant wings. Later, the presence warns that Elias’s attempted engine escape will kill them; its intervention is accepted. After the group dies, Apeiron tethers their souls. The bargain’s exact terms and Apeiron’s nature remain unknown.[^s003]
 
 [Session 3](../sessions/session-003-combined.md), [cosmic passage](../events/session-003-cosmic-passage.md).
 
@@ -26,7 +26,7 @@ The same gauntlet-associated presence offers help when the return develops a pro
 
 # Mantle callout
 
-Cole calls what he recognizes in Emeric’s gauntlet or its presence a **[mantle](../lore/mantles.md)**. Whether that term refers to Apherion, the gauntlet, or the relationship with its bearer remains unclear.[^s004-mantle-correction][^s004]
+Coal calls what he recognizes in Emeric’s gauntlet or its presence a **[mantle](../lore/mantles.md)**. Whether that term refers to Apeiron, the gauntlet, or the relationship with its bearer remains unclear.[^s004-mantle-correction][^s004]
 
 [^s003]: Generated transcript lines 4093–4239 (voice/help and wings), 4363–4367 (warning and intervention), 4441 (soul tethering), with the original name variants “a perion” / “A perion.”
 
@@ -48,7 +48,7 @@ The gauntlet privately urges Emeric not to waste daylight, and offers to tell hi
 
 # Session 6 — preparations before dawn
 
-Emeric asks for restoration instructions and openly relays the response. Apherion considers life and death similar superimposed states and broadly agrees with the party’s understanding, but cannot guarantee what complete temporary-body collapse means. It suggests testing death on a companion and then on Koris’s crocodile-like form. Emeric refuses. Its reference to someone stronger does not establish a new identity, ancestry or mantle mechanic. No further sacrifice or bargain is completed.[^s006]
+Emeric asks for restoration instructions and openly relays the response. Apeiron considers life and death similar superimposed states and broadly agrees with the party’s understanding, but cannot guarantee what complete temporary-body collapse means. It suggests testing death on a companion and then on Koris’s crocodile-like form. Emeric refuses. Its reference to someone stronger does not establish a new identity, ancestry or mantle mechanic. No further sacrifice or bargain is completed.[^s006]
 
 [Session 6](../sessions/session-006-combined.md).
 
@@ -57,7 +57,7 @@ Emeric asks for restoration instructions and openly relays the response. Apherio
 
 # Session 7 — escape and return
 
-During the flight, Emeric’s temporary arm and gauntlet detach and melt away before he awakens in his original body. The narration does not separately establish what happened to Apherion, whether its link persists, or the future location of the gauntlet/presence.[^s007]
+During the flight, Emeric’s temporary arm and gauntlet detach and melt away before he awakens in his original body. The narration does not separately establish what happened to Apeiron, whether its link persists, or the future location of the gauntlet/presence.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 
@@ -66,7 +66,7 @@ During the flight, Emeric’s temporary arm and gauntlet detach and melt away be
 
 # Session 8 — refuge and a shared course
 
-Apherion remains present after restoration, resolving its uncertain continuing connection at the end of Session 7. Emeric ignores its request to speak at the forge. During his encounter with celestial lights, the gauntlet unclasps and falls free; Emeric later deliberately puts it back on. It tightens, asks him not to do that again, and says that it needs him. Emeric says he needs it too. The lights’ identity and their authority over it are not defined; this scene does not supply a general definition of mantle.[^s008-yt]
+Apeiron remains present after restoration, resolving its uncertain continuing connection at the end of Session 7. Emeric ignores its request to speak at the forge. During his encounter with celestial lights, the gauntlet unclasps and falls free; Emeric later deliberately puts it back on. It tightens, asks him not to do that again, and says that it needs him. Emeric says he needs it too. The lights’ identity and their authority over it are not defined; this scene does not supply a general definition of mantle.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
@@ -86,7 +86,7 @@ The GM corrects the reattachment scene: Emeric knelt and put his arm into the ga
 
 # Session 11 — The Iron Tapestry
 
-Emeric shares that Apherion considers a place like the Titan’s Gate interior a possible origin. Apherion cautions that the similarity does not prove a shared origin.[^s011-apherion]
+Emeric shares that Apeiron considers a place like the Titan’s Gate interior a possible origin. Apeiron cautions that the similarity does not prove a shared origin.[^s011-apherion]
 
 [Session 11](../sessions/session-011-combined.md).
 

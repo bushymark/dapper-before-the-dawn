@@ -1,16 +1,16 @@
 ---
 type: Lore Concept
 title: Project Silverstrand
-description: The Corvallis project associated with Elias’s conviction and the guarded
+description: The Corvalis project associated with Elias’s conviction and the guarded
   cargo on the Iron Tapestry.
 tags:
 - dapper-before-the-dawn
 - session-12
 ---
 
-# Corvallis
+# Corvalis
 
-Dayne recognizes Project Silverstrand as the work for which Elias Silverstrand was imprisoned. The project involved a team of scientists and engineers and is associated with the destruction of Corvallis. The account given at the station says the disaster overwhelmed the city’s resurrection plot. Elias and Commodore Signet survived. The nature of the project and what caused the catastrophe remain open.[^s012-manifest]
+Dayne recognizes Project Silverstrand as the work for which Elias Silverstrand was imprisoned. The project involved a team of scientists and engineers and is associated with the destruction of Corvalis. The account given at the station says the disaster overwhelmed the city’s resurrection plot. Elias and Commodore Signet survived. The nature of the project and what caused the catastrophe remain open.[^s012-manifest]
 
 # The shuttle’s cargo
 

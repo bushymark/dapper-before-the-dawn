@@ -9,15 +9,15 @@ tags:
 
 # Party roster
 
-The Drifters are [Cole Buckit](../characters/cole-buckit.md), [Maren](../characters/maren.md), and [Emeric Bellamy](../characters/emeric-bellamy.md).[^notes]
+The Drifters are [Coal](../characters/cole-buckit.md), [Maren](../characters/maren.md), and [Emeric Bellamy](../characters/emeric-bellamy.md).[^notes]
 
 # Recorded session
 
-[September 28 session](../sessions/2026-09-28-drifters-s001.md) contains a child-emissary prologue/dream, Maren's festival morning, and Cole's intervention in a street dispute. [^transcript]
+[September 28 session](../sessions/2026-09-28-drifters-s001.md) contains a child-emissary prologue/dream, Maren's festival morning, and Coal's intervention in a street dispute. [^transcript]
 
 # Party assembly
 
-Emeric was helping an unnamed child build a kite in the street to welcome the child's father home from a long voyage, as part of a kite-festival tradition in Rios. He encountered Cole and Maren and brought them over to help, uniting the party. All three assisted with construction. In the subsequent skill-based kite competition, they used combat maneuvers and kite piloting to help the child win with the last kite standing.[^kite-dictation]
+Emeric was helping an unnamed child build a kite in the street to welcome the child's father home from a long voyage, as part of a kite-festival tradition in Rios. He encountered Coal and Maren and brought them over to help, uniting the party. All three assisted with construction. In the subsequent skill-based kite competition, they used combat maneuvers and kite piloting to help the child win with the last kite standing.[^kite-dictation]
 
 # First session stopping point
 

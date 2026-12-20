@@ -9,7 +9,7 @@ tags:
 
 # Session 2 — before the Drifters
 
-The Citizens first come together while Dayne conducts a Glass Needle faculty interview. Koris enters through the visitor-time system; children demonstrate a heat-reactive invention; Dayne settles a shopkeeper confrontation before gorgons intervene. A platform accident ends without deaths but costs Finn his crown. The group departs aboard Whipperwill toward the school.[^s002-arrival][^s002-grimm][^s002-rescue][^s002-departure]
+The Citizens first come together while Dayne conducts a Glass Needle faculty interview. Koris enters through the visitor-time system; children demonstrate a heat-reactive invention; Dayne settles a shopkeeper confrontation before gorgons intervene. A platform accident ends without deaths but costs Finn his crown. The group departs aboard Whippoorwill toward the school.[^s002-arrival][^s002-grimm][^s002-rescue][^s002-departure]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
@@ -25,7 +25,7 @@ The party was told there are thousands of gods, in contrast with the relatively 
 
 Upon arrival, the party asked to speak with **Therus**, the current leader of the Court of Conscience. Therus is **Paedan Dahhm’s son and successor**: Paedan had led the Court previously and had interacted with the Pillar Morgaen many years earlier. This establishes the recalled succession and relationship, not that the party had already met Therus.[^arrival-dictation]
 
-The party was introduced to **General Maochao**, a rakshasa who captained an airship. This introduction does not yet establish that his airship was offered, acquired or boarded.[^arrival-dictation]
+The party was introduced to **General Miao Shao**, a rakshasa who captained an airship. This introduction does not yet establish that his airship was offered, acquired or boarded.[^arrival-dictation]
 
 # Limits
 
@@ -35,7 +35,7 @@ Lastings is the current provisional destination spelling. The sightings do not e
 
 # Restricted exploration
 
-After the Court audience, Maochao escorted the party back to their ship and conveyed restrictions preventing free exploration or discussion without military accompaniment. Earlier sightings remain the party’s limited route observations.[^audience-dictation]
+After the Court audience, Miao Shao escorted the party back to their ship and conveyed restrictions preventing free exploration or discussion without military accompaniment. Earlier sightings remain the party’s limited route observations.[^audience-dictation]
 
 # Dockside combat
 

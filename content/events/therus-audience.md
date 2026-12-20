@@ -25,10 +25,10 @@ Therus could hear the party’s conversations through their shared mental link d
 
 # Rejection and restrictions
 
-Therus became petulant, refusing questions or leeway, rejecting the party and casting them out of the encounter. General Maochao then escorted them back to their ship and conveyed severe restrictions: they could not freely go places, speak to people, explore or investigate, with military accompaniment required. The party was left with no apparent diplomatic route to airship access or independent investigation at that point. This does not establish permanent impossibility, a specific legal sentence, or the duration and exact exceptions of the restrictions.[^audience-dictation]
+Therus became petulant, refusing questions or leeway, rejecting the party and casting them out of the encounter. General Miao Shao then escorted them back to their ship and conveyed severe restrictions: they could not freely go places, speak to people, explore or investigate, with military accompaniment required. The party was left with no apparent diplomatic route to airship access or independent investigation at that point. This does not establish permanent impossibility, a specific legal sentence, or the duration and exact exceptions of the restrictions.[^audience-dictation]
 
 # Related
 
-[Therus](../characters/therus.md), [Paedan](../characters/paedan-dahhm.md), [Maochao](../characters/general-maochao.md), [mission](../quests/airship-investigation.md), [session](../sessions/2026-09-28-drifters-s001.md).
+[Therus](../characters/therus.md), [Paedan](../characters/paedan-dahhm.md), [Miao Shao](../characters/general-maochao.md), [mission](../quests/airship-investigation.md), [session](../sessions/2026-09-28-drifters-s001.md).
 
 [^audience-dictation]: User retrospective note, heading “Therus audience and restricted movement”: paragraph 1 (ship, cube and encounter space), 2 (child, family and leadership), 3 (guardian-beast claims), 4 (rejection), 5 (mental-link access), 6 (escort and restrictions).

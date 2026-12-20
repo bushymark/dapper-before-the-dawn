@@ -16,7 +16,7 @@ Highhelm’s transported people built [Dochas Ùr](../places/city-of-hope.md), w
 
 ## The story so far
 
-The [Drifters](../factions/the-drifters.md)—Maren, Cole Buckit and Emeric Bellamy—come together during the kite festival. After the sun shatters and reforms, Therica sends them toward Eok to seek an airship for an investigation. Their appeal to the Court fails, and they attempt to seize a vessel.[^notes][^ending-dictation]
+The [Drifters](../factions/the-drifters.md)—Maren, Coal and Emeric Bellamy—come together during the kite festival. After the sun shatters and reforms, Therica sends them toward Eok to seek an airship for an investigation. Their appeal to the Court fails, and they attempt to seize a vessel.[^notes][^ending-dictation]
 
 During [Session 3](../sessions/session-003-combined.md), they meet the [Citizens](../factions/the-citizens.md). An airship disaster leaves the combined group aware of their deaths in a cosmic state. Elias proposes a return using elemental mass, speed and a focus; the group contributes pieces of themselves and travels aboard a whale-towed living boat.[^s003][^s003-gap-recollection]
 
@@ -48,13 +48,13 @@ The [Citizens’ first meeting](../sessions/session-002-citizens.md) and school-
 
 # Session 2 — before the Drifters
 
-Before the Drifters’ boarding, the Citizens meet in Lastings, help three young inventors survive a platform accident and set off for Glass Needle aboard Whipperwill. Dayne rejects Ustalav, offers Elias a teaching role subject to Court arrangements and opens a scholarship route. Koris takes temporary custody of a heat-draining snow globe. Played September 29, 2026, these events belong before Session 3.[^s002-date][^s002-rescue][^s002-offer][^s002-globe][^s002-departure]
+Before the Drifters’ boarding, the Citizens meet in Lastings, help three young inventors survive a platform accident and set off for Glass Needle aboard Whippoorwill. Dayne rejects Ustilavf, offers Elias a teaching role subject to Court arrangements and opens a scholarship route. Koris takes temporary custody of a heat-draining snow globe. Played September 29, 2026, these events belong before Session 3.[^s002-date][^s002-rescue][^s002-offer][^s002-globe][^s002-departure]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
 # Latest state — Session 5
 
-The party is in Alora Valley in temporary forms, now aware of the approximate support deadline. Their bodies appear in containers by the general’s retirement stage. Cole and Maren propose a play as cover for recovery; restoration remains incomplete. Haskel carries a cursed blade removed from the blacksmith’s basement. The party has promised to help starving wolves and learned troubling limits to Eok’s resurrection system.[^s005]
+The party is in Alora Valley in temporary forms, now aware of the approximate support deadline. Their bodies appear in containers by the general’s retirement stage. Coal and Maren propose a play as cover for recovery; restoration remains incomplete. Haskel carries a cursed blade removed from the blacksmith’s basement. The party has promised to help starving wolves and learned troubling limits to Eok’s resurrection system.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 
@@ -72,7 +72,7 @@ The group prepares its rescue in Alora: theater supplies are taken, disguises pr
 
 # Session 7 — escape and return
 
-The combined party escapes Alora with eight original bodies and the Citizens’ victus objects, then returns to those bodies at dawn. The general survives partly petrified; Bernard promises limited assistance and Court testimony. Airship access, the sky investigation, family contact and legal status remain unresolved.[^s007]
+The combined party escapes Alora with eight original bodies and the Citizens’ victus objects, then returns to those bodies at dawn. The general survives partly petrified; Bernar promises limited assistance and Court testimony. Airship access, the sky investigation, family contact and legal status remain unresolved.[^s007]
 
 [Session 7](../sessions/session-007-combined.md).
 
@@ -81,7 +81,7 @@ The combined party escapes Alora with eight original bodies and the Citizens’ 
 
 # Session 8 — refuge and a shared course
 
-The party finds refuge at the Last Ember, discovers the smith’s death, eats and rests. Emeric has a private celestial encounter and chooses to re-equip Apherion. At Whipperwill’s wreck, Haskel shares a living-sun cosmology but the impacts remain unexplained. The combined group agrees to rebuild the ship and seek information through Bernard; repairs and the projected weeks of work lie ahead.[^s008-yt]
+The party finds refuge at The Last Light, discovers the smith’s death, eats and rests. Emeric has a private celestial encounter and chooses to re-equip Apeiron. At Whippoorwill’s wreck, Haskel shares a living-sun cosmology but the impacts remain unexplained. The combined group agrees to rebuild the ship and seek information through Bernar; repairs and the projected weeks of work lie ahead.[^s008-yt]
 
 [Session 8](../sessions/session-008-combined.md).
 
@@ -104,7 +104,7 @@ The party finds refuge at the Last Ember, discovers the smith’s death, eats an
 
 # Session 9 — repairs and Rustwater Mine
 
-The party begins repairing Whipperwill and secures iron from Rustwater Mine. Dayne becomes the ship’s recognized pilot, while Maren encounters a distinctly personal remnant and gains Architect of Ruin. Further exploration reveals growing stone-and-metal barriers, living-wood boats and a chained, starving owlbear. Repairs stand at 6/30; flight, the lake crossing and the owlbear’s fate remain unresolved.[^s009-repairs][^s009-mine][^s009-remnant][^s009-boats][^s009-owlbear]
+The party begins repairing Whippoorwill and secures iron from Rustwater Mine. Dayne becomes the ship’s recognized pilot, while Maren encounters a distinctly personal remnant and gains Architect of Ruin. Further exploration reveals growing stone-and-metal barriers, living-wood boats and a chained, starving owlbear. Repairs stand at 6/30; flight, the lake crossing and the owlbear’s fate remain unresolved.[^s009-repairs][^s009-mine][^s009-remnant][^s009-boats][^s009-owlbear]
 
 [Session 9](../sessions/session-009-combined.md).
 
@@ -134,7 +134,7 @@ The party survives the owlbear encounter below Rustwater Mine, then crosses the 
 
 # Session 11 — The Iron Tapestry
 
-The party escapes the mine with ore, works on Whipperwill under Court surveillance, and scouts a possible source of engine parts on the [Iron Tapestry](../lore/iron-tapestry.md). Night continues through the repair week.[^s011-return][^s011-patrol][^s011-engine][^s011-scout][^s011-night]
+The party escapes the mine with ore, works on Whippoorwill under Court surveillance, and scouts a possible source of engine parts on the [Iron Tapestry](../lore/iron-tapestry.md). Night continues through the repair week.[^s011-return][^s011-patrol][^s011-engine][^s011-scout][^s011-night]
 
 [Session 11](../sessions/session-011-combined.md).
 
@@ -150,7 +150,7 @@ The party escapes the mine with ore, works on Whipperwill under Court surveillan
 
 # Session 12 — The Iron Tapestry heist
 
-Seeking parts for Whipperwill, the party boards an Iron Tapestry shuttle carrying remnants of Project Silverstrand. The heist ends with Signet’s craft and the engine car wrecked below the rail. Recovery of the cargo and usable components remains open.[^s012-manifest][^s012-rail][^s012-attack][^s012-aftermath]
+Seeking parts for Whippoorwill, the party boards an Iron Tapestry shuttle carrying remnants of Project Silverstrand. The heist ends with Signet’s craft and the engine car wrecked below the rail. Recovery of the cargo and usable components remains open.[^s012-manifest][^s012-rail][^s012-attack][^s012-aftermath]
 
 [Session 12](../sessions/session-012-combined.md).
 

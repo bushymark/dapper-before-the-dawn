@@ -53,7 +53,7 @@ Maren is a player character in [The Drifters](../factions/the-drifters.md).[^not
 
 # Kite festival
 
-Emeric was helping an unnamed child build a kite in the street to welcome the child's father home from a long voyage, as part of a kite-festival tradition in Rios. He encountered Cole and Maren and brought them over to help, uniting the party. All three assisted with construction. In the subsequent skill-based kite competition, they used combat maneuvers and kite piloting to help the child win with the last kite standing.[^kite-dictation]
+Emeric was helping an unnamed child build a kite in the street to welcome the child's father home from a long voyage, as part of a kite-festival tradition in Rios. He encountered Coal and Maren and brought them over to help, uniting the party. All three assisted with construction. In the subsequent skill-based kite competition, they used combat maneuvers and kite piloting to help the child win with the last kite standing.[^kite-dictation]
 
 # Before departure
 
@@ -96,7 +96,7 @@ Maren’s earth/fire personality shift defeats three remoras and supplies physic
 
 # Session 5 — disclosure, questions and the heist
 
-Maren retains rope and robe but finds potions, kits and staff missing. His questions continue the search for information about the bodies and Eok’s resurrection system. He helps examine the smith’s situation and later joins Cole’s proposal to stage a historical play while recovering the bodies. The plan is not performed by session end.[^s005]
+Maren retains rope and robe but finds potions, kits and staff missing. His questions continue the search for information about the bodies and Eok’s resurrection system. He helps examine the smith’s situation and later joins Coal’s proposal to stage a historical play while recovering the bodies. The plan is not performed by session end.[^s005]
 
 [Session 5](../sessions/session-005-combined.md).
 
@@ -135,7 +135,7 @@ Maren feels his unwritten memories of the Astral Sea beginning to fade. He asks 
 
 # Session 9 — repairs and Rustwater Mine
 
-Maren assesses the wreck with his architectural knowledge while his cloak forms work gloves, pouches and a measuring strip. He identifies apparently growing stone-and-metal gates in Rustwater Mine. On the way out, See the Unseen reveals a miner’s presence and memories associated with Recknar; Maren accepts the wrathful remnant, gaining Architect of Ruin and a blood-red, pick-tipped cloak. He later explains his remnant theory to the group. With Haskel he scouts the bypass and the grown wooden boats, whose weak communication he recognizes through Primordial. Primordial and Whimspeak are confirmed as his selected languages in the table discussion. The owlbear encounter remains unresolved.[^s009-repairs][^s009-mine][^s009-remnant][^s009-theory][^s009-boats][^s009-owlbear]
+Maren assesses the wreck with his architectural knowledge while his cloak forms work gloves, pouches and a measuring strip. He identifies apparently growing stone-and-metal gates in Rustwater Mine. On the way out, See the Unseen reveals a miner’s presence and memories associated with Reknar; Maren accepts the wrathful remnant, gaining Architect of Ruin and a blood-red, pick-tipped cloak. He later explains his remnant theory to the group. With Haskel he scouts the bypass and the grown wooden boats, whose weak communication he recognizes through Primordial. Primordial and Whimspeak are confirmed as his selected languages in the table discussion. The owlbear encounter remains unresolved.[^s009-repairs][^s009-mine][^s009-remnant][^s009-theory][^s009-boats][^s009-owlbear]
 
 [Session 9](../sessions/session-009-combined.md).
 

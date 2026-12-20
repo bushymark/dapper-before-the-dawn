@@ -12,7 +12,7 @@ tags:
 
 The party remains in its improvised physical bodies at the altered airship wreck. Its wooden frame is now burdened with modern metal, chrome and alloy piping. Alora Valley remains the likely destination of the missing bodies and possessions.[^s005-opening]
 
-Equipment recovery produces losses as well as a few survivals. Maren retains rope and robe but loses access to potions, kits and staff. Cole finds a bent crowbar and lifting belt; his pike and shield are absent. Emeric’s healing supplies, gifted sword and orb are missing. Koris finds her enchanted satchel intact but emptied, her telescope absent from its undamaged case, and no tuition money or mother’s handkerchief. Several unlabelled inventory outcomes remain uncertain. Elias’s badly damaged robotic feline emerges from the bushes and settles near him. Its breathing-like motion is mechanical, not proof that it has become alive.[^s005-equipment]
+Equipment recovery produces losses as well as a few survivals. Maren retains rope and robe but loses access to potions, kits and staff. Coal finds a bent crowbar and lifting belt; his pike and shield are absent. Emeric’s healing supplies, gifted sword and orb are missing. Koris finds her enchanted satchel intact but emptied, her telescope absent from its undamaged case, and no tuition money or mother’s handkerchief. Several unlabelled inventory outcomes remain uncertain. Elias’s badly damaged robotic feline emerges from the bushes and settles near him. Its breathing-like motion is mechanical, not proof that it has become alive.[^s005-equipment]
 
 Dayne comforts Koris. Emeric gathers the group, discloses the **roughly thirty-hour limit**, and says the gauntlet offered an unspecified way to extend it. He has accepted no further bargain and promises not to choose for everyone alone. Expiry effects remain unknown. Elias asks what the intervention changed; Emeric says the presence could not find their bodies and used available material instead.[^s005-deadline]
 
@@ -26,25 +26,25 @@ The Drifters propose helping everyone recover bodies and belongings, then accept
 
 # Into the forest
 
-Haskel maintains low gravity while the group chooses its exploration activities. Cole tests carrying the wreck but the enormous vessel catches trees and would sacrifice speed and subtlety. They proceed on foot.[^s005-travel]
+Haskel maintains low gravity while the group chooses its exploration activities. Coal tests carrying the wreck but the enormous vessel catches trees and would sacrifice speed and subtlety. They proceed on foot.[^s005-travel]
 
 After five or six hours in the enchanted First Woods, Therica requests rest near a well. Half a dozen gaunt wolves lie nearby, too weak to attack effectively. They have been starving, dying and returning without food; passing soldiers have helped drive game away. Finding prey would take hours. The party gives them a wide berth and promises to come back to help.[^s005-wolves]
 
 # The silent forge
 
-An unfinished settlement surrounds a once-impressive forge. Its exhausted human smith, provisionally named **Recknar**, admits the group despite their alarming forms. Broken display cases, unused machinery and depleted stock show the collapse of a flourishing workshop. A moved rope with a loop, sleeplessness and malnourishment suggest a man preparing to end his life. He offers shelter, use of the forge and a cart; Alora lies about twelve hours north on foot.[^s005-smith]
+An unfinished settlement surrounds a once-impressive forge. Its exhausted human smith, **Reknar**, admits the group despite their alarming forms. Broken display cases, unused machinery and depleted stock show the collapse of a flourishing workshop. A moved rope with a loop, sleeplessness and malnourishment suggest a man preparing to end his life. He offers shelter, use of the forge and a cart; Alora lies about twelve hours north on foot.[^s005-smith]
 
-The smith says the Bloom killed his family and the Court failed to protect them. He discourages interest in the heavily chained basement. Cole lights his hearth. Koris smells blood and senses a cursed object below, then confides in Haskel. Haskel invokes Court authority and demands an explanation; the smith reacts furiously but yields the key.[^s005-basement]
+The smith says the Bloom killed his family and the Court failed to protect them. He discourages interest in the heavily chained basement. Coal lights his hearth. Koris smells blood and senses a cursed object below, then confides in Haskel. Haskel invokes Court authority and demands an explanation; the smith reacts furiously but yields the key.[^s005-basement]
 
 Below, two dead people hang shackled above a floor stained with blood. A curved, jagged blade with a snake-like hilt lies nearby. Koris tries to understand its repeated sense that it is “time” to kill again, wraps it without direct contact, and finds it too heavy for her doll form. The blade has a vicious magical purpose, without an independently demonstrated will commanding its bearer.[^s005-blade]
 
 # Revenge against the messengers
 
-Recknar says the Bloom’s leader once sought something below his mines with a flower-marked walking tree. Years later a wooden humanoid with the same markings returned, emerged alone from the depths, murdered his wife and two children, and named himself **Tallow**. The Court had promised protection but arrived weeks too late.[^s005-history]
+Reknar says the Bloom’s leader once sought something below his mines with a flower-marked walking tree. Years later a wooden humanoid with the same markings returned, emerged alone from the depths, murdered his wife and two children, and named himself **Tallow**. The Court had promised protection but arrived weeks too late.[^s005-history]
 
 The smith captured two Court messengers and killed them repeatedly for years to overstrain the resurrection plot at its edge. He says its reach has receded by miles, leaving the captives permanently dead and potentially exposing Court barracks beyond Alora. Their bodies and missing victus objects support the immediate horror; distant casualties are not established. Earlier killings had involved sedation and quicker heart wounds; the latest show less care. His revenge has struck messengers rather than Tallow himself.[^s005-revenge]
 
-Koris entrusts the wrapped blade to Haskel. The Citizens insist it must be surrendered for destruction and fear additional consequences if it is handed to the Drifters. No one uses it. Cole hears angry voices aligned with the smith’s rage and offers vengeance if Tallow is ever encountered. A brief hope fades after an unsuccessful appeal. The party leaves with the cart and blade, choosing not to enter the mines. Recknar remains alive; his subsequent fate is unknown.[^s005-departure]
+Koris entrusts the wrapped blade to Haskel. The Citizens insist it must be surrendered for destruction and fear additional consequences if it is handed to the Drifters. No one uses it. Coal hears angry voices aligned with the smith’s rage and offers vengeance if Tallow is ever encountered. A brief hope fades after an unsuccessful appeal. The party leaves with the cart and blade, choosing not to enter the mines. Reknar remains alive; his subsequent fate is unknown.[^s005-departure]
 
 # What the plots cover
 
@@ -64,7 +64,7 @@ Smidgen conceals the guests from an archivist suitor, gives five sausage links f
 
 # A play within a play
 
-Cole and Maren propose impersonating performers and staging a flattering historical play about the general’s victories, using it to recover their bodies with minimal conflict. Smidgen says officials had already sought such a performance. Disguises, a diversion and an existing explosive design are discussed; Elias’s ban is clarified to allow reproducing existing inventions, not creating a new one.[^s005-heist]
+Coal and Maren propose impersonating performers and staging a flattering historical play about the general’s victories, using it to recover their bodies with minimal conflict. Smidgen says officials had already sought such a performance. Disguises, a diversion and an existing explosive design are discussed; Elias’s ban is clarified to allow reproducing existing inventions, not creating a new one.[^s005-heist]
 
 Koris initially prefers surrender but reconsiders when reminded that her missing cursed objects might still need her help. Dayne voices support for the group. Debate over surrender and the precepts remains part of the decision, rather than proof that all legal concerns are resolved.[^s005-decision]
 

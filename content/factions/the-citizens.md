@@ -13,7 +13,7 @@ The Citizens are [Dayne](../characters/dayne.md), [Haskel](../characters/haskel.
 
 # Session 2 — before the Drifters
 
-Dayne, Haskel, Elias and Koris meet in Lastings before encountering the Drifters. A Glass Needle interview becomes a rescue of three young inventors, a rejected faculty application and an offer to Elias. They depart together for the school aboard Whipperwill.[^s002-interview][^s002-rescue][^s002-offer][^s002-departure]
+Dayne, Haskel, Elias and Koris meet in Lastings before encountering the Drifters. A Glass Needle interview becomes a rescue of three young inventors, a rejected faculty application and an offer to Elias. They depart together for the school aboard Whippoorwill.[^s002-interview][^s002-rescue][^s002-offer][^s002-departure]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 

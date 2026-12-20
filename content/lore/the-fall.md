@@ -10,7 +10,7 @@ tags:
 
 # Session 2 — before the Drifters
 
-Elias has been released after years of petrification but remains restricted from inventing and tinkering. Bernard refuses his request to alter the engine and places him in Haskel’s custody. A proposed teaching appointment needs Court arrangements; no full release from those restrictions is established.[^s002-ship][^s002-offer]
+Elias has been released after years of petrification but remains restricted from inventing and tinkering. Bernar refuses his request to alter the engine and places him in Haskel’s custody. A proposed teaching appointment needs Court arrangements; no full release from those restrictions is established.[^s002-ship][^s002-offer]
 
 [Citizens-only Session 2](../sessions/session-002-citizens.md).
 
